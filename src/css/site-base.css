@@ -2819,3 +2819,21 @@ html[data-theme] body .wiki-sheet > .wrap > .layout > .sidebar.wiki-sidebar-v2 {
 @media(max-width:600px){
   html[data-theme] body .wiki-sheet:has(> .wrap > .layout){border-radius:12px!important;padding-bottom:10px!important;}
 }
+
+/* 2026-11-28 V21 — compactar o intervalo antes do rodapé em todos os temas. */
+html[data-theme] body #crt > main.museum-home {
+  padding-bottom: 12px !important;
+  margin-bottom: 0 !important;
+}
+html[data-theme] body #crt > main.museum-home > section:last-child {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+html[data-theme] body #crt[id] > footer,
+html[data-theme] body #crt[id] main > footer.home-footer {
+  margin-top: 12px !important;
+  margin-bottom: 0 !important;
+  padding-block: 12px !important;
+  min-height: 0 !important;
+  height: auto !important;
+}
