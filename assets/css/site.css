@@ -2837,3 +2837,8 @@ html[data-theme] body #crt[id] main > footer.home-footer {
   min-height: 0 !important;
   height: auto !important;
 }
+
+/* V22 — intervalo final compacto, sem alterar as superfícies dos temas. */
+html[data-theme] body #crt[id] > main.museum-home {padding-bottom:0!important;margin-bottom:0!important;}
+html[data-theme] body #crt[id] > main.museum-home > section.museum-bastidores {margin-bottom:0!important;padding-bottom:0!important;}
+html[data-theme] body #crt[id] > footer, html[data-theme] body #crt[id] main > footer.home-footer {margin-block:24px 0!important;padding-block:12px!important;}
