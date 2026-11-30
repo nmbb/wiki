@@ -2842,3 +2842,12 @@ html[data-theme] body #crt[id] main > footer.home-footer {
 html[data-theme] body #crt[id] > main.museum-home {padding-bottom:0!important;margin-bottom:0!important;}
 html[data-theme] body #crt[id] > main.museum-home > section.museum-bastidores {margin-bottom:0!important;padding-bottom:0!important;}
 html[data-theme] body #crt[id] > footer, html[data-theme] body #crt[id] main > footer.home-footer {margin-block:24px 0!important;padding-block:12px!important;}
+
+/* Eletrónica e coleção: grelha compacta, sem alterar os restantes índices. */
+.wiki-sheet .cards:is(.electronics-cards,.museum-cards){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.wiki-sheet :is(.electronics-cards,.museum-cards) > .card{min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column}
+.wiki-sheet :is(.electronics-cards,.museum-cards) > .card .arrow{margin-top:auto}
+@media(max-width:1100px){.wiki-sheet .cards:is(.electronics-cards,.museum-cards){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.wiki-sheet .cards:is(.electronics-cards,.museum-cards){grid-template-columns:1fr}}
+.seq-demo input[type=range]{width:100%;margin:16px 0;accent-color:currentColor}
+.seq-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 24px}.seq-values strong{display:block;font-size:1.35rem}.seq-leds{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;text-align:center}.seq-leds>div{display:grid;justify-items:center;gap:6px;font-size:.8rem}.seq-leds .relay-led{width:18px;height:18px;margin:0}.seq-demo button{cursor:pointer;font:inherit}.seq-demo .quick{flex-wrap:wrap}
