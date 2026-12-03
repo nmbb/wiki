@@ -2860,3 +2860,7 @@ html[data-theme] body #crt[id] > footer, html[data-theme] body #crt[id] main > f
 .wiki-sheet .microcomputer-cards .micro-links{margin-top:auto;padding-top:12px;display:grid;gap:6px;border-top:1px solid currentColor}
 .wiki-sheet .microcomputer-cards .micro-links a{text-decoration:underline;text-underline-offset:3px;display:block;width:fit-content}
 @media(max-width:850px){.wiki-sheet .cards.microcomputer-cards{grid-template-columns:1fr}}
+
+/* Cabeçalho compacto: apenas o ícone de início. */
+header.bar .brand::before{margin-right:0!important}
+header.bar .brand:focus-visible{outline:2px solid currentColor;outline-offset:3px}

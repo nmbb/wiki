@@ -41,7 +41,7 @@ def header(cur):
     def split_menu(k,t,L,description):
         return (top(k,t).replace('<a ', '<a class="wiki-split-link" ',1)
                 + '<details class="wiki-menu wiki-split-menu"><summary aria-label="%s" title="%s"></summary><div class="wiki-submenu">%s</div></details>'%(description,description,''.join(link(i,cur) for i in L)))
-    return ('<header class="bar"><div class="wrap"><a class="brand" href="index.html">◈  ARQUIVO / MUSEU</a><nav aria-label="Navegação principal">'
+    return ('<header class="bar"><div class="wrap"><a class="brand" href="index.html" aria-label="Início" title="Início"></a><nav aria-label="Navegação principal">'
         +top('index','Início')+menu('Infraestrutura',INFRA)+menu('Serviços e casos',SERV+CASOS)
         +split_menu('projetos','Coleção',LAB[1:],'Escolher artigo da coleção')
         +split_menu('eletronica','Eletrónica',ELET[1:],'Escolher montagem de eletrónica')
