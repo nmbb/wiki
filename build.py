@@ -22,7 +22,7 @@ LAB=[('projetos','Coleção do museu'),('ferranti','1951 · Ferranti Mark I'),('
 ELET=[('eletronica','Montagens práticas'),('relay-computer','Somador com relés — MK I'),('somador-1bit-transistores','Somador com transístores — MK I'),('somadores-integrados','Somadores com circuitos integrados — MK I'),('somador-4bit','Somador com circuitos integrados — MK II'),('comparacao-somadores','Da lógica eletromecânica à integração digital'),('sequenciador-555-4017','Sequenciador digital com 555 e 4017 — MK I'),('sonda-alta-tensao','Sonda de alta tensão — 1000:1')]
 TOP=[('index','Início'),('artigos','Biblioteca'),('linha-do-tempo','Timeline retro'),('sobre','Sobre')]
 ORDER=[k for k,_ in INFRA+SERV+CASOS+LAB+ELET if '#' not in k]; TITLES=dict(INFRA+SERV+CASOS+LAB+ELET)
-INDEX_PAGES={'index','artigos','linha-do-tempo','sobre','homelab','projetos','eletronica'}
+INDEX_PAGES={'index','artigos','linha-do-tempo','sobre','homelab','projetos','eletronica','microcomputadores'}
 ARTICLE_GROUPS=[[k for k,_ in group if '#' not in k and k not in INDEX_PAGES] for group in (INFRA,SERV,CASOS,LAB,ELET)]
 # O guia de instalação pertence à sequência de artigos retro, após o 86Box.
 ARTICLE_GROUPS[3].insert(ARTICLE_GROUPS[3].index('86box')+1,'86box-instalacao')
@@ -45,11 +45,11 @@ def header(cur):
         +top('index','Início')+menu('Infraestrutura',INFRA)+menu('Serviços e casos',SERV+CASOS)
         +split_menu('projetos','Coleção',LAB[1:],'Escolher artigo da coleção')
         +split_menu('eletronica','Eletrónica',ELET[1:],'Escolher montagem de eletrónica')
-        +top('artigos','Biblioteca')+top('linha-do-tempo','Timeline retro')+top('sobre','Sobre')+'</nav></div></header>')
+        +top('microcomputadores','Microcomputadores')+top('artigos','Biblioteca')+top('linha-do-tempo','Timeline retro')+top('sobre','Sobre')+'</nav></div></header>')
 
 def sidebar(cur):
     g=lambda t,L:'<div class="wiki-side-group"><span class="wiki-side-title">%s</span>%s</div>'%(t,''.join(link(i,cur) for i in L))
-    return g('PRINCIPAL',[('artigos','Biblioteca'),('linha-do-tempo','Timeline retro')])+g('INFRAESTRUTURA',INFRA)+g('SERVIÇOS E AUTOMAÇÃO',SERV)+g('CASOS PRÁTICOS',CASOS)+g('LABORATÓRIO RETRO',LAB)+g('ELETRÓNICA',ELET)
+    return g('PRINCIPAL',[('artigos','Biblioteca'),('linha-do-tempo','Timeline retro'),('microcomputadores','Microcomputadores')])+g('INFRAESTRUTURA',INFRA)+g('SERVIÇOS E AUTOMAÇÃO',SERV)+g('CASOS PRÁTICOS',CASOS)+g('LABORATÓRIO RETRO',LAB)+g('ELETRÓNICA',ELET)
 def parse(p):
     t=rd(p); m=re.match(r'---\n(.*?)\n---\n',t,re.S)
     return dict(l.split(': ',1) for l in m.group(1).split('\n') if ': ' in l),t[m.end():]
@@ -98,6 +98,8 @@ for f in sorted(os.listdir(ROOT+'/src/pages')):
     h1=re.search(r'<h1[^>]*>(.*?)</h1>',body,re.S)
     index.append({'u':slug+'.html','t':strip(h1.group(1)) if h1 else title.split(' | ')[0].split(' — ')[0],'d':desc,'h':[strip(h) for h in re.findall(r'<h[23][^>]*>(.*?)</h[23]>',body,re.S)][:25],'x':txt[:5000]})
 put(OUT+'/assets/js/search-index.js','window.WIKI_INDEX='+json.dumps(index,ensure_ascii=False,separators=(',',':'))+';')
+# Preserve the previous public address without duplicating the index entry.
+put(OUT+'/futuros-projectos.html', '<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="0; url=microcomputadores.html"><link rel="canonical" href="'+BASE+'microcomputadores.html"><title>Microcomputadores</title></head><body><p>A página mudou para <a href="microcomputadores.html">Microcomputadores</a>.</p></body></html>')
 # 3) verificação de ligações e imagens
 bad=[]
 for f in os.listdir(OUT):
