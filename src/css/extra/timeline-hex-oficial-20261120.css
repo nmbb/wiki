@@ -215,3 +215,34 @@ html:is([data-theme="verde"],[data-theme="mf3270"],[data-theme="mf3279"]) main.t
   color:#d8f1e3 !important;
   -webkit-text-fill-color:#d8f1e3 !important;
 }
+
+/* Uma data por ano; os resultados positivos ficam em cima. */
+.hex-timeline .year-group{position:relative;flex:0 0 238px;width:238px;height:582px;--year:#e8ad2b;--line:#daa22d}
+.hex-timeline .year-group:nth-child(6n+2){--year:#53a6e1;--line:#4d9dcf}
+.hex-timeline .year-group:nth-child(6n+3){--year:#e85c60;--line:#d84f54}
+.hex-timeline .year-group:nth-child(6n+4){--year:#5453d8;--line:#5956d5}
+.hex-timeline .year-group:nth-child(6n+5){--year:#58c787;--line:#3cae72}
+.hex-timeline .year-group:nth-child(6n){--year:#db9b35;--line:#d59130}
+.hex-timeline .year-group>.year{top:275px;height:64px;color:#14232b!important;-webkit-text-fill-color:#14232b!important}
+.hex-timeline .year-group:nth-child(6n+4)>.year{color:white!important;-webkit-text-fill-color:white!important}
+.hex-timeline .year-group:first-child>.year{clip-path:polygon(0 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,0 100%)}
+.hex-timeline .year-side{position:absolute;left:0;right:0;height:223px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.hex-timeline .year-side.upper{top:6px}
+.hex-timeline .year-side.lower{bottom:6px}
+.hex-timeline .year-side>.moment{--year:inherit;--line:inherit;position:relative;width:100%;height:auto;flex:1 1 0;min-height:0}
+.hex-timeline .year-side>.moment>.moment-link{top:0;bottom:0;height:100%}
+.hex-timeline .year-side.compact>.moment>.moment-link{display:grid;grid-template-columns:38px minmax(0,1fr);grid-template-rows:auto auto auto;gap:2px 6px;text-align:left;align-content:center;align-items:center;padding:3px 4px;left:5px;right:5px; border:1px solid var(--hex-line);border-radius:8px;justify-content:normal}
+.hex-timeline .year-side.compact .symbol{grid-column:1;grid-row:1/4;width:36px;height:36px;order:0}
+.hex-timeline .year-side.compact .symbol-inside{width:30px;height:30px}
+.hex-timeline .year-side.compact .symbol-inside span{font-size:17px}
+.hex-timeline .year-side.compact .moment-link h3{grid-column:2;grid-row:1;margin:0!important;font-size:13px!important;line-height:1.12!important;max-width:none;order:0}
+.hex-timeline .year-side.compact .moment-link p{grid-column:2;grid-row:2;margin:0!important;min-height:0;max-width:none;font-size:10px!important;line-height:1.15!important;order:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hex-timeline .year-side.compact .markers{grid-column:2;grid-row:3;justify-content:flex-start;margin:0;gap:3px;order:0}
+.hex-timeline .year-side.compact .markers span{font-size:9px;padding:2px 4px;line-height:1.1}
+.hex-timeline .year-side.compact .moment-link:hover{transform:none;outline:1px solid var(--line)}
+.hex-timeline .year-group>.connector.upper{top:232px}
+.hex-timeline .year-group>.connector.upper:after{bottom:-5px}
+.hex-timeline .year-group>.connector.lower{top:339px}
+.hex-timeline .year-group>.connector.lower:after{top:-5px}
+html[data-theme="hercules"] .hex-timeline .year-group>.year{color:#ffe0a3!important;-webkit-text-fill-color:#ffe0a3!important}
+@media(max-width:600px){.hex-timeline .year-group{width:218px;flex-basis:218px}}
