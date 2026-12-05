@@ -1,3 +1,10 @@
+WIKI TÉCNICA — versão 50 (05-12-2026)
+
+NOVO NA VERSÃO 50
+- Osciloscópio de áudio retro: sete modos fotografados, simulação funcional e áudio real pendente.
+- Artigo integrado em Eletrónica, Biblioteca, menus e pesquisa.
+- Extrair o conteúdo na raiz do repositório, preservando a estrutura de pastas.
+
 WIKI TÉCNICA — versão com gerador, temas CRT e pesquisa (17-11-2026)
 
 COMO INSTALAR
