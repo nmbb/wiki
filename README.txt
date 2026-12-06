@@ -1,3 +1,10 @@
+WIKI TÉCNICA — versão 52 (06-12-2026)
+
+NOVO NA VERSÃO 52
+- Retro Audio Scope V5.1: áudio real estéreo, cronologia, seis fotografias em simulação e seis com áudio real, tabela e monitor série.
+- Fotografia Dual Trace retirada da galeria de simulação; modo mantido no firmware.
+- Sem vídeo.
+
 WIKI TÉCNICA — versão 51 (06-12-2026)
 
 NOVO NA VERSÃO 51
