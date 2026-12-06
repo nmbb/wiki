@@ -1,3 +1,9 @@
+WIKI TÉCNICA — versão 51 (06-12-2026)
+
+NOVO NA VERSÃO 51
+- Cronologia do projecto Retro Audio Scope, de Setembro a Dezembro de 2026.
+- Mantidos os sete modos fotografados; aquisição de áudio real ainda pendente.
+
 WIKI TÉCNICA — versão 50 (05-12-2026)
 
 NOVO NA VERSÃO 50
