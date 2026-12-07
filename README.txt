@@ -1,3 +1,10 @@
+WIKI TÉCNICA — versão 54 (07-12-2026)
+
+NOVO NA VERSÃO 54
+- Artigo Part-DB na Eletrónica e Biblioteca, com cinco capturas reais.
+- Menus, navegação e pesquisa actualizados.
+- Base: arquivo wiki-v53.zip. Temas preservados.
+
 WIKI TÉCNICA — versão 52 (06-12-2026)
 
 NOVO NA VERSÃO 52
