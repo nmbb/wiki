@@ -1,0 +1,14 @@
+/* Margens e espaçamento das tabelas do osciloscópio; cores herdadas do tema activo. */
+html[data-theme] body #crt .wiki-sheet .content .audio-table-wrap {
+  display:block; max-width:100%; overflow-x:auto;
+  margin:1.25rem 0 1.65rem !important;
+}
+html[data-theme] body #crt .wiki-sheet .content .audio-data-table {
+  width:auto; max-width:100%; border-collapse:collapse; margin:0 !important;
+}
+html[data-theme] body #crt .wiki-sheet .content .audio-data-table :is(th,td) {
+  padding:.55rem .85rem !important; vertical-align:top;
+}
+html[data-theme] body #crt .wiki-sheet .content .audio-table-wrap + :is(p,h3) {
+  margin-top:1.25rem !important;
+}
