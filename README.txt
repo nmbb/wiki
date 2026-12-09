@@ -1,3 +1,17 @@
+WIKI TÉCNICA — versão 57 (09-12-2026)
+
+NOVO NA VERSÃO 57
+- Microcomputadores: contexto pessoal e didáctico das experiências para as aulas.
+- Base: wiki-v56.zip; restantes conteúdos preservados.
+
+WIKI TÉCNICA — versão 56 (09-12-2026)
+
+NOVO NA VERSÃO 56
+- Microcomputadores: Z80-MBC2, 68k-MBC e V20-MBC por ordem de montagem.
+- 8031 / AT89S52 em preparação; Apple I em espera; TMS9995 e CPU de 1 bit como projectos futuros.
+- Referência à futura colecção física do museu; pesquisa actualizada.
+- Base: wiki-v55.zip; restantes artigos, temas e timeline preservados.
+
 WIKI TÉCNICA — versão 54 (07-12-2026)
 
 NOVO NA VERSÃO 54
