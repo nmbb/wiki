@@ -1,3 +1,16 @@
+WIKI TÉCNICA — versão 59 (10-12-2026)
+
+NOVO NA VERSÃO 59
+- Microcomputadores: uTerm nos projectos futuros, PCB encomendada, terminal VGA/PS/2 para o Z80-MBC2.
+- Referência cruzada no cartão Z80-MBC2; documentação e ligação à versão McJohn.
+- Base: wiki-v58.zip; grelha e temas preservados.
+
+WIKI TÉCNICA — versão 58 (10-12-2026)
+
+NOVO NA VERSÃO 58
+- Microcomputadores: grelha de três colunas com os mesmos intervalos e pontos de quebra de Electrónica e Colecção; cartão único em largura total.
+- Base: wiki-v57.zip; conteúdos preservados.
+
 WIKI TÉCNICA — versão 57 (09-12-2026)
 
 NOVO NA VERSÃO 57
