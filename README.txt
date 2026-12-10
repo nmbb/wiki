@@ -1,3 +1,10 @@
+WIKI TÉCNICA — versão 60 (10-12-2026)
+
+NOVO NA VERSÃO 60
+- Índices locais automáticos nos artigos e catálogos com barra lateral e secções.
+- Novo artigo Z80-MBC2, ligado ao catálogo, com fotografias e documentação.
+- Conteúdo anterior e oito temas preservados; página inicial e timeline mantêm a estrutura própria.
+
 WIKI TÉCNICA — versão 59 (10-12-2026)
 
 NOVO NA VERSÃO 59

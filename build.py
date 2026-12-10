@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gerador da wiki (só biblioteca standard). Uso: python3 build.py [pasta-de-saida]
 Sem argumentos, regenera as páginas na raiz do repositório. Fontes: src/pages, src/css, assets/."""
-import re,os,sys,shutil,hashlib,json
+import re,os,sys,shutil,hashlib,json,html,unicodedata
 from html.parser import HTMLParser
 class ThemeStructure(HTMLParser):
     def __init__(self): super().__init__(); self.stack=[]; self.errors=[]
@@ -50,6 +50,33 @@ def header(cur):
 def sidebar(cur):
     g=lambda t,L:'<div class="wiki-side-group"><span class="wiki-side-title">%s</span>%s</div>'%(t,''.join(link(i,cur) for i in L))
     return g('PRINCIPAL',[('artigos','Biblioteca'),('linha-do-tempo','Timeline retro'),('microcomputadores','Microcomputadores')])+g('INFRAESTRUTURA',INFRA)+g('SERVIÇOS E AUTOMAÇÃO',SERV)+g('CASOS PRÁTICOS',CASOS)+g('LABORATÓRIO RETRO',LAB)+g('ELETRÓNICA',ELET)
+def section_sidebar(body,slug):
+    m=re.search(r'<main\b[^>]*>.*?</main>',body,re.S)
+    if not m: return body
+    content=m.group(); level='2' if re.search(r'<h2\b',content) else '3'
+    used=set(re.findall(r'\bid=["\']([^"\']+)',body)); entries=[]
+    def heading(h):
+        attrs,label=h.groups(); plain=html.unescape(re.sub(r'<[^>]+>','',label)).strip()
+        if not plain: return h.group()
+        existing=re.search(r'\bid=["\']([^"\']+)',attrs)
+        if existing: anchor=existing.group(1)
+        else:
+            base='sec-'+re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',plain).encode('ascii','ignore').decode().lower()).strip('-')
+            anchor=base; i=2
+            while anchor in used: anchor=base+'-'+str(i); i+=1
+            used.add(anchor); attrs+=' id="'+anchor+'"'
+        entries.append('<a href="#'+html.escape(anchor,quote=True)+'">'+html.escape(plain)+'</a>')
+        return '<h'+level+attrs+'>'+label+'</h'+level+'>'
+    new=re.sub(r'<h'+level+r'\b([^>]*)>(.*?)</h'+level+r'>',heading,content,flags=re.S)
+    if not entries: return body
+    body=body[:m.start()]+new+body[m.end():]
+    group=next((g for g in (INFRA,SERV,CASOS,LAB,ELET) if slug in dict(g)),[])
+    back='eletronica' if group==ELET else 'projetos' if group==LAB else 'artigos'
+    if slug=='z80-mbc2': back='microcomputadores'
+    if slug in INDEX_PAGES: back='artigos'
+    title='NESTA PÁGINA' if slug in INDEX_PAGES else 'NESTE PROJECTO' if group==ELET or slug=='z80-mbc2' else 'NESTE ARTIGO'
+    local='<div class="wiki-side-group project-toc"><span class="wiki-side-title">'+title+'</span>'+''.join(entries)+'</div><div class="wiki-side-group"><span class="wiki-side-title">NAVEGAÇÃO</span>'+link((back,'← Voltar à colecção' if back!='artigos' else '← Biblioteca'),slug)+link(('microcomputadores','Microcomputadores'),slug)+link(('linha-do-tempo','Timeline retro'),slug)+'</div>'
+    return re.sub(r'(<aside[^>]*wiki-sidebar-v2[^>]*>).*?(</aside>)',lambda a:a.group(1)+local+a.group(2),body,flags=re.S)
 def parse(p):
     t=rd(p); m=re.match(r'---\n(.*?)\n---\n',t,re.S)
     return dict(l.split(': ',1) for l in m.group(1).split('\n') if ': ' in l),t[m.end():]
@@ -73,6 +100,7 @@ for f in sorted(os.listdir(ROOT+'/src/pages')):
     audit=ThemeStructure(); audit.feed(body)
     if audit.errors: raise ValueError(f'{slug}: conteúdo/barra lateral fora de .wiki-sheet: {audit.errors}')
     body=re.sub(r'(<aside[^>]*wiki-sidebar-v2[^>]*>).*?(</aside>)',lambda m:m.group(1)+sidebar(slug)+m.group(2),body,flags=re.S)
+    body=section_sidebar(body,slug)
     body=body.replace('{{N_ARTIGOS}}',str(len(ORDER))).replace('{{ATUALIZADO}}',HOJE)
     body=re.sub(r'<main(?![^>]*\bid=)([^>]*)>',r'<main id="conteudo"\1>',body,count=1)
     sequence=next((group for group in ARTICLE_GROUPS if slug in group), [])

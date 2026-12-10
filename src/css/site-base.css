@@ -2863,3 +2863,6 @@ html[data-theme] body #crt[id] > footer, html[data-theme] body #crt[id] main > f
 /* Cabeçalho compacto: apenas o ícone de início. */
 header.bar .brand::before{margin-right:0!important}
 header.bar .brand:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* v60: navegação local dos artigos */
+.wiki-sheet main :is(h2,h3)[id]{scroll-margin-top:110px}.wiki-sidebar-v2 .project-toc a{overflow-wrap:anywhere;white-space:normal}.wiki-sidebar-v2 .project-toc a:focus-visible{text-decoration:underline}
