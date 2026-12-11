@@ -106,3 +106,5 @@ V66 - Removidas duas fotografias redundantes do artigo ADAU1701.
 Versão 68a: demonstração visual do planeamento da bancada com estilo de caderno/apontamentos manuscritos na página da timeline.
 
 V69 — Caderno de bancada com datas indicativas e ideia de experiências autónomas com 8051.
+
+V68c (base: V69, variante experimental V68b): menu superior recuperado; índice local e caderno de bancada mantidos; série SIMPLE acrescentada às ideias futuras. Sem contador de visitas.

@@ -1,0 +1,49 @@
+/* V68c: menu superior original; artigos e índice local da V64. */
+html body #crt header.bar{box-shadow:none!important;border-radius:0!important}
+html body #crt header.bar .wrap{max-width:1180px!important;min-height:54px!important;padding-block:6px!important;gap:12px!important}
+html body #crt header.bar nav{gap:2px!important}
+html body #crt header.bar nav :is(a,summary){font-size:13px!important}
+/* V64: estrutura de arquivo com navegação global e índice local independente. */
+html body #crt .archive-shell{display:grid;grid-template-columns:215px minmax(0,1fr);max-width:1500px;margin:0 auto;align-items:start;gap:0;min-height:85vh}
+html body #crt .archive-nav{position:sticky;top:65px;max-height:calc(100vh - 78px);overflow:auto;align-self:start;padding:22px 18px 30px;color:var(--ink,#dce7e7);border-right:1px solid var(--line,#738080);font-size:14px;box-sizing:border-box}
+html body #crt .archive-nav details{background:transparent!important;border:0!important;padding:0!important;margin:0!important;box-shadow:none!important;color:inherit!important}
+html body #crt .archive-nav summary{font-weight:700;cursor:pointer;margin-bottom:22px;color:inherit!important}
+html body #crt .archive-nav h2{font-size:11px!important;text-transform:uppercase;letter-spacing:.08em;margin:19px 0 7px!important;color:inherit!important;opacity:.85}
+html body #crt .archive-nav a{display:block;color:inherit!important;-webkit-text-fill-color:currentColor!important;padding:6px 8px;line-height:1.35;text-decoration:none!important;border-left:2px solid transparent;overflow-wrap:anywhere}
+html body #crt .archive-nav a:is(:hover,:focus-visible,[aria-current="page"]){border-left-color:currentColor;background:color-mix(in srgb,currentColor 10%,transparent)!important;text-decoration:underline!important}
+html body #crt .archive-nav a[aria-current="page"]{font-weight:bold}
+html body #crt .archive-body{min-width:0;width:100%}
+html body #crt .wiki-sheet{margin:0!important;border-radius:0!important;box-shadow:none!important;max-width:none!important;width:100%!important}
+html body #crt .wiki-sheet .wrap{width:calc(100% - 56px)!important;max-width:1250px!important;margin-inline:auto!important}
+html body #crt .wiki-sheet .top{padding:27px 0 12px!important;background-image:none!important;box-shadow:none!important}
+html body #crt .wiki-sheet .top h1{font-size:clamp(1.7rem,3vw,2.7rem)!important;line-height:1.15!important;margin:.25em 0 .45em!important}
+html body #crt .wiki-sheet .top .lead{max-width:80ch;font-size:1.05rem!important;line-height:1.6!important}
+html body #crt .wiki-sheet .layout{display:grid!important;grid-template-columns:minmax(0,1fr) 180px!important;gap:30px!important;align-items:start}
+html body #crt .wiki-sheet .content{min-width:0;max-width:none!important;line-height:1.65}
+html body #crt .wiki-sheet .content>section{padding:18px 0 0!important;margin:0 0 26px!important;scroll-margin-top:85px}
+html body #crt .wiki-sheet .content>section>h2{font-size:1.45rem!important;margin:0 0 12px!important;line-height:1.3!important}
+html body #crt .wiki-sheet .content h2[id],html body #crt .wiki-sheet .content h3[id]{scroll-margin-top:85px}
+html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2{position:sticky!important;top:75px!important;max-height:calc(100vh - 95px)!important;overflow:auto!important;box-shadow:none!important;border-radius:0!important;border-width:0 0 0 1px!important;padding:8px 0 8px 13px!important;min-width:0!important}
+html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2 a{padding:5px 6px!important;font-size:12px!important;line-height:1.45!important}
+html body #crt .wiki-sheet :is(.card,.article-item,.project-card,.figure,.panel,.note){box-shadow:none!important;border-radius:3px!important}
+html body #crt .wiki-sheet :is(.card,.article-item,.project-card):hover{transform:none!important}
+html body #crt .museum-home{width:calc(100% - 56px)!important;max-width:1100px!important;padding:32px 0!important;margin-inline:auto!important}
+html body #crt .museum-home .museum-hero{display:block!important;padding:0 0 22px!important}
+html body #crt .museum-home .museum-hero h1{font-size:clamp(2rem,4vw,3.3rem)!important;line-height:1.15!important;max-width:20ch}
+html body #crt .museum-home .museum-feature{display:flex!important;align-items:center;gap:18px;margin-top:24px;padding:12px!important;box-shadow:none!important;border-radius:3px!important;max-width:650px}
+html body #crt .museum-home .museum-feature img{width:150px!important;max-height:110px!important;object-fit:contain!important}
+html body #crt .museum-home .museum-feature h2{font-size:1.2rem!important}
+html body #crt .museum-home .editorial-home-links{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:20px 0;margin:0 0 18px;border-block:1px solid currentColor}
+html body #crt .museum-home .editorial-home-links a{display:block;padding:7px 0;color:inherit!important;text-decoration:underline}
+html body #crt .museum-home .museum-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 24px!important}
+html body #crt .museum-home .museum-card{display:flex!important;align-items:center;gap:12px;padding:12px 0!important;box-shadow:none!important;border:0!important;border-bottom:1px solid currentColor!important;border-radius:0!important;background:transparent!important}
+html body #crt .museum-home .museum-card[hidden]{display:none!important}
+html body #crt .museum-home .museum-card img{width:85px!important;height:70px!important;object-fit:contain!important}
+html body #crt .museum-home .museum-card>div{padding:0!important}
+html body #crt .museum-home .museum-card h3{font-size:1rem!important}
+html body #crt .museum-home .museum-card p{font-size:.85rem!important}
+html body #crt .museum-home .museum-section{padding:18px 0!important}
+html body #crt .museum-home .museum-room{box-shadow:none!important;border-radius:3px!important}
+@media(max-width:1100px){html body #crt .archive-shell{grid-template-columns:180px minmax(0,1fr)}html body #crt .wiki-sheet .layout{grid-template-columns:minmax(0,1fr)!important;gap:15px!important}html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2{position:static!important;max-height:none!important;order:-1!important;border-width:0 0 1px!important;padding:8px!important}html body #crt .wiki-sheet .sidebar .wiki-side-group{display:block;width:auto!important}html body #crt .wiki-sheet .sidebar .project-toc a{display:inline-block!important}}
+@media(max-width:700px){html body #crt .archive-shell{display:block}html body #crt .archive-nav{position:static;max-height:none;padding:12px 20px;border-right:0;border-bottom:1px solid var(--line)}html body #crt .archive-nav details[open] nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}html body #crt .archive-nav summary{margin:0}html body #crt .wiki-sheet .wrap,html body #crt .museum-home{width:calc(100% - 32px)!important}html body #crt .museum-home .museum-grid,html body #crt .museum-home .editorial-home-links{grid-template-columns:1fr!important}html body #crt .museum-home .museum-feature img{width:100px!important}}
+@media print{html body #crt .archive-shell{display:block}html body #crt .archive-nav{display:none}html body #crt .wiki-sheet .layout{display:block!important}html body #crt .wiki-sheet .sidebar{display:none!important}}
