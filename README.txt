@@ -93,3 +93,5 @@ O QUE HÁ DE NOVO
 PUBLICAÇÃO AUTOMÁTICA (opcional)
 .github/workflows/pages.yml publica a pasta gerada. Para a usar: Settings > Pages > Source = GitHub Actions
 e acrescentar o gatilho push no ficheiro. Enquanto isso não for feito, corre só manualmente.
+
+V65 - Rotacao da segunda fotografia do artigo ADAU1701 para orientacao horizontal.
