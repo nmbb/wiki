@@ -1,3 +1,7 @@
+V63 — ADAU1701: fotografias originais, fotogramas do vídeo, cinco sketches para download e explicação de bancada.
+
+V62 — Novo artigo ADAU1701, com cronologia dos ensaios e código recuperado de Julho de 2026. Fotografias originais ainda por recuperar.
+
 V61 — Design editorial simplificado em todas as páginas, com a cronologia e os oito temas preservados. Default é o nome apresentado para o tema inicial (identificador interno arquivo).
 
 WIKI TÉCNICA — versão 60 (10-12-2026)
