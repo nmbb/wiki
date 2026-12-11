@@ -95,3 +95,5 @@ PUBLICAÇÃO AUTOMÁTICA (opcional)
 e acrescentar o gatilho push no ficheiro. Enquanto isso não for feito, corre só manualmente.
 
 V65 - Rotacao da segunda fotografia do artigo ADAU1701 para orientacao horizontal.
+
+V66 - Removidas duas fotografias redundantes do artigo ADAU1701.
