@@ -38,7 +38,7 @@ if(nav&&hw){var w=document.createElement('span');w.className='nav-tools';
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden)popClose(true)});
  pw.append(tb,pop);w.append(s,pw);hw.append(w)}
 var m=document.querySelector('main.content'),sb=document.querySelector('aside.wiki-sidebar-v2');
-if(m&&sb){var hs=[].slice.call(m.querySelectorAll('h2')).filter(function(h){return!h.closest('.home-timeline-callout')});
+if(m&&sb&&!sb.querySelector('.project-toc')){var hs=[].slice.call(m.querySelectorAll('h2')).filter(function(h){return!h.closest('.home-timeline-callout')});
  if(hs.length>=3){var g=document.createElement('div');g.className='wiki-side-group toc-group';g.innerHTML='<span class="wiki-side-title">NESTA PÁGINA</span>';
   hs.forEach(function(h,i){var sc=h.closest('section[id]');if(!h.id)h.id=sc?sc.id+'-titulo':'sec-'+i;var a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent.replace(/^\d+\s*[\/·.]\s*/,'').replace(/\.$/,'');g.append(a)});sb.prepend(g)}}
 var lg=document.querySelector('.os-flow-legend'),st=document.querySelectorAll('.os-flow-stop');

@@ -1,3 +1,5 @@
+V64 — Novo layout de arquivo: menu global à esquerda, conteúdo central e índice local à direita. Base v63, incluindo integralmente os ficheiros da v62 e os recursos ADAU1701. Oito temas preservados; Default mantém-se. Verificação visual no navegador bloqueada.
+
 V63 — ADAU1701: fotografias originais, fotogramas do vídeo, cinco sketches para download e explicação de bancada.
 
 V62 — Novo artigo ADAU1701, com cronologia dos ensaios e código recuperado de Julho de 2026. Fotografias originais ainda por recuperar.
