@@ -1,3 +1,5 @@
+V68 — Cronograma indicativo de montagem e testes, Dezembro de 2026 a Abril de 2027, separado da cronologia histórica.
+
 V67 — Cronologia: estado das montagens físicas em secção própria, separado dos ensaios em emulação.
 
 V64 — Novo layout de arquivo: menu global à esquerda, conteúdo central e índice local à direita. Base v63, incluindo integralmente os ficheiros da v62 e os recursos ADAU1701. Oito temas preservados; Default mantém-se. Verificação visual no navegador bloqueada.
