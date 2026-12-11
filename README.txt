@@ -101,3 +101,8 @@ e acrescentar o gatilho push no ficheiro. Enquanto isso não for feito, corre s�
 V65 - Rotacao da segunda fotografia do artigo ADAU1701 para orientacao horizontal.
 
 V66 - Removidas duas fotografias redundantes do artigo ADAU1701.
+
+
+Versão 68a: demonstração visual do planeamento da bancada com estilo de caderno/apontamentos manuscritos na página da timeline.
+
+V69 — Caderno de bancada com datas indicativas e ideia de experiências autónomas com 8051.
