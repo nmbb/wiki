@@ -1,0 +1,39 @@
+/* V61 — estrutura editorial comum. A paleta e os efeitos de cada tema mantêm-se. */
+html body #crt header.bar{box-shadow:none!important;border-radius:0!important}
+html body #crt header.bar .wrap{max-width:1180px!important;min-height:54px!important;padding-block:6px!important;gap:12px!important}
+html body #crt header.bar nav{gap:2px!important}
+html body #crt header.bar nav :is(a,summary){font-size:13px!important}
+html body #crt .redesign-strip{display:none!important}
+html body #crt .wiki-sheet{box-shadow:none!important;border-radius:0!important;margin-top:0!important}
+html body #crt .wiki-sheet .top{background-image:none!important;box-shadow:none!important;padding:30px 0 22px!important}
+html body #crt .wiki-sheet .top h1{font-size:clamp(2rem,4vw,3rem)!important;line-height:1.13!important;margin:.25em 0 .45em!important}
+html body #crt .wiki-sheet .top .lead{font-size:1.08rem!important;line-height:1.6!important}
+html body #crt .wiki-sheet .wrap{max-width:1120px!important}
+html body #crt .wiki-sheet .layout{grid-template-columns:minmax(0,1fr) 215px!important;gap:40px!important}
+html body #crt .wiki-sheet .content>section{margin:0 0 28px!important;padding:24px 0 0!important;scroll-margin-top:85px}
+html body #crt .wiki-sheet .content>section+section{border-top:1px solid currentColor!important}
+html body #crt .wiki-sheet .content>section>h2{font-size:1.5rem!important;line-height:1.3!important}
+html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2{box-shadow:none!important;border-radius:0!important;border-top-width:1px!important;padding:14px 12px!important}
+html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2 a{padding:7px 8px!important;line-height:1.5!important}
+html body #crt .wiki-sheet :is(.card,.article-item,.project-card,.figure,.panel,.note){box-shadow:none!important;border-radius:5px!important}
+html body #crt .wiki-sheet :is(.card,.article-item,.project-card):hover{transform:none!important;box-shadow:none!important}
+html body #crt .museum-home{width:min(1120px,calc(100% - 48px))!important;padding:40px 0!important}
+html body #crt .museum-home .museum-hero{gap:48px!important;padding-bottom:38px!important;grid-template-columns:1.2fr 1fr!important}
+html body #crt .museum-home h1{font-size:clamp(2.4rem,5vw,3.8rem)!important;line-height:1.1!important}
+html body #crt .museum-home h2{font-size:1.65rem!important}
+html body #crt .museum-home :is(.museum-card,.museum-feature,.museum-room){box-shadow:none!important;border-radius:4px!important}
+html body #crt .museum-home .museum-grid{gap:12px 25px!important}
+html body #crt .museum-home .museum-card{display:grid!important;grid-template-columns:100px minmax(0,1fr);align-items:center;border:0!important;border-bottom:1px solid currentColor!important;background:transparent!important;padding:12px 0!important}
+html body #crt .museum-home .museum-card[hidden]{display:none!important}
+html body #crt .museum-home .museum-card img{aspect-ratio:4/3;object-fit:contain;border-radius:3px}
+html body #crt .museum-home .museum-card>div{padding:0 0 0 12px!important}
+html body #crt .museum-home .museum-card h3{font-size:1rem!important}
+html body #crt .museum-home .museum-card p{font-size:.84rem!important;margin:.25em 0!important}
+html body #crt .museum-home .museum-eras button{border-radius:4px!important;padding:9px!important}
+html body #crt .museum-home .museum-section{padding:24px 0 0!important}
+html body #crt .museum-home .museum-room{padding:16px!important}
+html body #crt .museum-home .editorial-home-links{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:32px 0;border-bottom:1px solid currentColor;padding-bottom:24px}
+html body #crt .museum-home .editorial-home-links a{display:block;color:inherit!important;text-decoration:none;padding:9px 0;border-bottom:1px solid currentColor;font-size:.95rem}
+html body #crt .museum-home .editorial-home-links a:hover{text-decoration:underline}
+@media(max-width:900px){html body #crt .wiki-sheet .layout{grid-template-columns:1fr!important;gap:20px!important}html body #crt .museum-home .museum-hero{grid-template-columns:1fr!important;gap:24px!important}}
+@media(max-width:600px){html body #crt .museum-home .editorial-home-links{grid-template-columns:1fr;gap:20px}html body #crt .museum-home{width:calc(100% - 32px)!important}html body #crt .wiki-sheet .top{padding:20px 0!important}}
