@@ -112,3 +112,8 @@ V68c (base: V69, variante experimental V68b): menu superior recuperado; índice 
 V69 (base V68c, 12/12/2026): actualização do estado das montagens, segundo Z80 para oferta e secção de descobertas «Se o dia tivesse 72 horas...». Sem alterações ao menu ou aos temas.
 
 V70 (12/12/2026): dois ATmega32A já disponíveis, terceiro encomendado para reserva e uma SRAM AS6C4008-55PCN a caminho para o 68k-MBC.
+
+V71 — espaçamentos comuns dos artigos e contador opcional GoatCounter.
+Para activar: criar conta em https://www.goatcounter.com/, indicar https://nmbb.github.io/wiki/ como site, activar Allow adding visitor counts on your website e preencher const code em assets/js/visit-counter.js com o código público da conta. O contador fica oculto até receber dados reais; não funciona offline. TOTAL é o total do site, não visitantes únicos vitalícios.
+
+V72 — GoatCounter configurado com nmbb-wiki. Activar a opção de contador público nas definições do serviço.

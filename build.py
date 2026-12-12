@@ -85,7 +85,7 @@ def parse(p):
     t=rd(p); m=re.match(r'---\n(.*?)\n---\n',t,re.S)
     return dict(l.split(': ',1) for l in m.group(1).split('\n') if ': ' in l),t[m.end():]
 STRIP='<div class="redesign-strip"><span class="strip-time">ESTAÇÃO 2026 / ARQUIVO DE EXPERIÊNCIAS</span><span>Redes · sistemas antigos · serviços · testes reais   <a href="linha-do-tempo.html">Explorar timeline ↗</a></span></div>'
-FOOT='<footer><div class="wrap"><span>© 2026 Nuno Brandão · Wiki pessoal e técnica</span><a href="artigos.html">Voltar à Biblioteca ↑</a></div></footer>'
+FOOT='<footer><div class="wrap"><span>© 2026 Nuno Brandão · Wiki pessoal e técnica</span><span class="wiki-visit-counter" hidden>Visitas ao arquivo <output aria-label="Total de visitas"></output></span><a href="artigos.html">Voltar à Biblioteca ↑</a></div></footer>'
 # 1) CSS único com versão automática
 os.makedirs(OUT+'/assets/css',exist_ok=True)
 if OUT!=ROOT: shutil.copytree(ROOT+'/assets',OUT+'/assets',dirs_exist_ok=True)
@@ -123,7 +123,7 @@ for f in sorted(os.listdir(ROOT+'/src/pages')):
       +''.join('<link rel="stylesheet" href="assets/css/%s?v=%s">'%(c,hv(OUT+'/assets/css/'+c)) for c in fm.get('css','').split(',') if c)+"<script>(function(){var names=['arquivo', 'verde', 'hercules', 'mf3270', 'mf3279', 'nextstep', 'os2warp', 'solaris'];function apply(){var t=document.documentElement.dataset.theme||'arquivo';if(names.indexOf(t)<0)t='arquivo';var l=document.getElementById('active-wiki-theme');if(!l){l=document.createElement('link');l.rel='stylesheet';l.id='active-wiki-theme';document.head.appendChild(l)}var h='assets/css/theme-'+t+'.css?v=20261129-v22';if(l.getAttribute('href')!==h)l.setAttribute('href',h)}apply();new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']})})();</script>"+'<link rel="stylesheet" href="assets/css/editorial-v68c.css?v='+hv(OUT+'/assets/css/editorial-v68c.css')+'"></head>')
     js=''.join('<script defer src="assets/js/%s"></script>'%j for j in fm.get('js','').split(',') if j)
     tail=('<div class="crt-tint" aria-hidden="true"></div><div class="crt-lines" aria-hidden="true"></div>'
-      '<script defer src="assets/js/search-index.js"></script><script defer src="assets/js/site.js?v=%s"></script><script defer src="assets/js/wiki-nav.js?v=%s"></script><script defer src="assets/js/gallery-modal-20261113.js?v=%s"></script>%s</body></html>'%(V['js/site.js'],V['js/wiki-nav.js'],V['js/gallery-modal-20261113.js'],js))
+      '<script defer src="assets/js/visit-counter.js"></script><script defer src="assets/js/search-index.js"></script><script defer src="assets/js/site.js?v=%s"></script><script defer src="assets/js/wiki-nav.js?v=%s"></script><script defer src="assets/js/gallery-modal-20261113.js?v=%s"></script>%s</body></html>'%(V['js/site.js'],V['js/wiki-nav.js'],V['js/gallery-modal-20261113.js'],js))
     page=head+'<body><a class="skip-link" href="#conteudo">Saltar para o conteúdo</a><div id="crt">'+header(slug)+body+(FOOT if fm.get('footer')=='1' else '')+'</div>'+tail
     put(OUT+'/%s.html'%slug,page)
     txt=strip(re.sub(r'<aside.*?</aside>|<nav class="pn".*?</nav>','',body,flags=re.S))
