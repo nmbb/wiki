@@ -79,7 +79,7 @@ def section_sidebar(body,slug):
     if slug=='z80-mbc2': back='microcomputadores'
     if slug in INDEX_PAGES: back='artigos'
     title='NESTA PÁGINA' if slug in INDEX_PAGES else 'NESTE PROJECTO' if group==ELET or slug=='z80-mbc2' else 'NESTE ARTIGO'
-    local='<div class="wiki-side-group project-toc"><span class="wiki-side-title">'+title+'</span>'+''.join(entries)+'</div><div class="wiki-side-group"><span class="wiki-side-title">NAVEGAÇÃO</span>'+link((back,'← Voltar à colecção' if back!='artigos' else '← Biblioteca'),slug)+link(('microcomputadores','Microcomputadores'),slug)+link(('linha-do-tempo','Timeline retro'),slug)+'</div>'
+    local='<div class="wiki-side-group project-toc"><span class="wiki-side-title">'+title+'</span>'+''.join(entries)+'</div>'
     return re.sub(r'(<aside[^>]*wiki-sidebar-v2[^>]*>).*?(</aside>)',lambda a:a.group(1)+local+a.group(2),body,flags=re.S)
 def parse(p):
     t=rd(p); m=re.match(r'---\n(.*?)\n---\n',t,re.S)
@@ -124,7 +124,7 @@ for f in sorted(os.listdir(ROOT+'/src/pages')):
     js=''.join('<script defer src="assets/js/%s"></script>'%j for j in fm.get('js','').split(',') if j)
     tail=('<div class="crt-tint" aria-hidden="true"></div><div class="crt-lines" aria-hidden="true"></div>'
       '<script defer src="assets/js/visit-counter.js"></script><script defer src="assets/js/search-index.js"></script><script defer src="assets/js/site.js?v=%s"></script><script defer src="assets/js/wiki-nav.js?v=%s"></script><script defer src="assets/js/gallery-modal-20261113.js?v=%s"></script>%s</body></html>'%(V['js/site.js'],V['js/wiki-nav.js'],V['js/gallery-modal-20261113.js'],js))
-    page=head+'<body><a class="skip-link" href="#conteudo">Saltar para o conteúdo</a><div id="crt">'+header(slug)+body+(FOOT if fm.get('footer')=='1' else '')+'</div>'+tail
+    page=head+'<body><a class="skip-link" href="#conteudo">Saltar para o conteúdo</a><div id="crt">'+header(slug)+body+((FOOT.replace('<a href="artigos.html">Voltar à Biblioteca ↑</a>','') if slug=='artigos' else FOOT) if fm.get('footer')=='1' else '')+'</div>'+tail
     put(OUT+'/%s.html'%slug,page)
     txt=strip(re.sub(r'<aside.*?</aside>|<nav class="pn".*?</nav>','',body,flags=re.S))
     h1=re.search(r'<h1[^>]*>(.*?)</h1>',body,re.S)
