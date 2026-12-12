@@ -48,7 +48,7 @@ def header(cur):
         +top('microcomputadores','Microcomputadores')+top('artigos','Biblioteca')+top('linha-do-tempo','Timeline retro')+top('sobre','Sobre')+'</nav></div></header>')
 
 def global_sidebar(cur):
-    groups=[('Arquivo',[('index','Início'),('artigos','Biblioteca'),('linha-do-tempo','Cronologia'),('sobre','Sobre')]),('Bancada',[('microcomputadores','Microcomputadores'),('z80-mbc2','Z80-MBC2'),('eletronica','Electrónica'),('adau1701','ADAU1701'),('retro-audio-scope','Osciloscópio de áudio'),('part-db','Part-DB')]),('Museu',[('projetos','Colecção'),('retro-simh','Retro-SIMH'),('mainframes','Mainframes'),('86box','86Box')]),('Infraestrutura',INFRA),('Serviços',SERV+CASOS)]
+    groups=[('Wiki',[('index','Início'),('artigos','Biblioteca'),('linha-do-tempo','Cronologia'),('sobre','Sobre')]),('Bancada',[('microcomputadores','Microcomputadores'),('z80-mbc2','Z80-MBC2'),('eletronica','Electrónica'),('adau1701','ADAU1701'),('retro-audio-scope','Osciloscópio de áudio'),('part-db','Part-DB')]),('Museu',[('projetos','Colecção'),('retro-simh','Retro-SIMH'),('mainframes','Mainframes'),('86box','86Box')]),('Infraestrutura',INFRA),('Serviços',SERV+CASOS)]
     return '<aside class="archive-nav" aria-label="Navegação do site"><details open><summary>Explorar a Wiki</summary><nav>'+''.join('<div class="archive-nav-group"><h2>'+t+'</h2>'+''.join(link(i,cur) for i in L)+'</div>' for t,L in groups)+'</nav></details></aside>'
 
 def sidebar(cur):
@@ -84,8 +84,8 @@ def section_sidebar(body,slug):
 def parse(p):
     t=rd(p); m=re.match(r'---\n(.*?)\n---\n',t,re.S)
     return dict(l.split(': ',1) for l in m.group(1).split('\n') if ': ' in l),t[m.end():]
-STRIP='<div class="redesign-strip"><span class="strip-time">ESTAÇÃO 2026 / ARQUIVO DE EXPERIÊNCIAS</span><span>Redes · sistemas antigos · serviços · testes reais   <a href="linha-do-tempo.html">Explorar timeline ↗</a></span></div>'
-FOOT='<footer><div class="wrap"><span>© 2026 Nuno Brandão · Wiki pessoal e técnica</span><span class="wiki-visit-counter" hidden>Visitas ao arquivo <output aria-label="Total de visitas"></output></span><a href="artigos.html">Voltar à Biblioteca ↑</a></div></footer>'
+STRIP='<div class="redesign-strip"><span class="strip-time">ESTAÇÃO 2026 / LABORATÓRIO &amp; MUSEU</span><span>Redes · sistemas antigos · serviços · testes reais   <a href="linha-do-tempo.html">Explorar timeline ↗</a></span></div>'
+FOOT='<footer class="wiki-global-footer"><div class="wrap"><span class="wiki-footer-credit">© 2026 Nuno Brandão · Wiki pessoal e técnica</span><span class="wiki-visit-counter" hidden>Visitas à Wiki <output aria-label="Total de visitas"></output></span><a class="wiki-footer-link" href="artigos.html">Voltar à Biblioteca ↑</a></div></footer>'
 # 1) CSS único com versão automática
 os.makedirs(OUT+'/assets/css',exist_ok=True)
 if OUT!=ROOT: shutil.copytree(ROOT+'/assets',OUT+'/assets',dirs_exist_ok=True)
@@ -116,7 +116,7 @@ for f in sorted(os.listdir(ROOT+'/src/pages')):
     title,desc=fm['title'],fm['description']
     og=os.path.exists(OUT+'/assets/img/og.png')
     head=('<!DOCTYPE html><html lang="pt-PT" data-theme="arquivo"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10191f">'
-      '<title>%s</title><meta name="description" content="%s"><meta property="og:type" content="website"><meta property="og:locale" content="pt_PT"><meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s%s.html"><link rel="canonical" href="%s%s.html">'%(title,esc(desc),esc(title),esc(desc),BASE,slug,BASE,slug)
+      '<title>%s</title><meta name="description" content="%s"><meta property="og:type" content="website"><meta property="og:locale" content="pt_PT"><meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s%s.html"><link rel="canonical" href="%s%s.html">'%(esc(title),esc(desc),esc(title),esc(desc),BASE,slug,BASE,slug)
       +('<meta property="og:image" content="%sassets/img/og.png"><meta name="twitter:card" content="summary_large_image">'%BASE if og else '')
       +'<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml"><script>try{var t=localStorage.getItem("wiki-theme");if([\"arquivo\",\"verde\",\"hercules\",\"mf3270\",\"mf3279\",\"nextstep\",\"os2warp\",\"solaris\"].indexOf(t)!==-1)document.documentElement.dataset.theme=t}catch(e){}</script>'
       '<link rel="stylesheet" href="assets/css/site.css?v=%s">'%V['css/site.css']
@@ -124,7 +124,7 @@ for f in sorted(os.listdir(ROOT+'/src/pages')):
     js=''.join('<script defer src="assets/js/%s"></script>'%j for j in fm.get('js','').split(',') if j)
     tail=('<div class="crt-tint" aria-hidden="true"></div><div class="crt-lines" aria-hidden="true"></div>'
       '<script defer src="assets/js/visit-counter.js"></script><script defer src="assets/js/search-index.js"></script><script defer src="assets/js/site.js?v=%s"></script><script defer src="assets/js/wiki-nav.js?v=%s"></script><script defer src="assets/js/gallery-modal-20261113.js?v=%s"></script>%s</body></html>'%(V['js/site.js'],V['js/wiki-nav.js'],V['js/gallery-modal-20261113.js'],js))
-    page=head+'<body><a class="skip-link" href="#conteudo">Saltar para o conteúdo</a><div id="crt">'+header(slug)+body+((FOOT.replace('<a href="artigos.html">Voltar à Biblioteca ↑</a>','') if slug=='artigos' else FOOT) if fm.get('footer')=='1' else '')+'</div>'+tail
+    page=head+'<body><a class="skip-link" href="#conteudo">Saltar para o conteúdo</a><div id="crt">'+header(slug)+body+((FOOT.replace('<a class="wiki-footer-link" href="artigos.html">Voltar à Biblioteca ↑</a>','') if slug=='artigos' else FOOT) if fm.get('footer')=='1' else '')+'</div>'+tail
     put(OUT+'/%s.html'%slug,page)
     txt=strip(re.sub(r'<aside.*?</aside>|<nav class="pn".*?</nav>','',body,flags=re.S))
     h1=re.search(r'<h1[^>]*>(.*?)</h1>',body,re.S)

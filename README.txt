@@ -117,3 +117,7 @@ V71 — espaçamentos comuns dos artigos e contador opcional GoatCounter.
 Para activar: criar conta em https://www.goatcounter.com/, indicar https://nmbb.github.io/wiki/ como site, activar Allow adding visitor counts on your website e preencher const code em assets/js/visit-counter.js com o código público da conta. O contador fica oculto até receber dados reais; não funciona offline. TOTAL é o total do site, não visitantes únicos vitalícios.
 
 V72 — GoatCounter configurado com nmbb-wiki. Activar a opção de contador público nas definições do serviço.
+
+V74 — identidade Laboratório & Museu; contador com legenda Visitas à Wiki. Mantidos identificadores internos dos temas e integração GoatCounter.
+
+V75: rodapé comum nas 46 páginas, incluindo Sobre e Timeline. Contador centrado em grelha de três colunas nos oito temas; disposição vertical até 720 px.
