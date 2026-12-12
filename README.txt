@@ -108,3 +108,7 @@ Versão 68a: demonstração visual do planeamento da bancada com estilo de cader
 V69 — Caderno de bancada com datas indicativas e ideia de experiências autónomas com 8051.
 
 V68c (base: V69, variante experimental V68b): menu superior recuperado; índice local e caderno de bancada mantidos; série SIMPLE acrescentada às ideias futuras. Sem contador de visitas.
+
+V69 (base V68c, 12/12/2026): actualização do estado das montagens, segundo Z80 para oferta e secção de descobertas «Se o dia tivesse 72 horas...». Sem alterações ao menu ou aos temas.
+
+V70 (12/12/2026): dois ATmega32A já disponíveis, terceiro encomendado para reserva e uma SRAM AS6C4008-55PCN a caminho para o 68k-MBC.
