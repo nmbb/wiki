@@ -130,3 +130,11 @@ html[data-theme="arquivo"] body #crt :is(footer,.site-footer,.home-footer) a:foc
 html[data-theme="arquivo"] body #crt .relay-article table :is(th,td) {padding:8px 12px!important;}
 html[data-theme="arquivo"] body #crt .relay-article table:not(.relay-truth) {width:auto;max-width:100%;border-collapse:collapse;}
 @media(max-width:600px){html[data-theme="arquivo"] body #crt :is(footer,.site-footer,.home-footer){width:calc(100% - 32px)!important;}}
+
+/* V77: coleção editorial sobre fundo escuro (sem alterar o layout). */
+html[data-theme="arquivo"] body #crt .museum-home .museum-card {color:#e4eee6!important;background:transparent!important;border-bottom-color:#506461!important;-webkit-text-fill-color:#e4eee6!important;}
+html[data-theme="arquivo"] body #crt .museum-home .museum-card h3 {color:#e4eee6!important;-webkit-text-fill-color:#e4eee6!important;}
+html[data-theme="arquivo"] body #crt .museum-home .museum-card p {color:#bacbc6!important;-webkit-text-fill-color:#bacbc6!important;}
+html[data-theme="arquivo"] body #crt .museum-home .museum-card :is(.museum-label,.museum-link) {color:#a9d8bd!important;-webkit-text-fill-color:#a9d8bd!important;}
+html[data-theme="arquivo"] body #crt .museum-home .museum-card:is(:hover,:focus-visible) :is(h3,.museum-link) {color:#fff!important;-webkit-text-fill-color:#fff!important;}
+html[data-theme="arquivo"] body #crt .museum-home .museum-card:focus-visible {outline:2px solid #a9d8bd!important;outline-offset:3px;}

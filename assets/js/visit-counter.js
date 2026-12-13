@@ -1,7 +1,7 @@
 /* V71: set the public GoatCounter site code here; no API keys needed. */
 (() => {
   const code = 'nmbb-wiki'; // Public GoatCounter site code
-  if (!/^[a-z0-9][a-z0-9-]*$/.test(code) || location.protocol !== 'https:' || location.hostname !== 'nmbb.github.io') return;
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(code) || location.protocol !== 'https:' || !['wiki.ct1jqj.eu', 'nmbb.github.io'].includes(location.hostname)) return;
   const base = `https://${code}.goatcounter.com`;
   const script = document.createElement('script');
   script.async = true;
