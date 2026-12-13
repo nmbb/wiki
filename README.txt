@@ -121,3 +121,5 @@ V72 — GoatCounter configurado com nmbb-wiki. Activar a opção de contador pú
 V74 — identidade Laboratório & Museu; contador com legenda Visitas à Wiki. Mantidos identificadores internos dos temas e integração GoatCounter.
 
 V75: rodapé comum nas 46 páginas, incluindo Sobre e Timeline. Contador centrado em grelha de três colunas nos oito temas; disposição vertical até 720 px.
+
+Versão 76: chegada de componentes para duas montagens Z80-MBC2; fotografia original e versão ilustrativa reorganizada com IA.
