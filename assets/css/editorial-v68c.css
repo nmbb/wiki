@@ -84,3 +84,25 @@ html[data-theme] body #crt .wiki-global-footer .wiki-visit-counter output {color
  html[data-theme] body #crt .wiki-global-footer .wiki-visit-counter {grid-column:1;grid-row:2;justify-self:center;text-align:center;}
  html[data-theme] body #crt .wiki-global-footer .wiki-footer-link {grid-column:1;grid-row:3;justify-self:center;text-align:center;}
 }
+
+/* v82 — Ritmo vertical dos artigos, independente do tema.
+   Apenas blocos editoriais: não altera o interior dos cartões nem a home. */
+html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid) {
+  margin-block: 1.15rem 1.45rem !important;
+}
+html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid) + :is(p,ul,ol,div) {
+  margin-top: 1.15rem !important;
+}
+html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid) + :is(h2,h3,h4) {
+  margin-top: 1.8rem !important;
+}
+html[data-theme] body #crt .wiki-sheet main.content > section > :is(h2,h3,h4) + :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll) {
+  margin-top: 1rem !important;
+}
+/* Tabelas dentro de caixas: espaço em relação ao texto que se segue. */
+html[data-theme] body #crt .wiki-sheet main.content table + :is(p,ul,ol) {
+  margin-top: 1.15rem !important;
+}
+html[data-theme] body #crt .wiki-sheet main.content table + :is(h2,h3,h4) {
+  margin-top: 1.8rem !important;
+}
