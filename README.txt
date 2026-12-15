@@ -127,3 +127,5 @@ V75: rodapé comum nas 46 páginas, incluindo Sobre e Timeline. Contador centrad
 Versão 76: chegada de componentes para duas montagens Z80-MBC2; fotografia original e versão ilustrativa reorganizada com IA.
 
 V77 — 2026-12-13: contraste da coleção no tema Arquivo, domínio personalizado, metadados canónicos e GoatCounter (mesmo código nmbb-wiki; ambos os hosts autorizados no script).
+
+V85 — Ordem dos artigos de eletrónica segundo a sequência de registo na Wiki: Osciloscópio, Part-DB, ADAU1701 e WebRadio. Datas históricas preservadas no conteúdo; registo de dezembro identificado nos artigos recuperados.
