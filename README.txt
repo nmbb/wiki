@@ -1,3 +1,5 @@
+V100b — Base v100. Referência à Tang Nano 9K pedida como prenda de Natal no artigo FPGA e na página Sobre. Sem alterações aos temas ou ao layout.
+
 V84 — WebRadio: artigo de 2020 revisitado em Dezembro de 2026, duas fotografias originais e ficheiro Python histórico para download. Nova montagem ESP32-WROVER ainda em preparação. Integração na Electrónica, Biblioteca, menus e pesquisa. Base v83; temas preservados.
 
 V68 — Cronograma indicativo de montagem e testes, Dezembro de 2026 a Abril de 2027, separado da cronologia histórica.
