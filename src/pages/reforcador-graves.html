@@ -1,0 +1,31 @@
+---
+title: Do TDA1514A ao DSP — Mais de 30 anos a reforçar os graves | Laboratório & Museu
+description: Uma montagem dos anos 90, baseada no TVBB de Newton C. Braga, e o que mudou com o processamento digital de áudio.
+css: 
+js: 
+strip: 1
+footer: 1
+---
+<div class="wiki-sheet"><div class="top"><div class="wrap"><p class="eyebrow">Electrónica · Fundo do baú</p><h1>Do TDA1514A ao DSP — Mais de 30 anos a reforçar os graves</h1><p class="lead">De um reforçador de graves publicado em 1992 às experiências de áudio digital de 2026.</p></div></div><div class="wrap"><div class="breadcrumb"><a href="index.html">Início</a> › <a href="eletronica.html">Electrónica</a> › <a href="eletronica.html#sec-fundo-do-bau">Fundo do baú</a> › Reforçador de graves</div><div class="layout"><main class="content">
+<section><h2>Mais uma do fundo do baú</h2>
+<p>Depois de reencontrar o artigo do <a href="temporizador-sequencial.html">temporizador sequencial</a>, lembrei-me de outra montagem que fiz nos anos 90 e que, por sinal, funcionou bastante bem: um reforçador de graves. Recordava-me do integrado que fazia de andar final, o TDA1514A, mas já não sabia em que número da revista tinha saído o artigo.</p>
+<p>Depois de alguma pesquisa, lá apareceu ele! E, curiosamente, na edição imediatamente a seguir à do temporizador. Trata-se do TVBB (TV Bass-Booster), um projecto de Newton C. Braga publicado na revista <em>Saber Eletrônica</em>, n.º 236, de Setembro de 1992.</p>
+<p>A ideia era melhorar a reprodução dos graves dos televisores, mas o circuito podia perfeitamente ser utilizado com outras fontes de áudio. Lembro-me bem desta montagem e dos bons resultados que obtive com ela.</p></section>
+<section><h2>O reforçador de graves de 1992</h2>
+<p>O princípio de funcionamento não tinha nada de particularmente complicado. Antes do amplificador de potência havia um filtro passa-baixo, que deixava passar as frequências mais baixas e atenuava as restantes. Um potenciómetro permitia ajustar a intensidade dos graves.</p>
+<p>O filtro recorria a um amplificador operacional <strong>TL080</strong>, enquanto o andar de potência era assegurado pelo <strong>TDA1514A</strong>, da Philips. Segundo o artigo, o circuito fornecia 40 W RMS a 4 Ω, ou 28 W a 8 Ω, nas condições de alimentação propostas.</p>
+<div style="border:1px solid currentColor;border-radius:8px;padding:16px;margin:18px 0;overflow-wrap:anywhere"><strong>Entrada de áudio → Filtro passa-baixo (TL080) → Controlo de nível → Amplificador (TDA1514A) → Altifalante de graves</strong></div>
+<p>A frequência de corte indicada no artigo era de 500 Hz, com uma atenuação de 12 dB por oitava. A escolha de uma frequência de corte mais baixa dependia dos valores dos componentes do filtro. Os 500 Hz do projecto original são, aliás, um valor bastante acima do que normalmente se utiliza hoje num subwoofer.</p>
+<p>Na altura, se quisesse experimentar outra frequência, lá tinha de ir procurar condensadores de outros valores e substituí-los. E depois era voltar a ouvir para perceber se o resultado me agradava mais ou menos. Era assim que se ia aprendendo!</p></section>
+<section><h2>Mais de 30 anos depois</h2>
+<p>Ao reencontrar este artigo, foi impossível não estabelecer uma ligação com as experiências que fiz em 2026 com o <a href="adau1701.html">ADAU1701</a>. A finalidade de um filtro digital não é muito diferente da de um filtro analógico. A grande diferença está na forma como obtemos e alteramos a resposta desse filtro.</p>
+<p>Com um DSP, como o ADAU1701, a coisa passa a ser bem diferente. Basta prever no programa um filtro passa-baixo com frequência de corte ajustável e associar-lhe um potenciómetro. A posição do potenciómetro é lida por uma entrada analógica e convertida num parâmetro do algoritmo que ajusta os coeficientes do filtro em tempo real. Rodamos o botão e ouvimos imediatamente o resultado, sem trocar um único condensador nem andar a modificar ou a gravar novamente o programa de cada vez.</p>
+<p>A título de comparação, vejamos o que mudou:</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Nos anos 90</th><th>Actualmente, com um DSP</th></tr></thead><tbody><tr><td>O filtro era definido pelas resistências e pelos condensadores.</td><td>O filtro é definido pelos seus coeficientes.</td></tr><tr><td>Para experimentar outra frequência, substituíam-se componentes.</td><td>Basta rodar um potenciómetro: o algoritmo ajusta a frequência em tempo real.</td></tr><tr><td>Para acrescentar filtros ou funções, era geralmente necessário acrescentar circuitos.</td><td>Podemos acrescentar blocos de processamento, dentro dos recursos disponíveis.</td></tr></tbody></table></div>
+<p>O DSP não dispensa, naturalmente, o amplificador de potência nem um altifalante adequado. Aquilo que substitui, neste caso, é sobretudo o circuito de filtragem e os respectivos controlos de áudio.</p>
+<p>Não estou com isto a dizer que a montagem de 1992 perdeu o interesse. Pelo contrário! É precisamente por ter feito montagens destas que hoje acho tanta piada a experimentar os DSP. O ferro de soldar continua na bancada, mas para mudar a frequência de corte já não tenho de o ligar. :)</p></section>
+<section><h2>O artigo original</h2>
+<p>Newton C. Braga, <em>TVBB – TV Bass-Booster</em>, revista <em>Saber Eletrônica</em>, n.º 236, Setembro de 1992. O artigo contém o esquema eléctrico, as características do circuito, a montagem e a lista de material.</p>
+<p><a href="https://www.worldradiohistory.com/INTERNATIONAL/Saber%20Electronica/Saber-Electronica-236.pdf#page=8" target="_blank" rel="noopener">Consultar o artigo na revista original (World Radio History) →</a></p>
+<p>Para já fica a recordação da montagem dos anos 90. A experiência com o ADAU1701 é um projecto distinto; não se trata ainda de uma nova versão deste reforçador de graves.</p></section>
+</main><aside class="sidebar wiki-sidebar-v2" aria-label="Navegação da Wiki"></aside></div></div></div>
