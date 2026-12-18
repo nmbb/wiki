@@ -1,0 +1,31 @@
+---
+title: Do fundo do baú — Um temporizador sequencial | Laboratório & Museu
+description: Um temporizador de Newton C. Braga publicado em 1992, montado por volta de 1994–95, e a minha primeira PCB de dupla face.
+css: 
+js: 
+strip: 1
+footer: 1
+---
+<div class="wiki-sheet"><div class="top"><div class="wrap"><p class="eyebrow">Electrónica · Fundo do baú</p><h1>Do fundo do baú — Um temporizador sequencial</h1><p class="lead">Uma montagem de 1994–95, dos primeiros ensaios em breadboard à minha primeira PCB de dupla face.</p></div></div><div class="wrap"><div class="breadcrumb"><a href="index.html">Início</a> › <a href="eletronica.html">Electrónica</a> › <a href="eletronica.html#sec-fundo-do-bau">Fundo do baú</a> › Temporizador sequencial</div><div class="layout"><main class="content">
+<section><h2>Enquanto folheava umas revistas antigas...</h2>
+<p>Enquanto folheava umas revistas antigas de electrónica, deparei-me com um artigo de Newton C. Braga que me fez recuar uns bons anos: um temporizador sequencial para cargas de potência. Lembro-me de ter feito esta montagem algures entre 1994 e 1995. Aliás, da mesma revista recordo-me também de um artigo sobre um inversor de vídeo.</p>
+<p>O artigo é de 1992, mas convém recordar que as revistas brasileiras de electrónica nem sempre chegavam a Portugal na altura em que eram publicadas. Era normal chegarem com alguns meses de atraso e, por vezes, até um ano depois. Daí que a data de publicação nem sempre correspondesse à data em que fazíamos as montagens.</p>
+<p>Hoje basta uma pesquisa na Internet para encontrar um circuito. Naquela altura, as revistas eram uma das principais fontes de inspiração para quem gostava de electrónica. E depois de encontrar uma montagem interessante, havia ainda que arranjar os componentes!</p></section>
+<section><h2>Da breadboard à primeira PCB de dupla face</h2>
+<p>Este temporizador também começou por passar pela breadboard e só depois passou para uma placa de circuito impresso. E foi precisamente esta montagem que me levou a fazer a minha primeira PCB de dupla face.</p>
+<p>Até então, fazer uma placa com pistas numa só face já dava algum trabalho. Com duas faces, havia que acrescentar mais uma preocupação: conseguir que os dois desenhos ficassem devidamente alinhados, sobretudo no que dizia respeito aos furos. Hoje, quando mandamos fabricar uma PCB, nem sequer pensamos nisso, mas, para quem fazia as placas em casa, na altura foi um verdadeiro desafio!</p>
+<p>É mais uma das recordações desses tempos em que <a href="soldadura-pcb.html">fabricava as minhas próprias placas de circuito impresso</a>.</p></section>
+<section><h2>O temporizador</h2>
+<p>Ao contrário de um temporizador que nos indica apenas quando termina o tempo programado, este tinha uma sequência de dez LEDs que permitia acompanhar o decorrer da temporização. No final, entrava em funcionamento um aviso sonoro e havia ainda a possibilidade de comandar um relé.</p>
+<p>O circuito não precisava de nenhum microcontrolador, nem de uma linha de código. A lógica era assegurada por dois integrados CMOS, o <strong>CD4093</strong> e o <strong>CD4017</strong>, e meia dúzia de componentes à sua volta.</p>
+<ul><li>O CD4093 contém quatro portas NAND com entradas Schmitt-trigger. Uma delas funciona como oscilador e as restantes tratam do aviso sonoro.</li><li>O CD4017 avança uma posição a cada impulso, fazendo acender sucessivamente os LEDs.</li><li>Um potenciómetro permite ajustar a temporização; no fim da sequência, um transístor pode comandar o relé e o circuito lógico gera o aviso sonoro intermitente.</li></ul>
+<p>O princípio é semelhante ao do <a href="sequenciador-555-4017.html">sequenciador de LEDs com 555 e 4017</a> que também está documentado nesta Wiki, embora aqui se utilize o 4093 para gerar os impulsos e se acrescente uma função de temporização.</p></section>
+<section><h2>Cerca de três décadas depois</h2>
+<p>Hoje seria bastante fácil fazer algo semelhante recorrendo a um microcontrolador. Mas é precisamente por isso que continuo a achar interessantes estas montagens: podemos seguir o funcionamento do circuito desde o oscilador até às saídas do contador e perceber o papel de cada componente.</p>
+<p>E pensar que, tantos anos depois, continuo a fazer experiências com alguns dos mesmos integrados! Mudou muita coisa na bancada, mas o gosto pelas montagens continua por cá.</p>
+<p>Fica assim a primeira recordação desta secção, e havemos de ver o que mais sai do fundo do baú. :)</p></section>
+<section><h2>O artigo que reencontrei</h2>
+<p>O artigo de Newton C. Braga, de 1992, encontra-se disponível no seu próprio site, incluindo o esquema eléctrico, o desenho da placa e a lista de material.</p>
+<p><a href="https://newtoncbraga.com.br/projetos/17937-temporizador-sequencial-para-carga-de-potencia-art2084.html" target="_blank" rel="noopener">Temporizador Sequencial Para Carga de Potência (ART2084) — Newton C. Braga</a></p>
+<p>Para quem quiser voltar a esta montagem, o circuito de comando trabalha em baixa tensão. As aplicações com cargas ligadas à rede eléctrica exigem cuidados e protecções próprias; esta recordação não pretende ser um guia de ligação à rede.</p></section>
+</main><aside class="sidebar wiki-sidebar-v2" aria-label="Navegação da Wiki"></aside></div></div></div>
