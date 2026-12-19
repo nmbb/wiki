@@ -614,3 +614,29 @@ html[data-theme] body #crt[id] > footer.wiki-global-footer .wiki-visit-counter {
     --type-nav:13px;
   }
 }
+
+/* V110 — alinhar o menu global com a largura útil dos artigos.
+   O Experimental já tem uma moldura e alinhamento próprios.
+   Nos restantes temas, a mesma largura e os mesmos resguardos do
+   .wiki-sheet .wrap (1250px / 56px, 32px em ecrãs pequenos). */
+html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap {
+  box-sizing:border-box!important;
+  width:calc(100% - 56px)!important;
+  max-width:1250px!important;
+  margin-inline:auto!important;
+  padding-inline:0!important;
+}
+html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > .brand {
+  padding-inline:0!important;
+}
+html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > nav {
+  padding-inline:0!important;
+}
+html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > nav > a:first-child {
+  padding-inline-start:0!important;
+}
+@media(max-width:700px) {
+  html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap {
+    width:calc(100% - 32px)!important;
+  }
+}
