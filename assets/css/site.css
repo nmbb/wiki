@@ -2866,3 +2866,6 @@ header.bar .brand:focus-visible{outline:2px solid currentColor;outline-offset:3p
 
 /* v60: navegação local dos artigos */
 .wiki-sheet main :is(h2,h3)[id]{scroll-margin-top:110px}.wiki-sidebar-v2 .project-toc a{overflow-wrap:anywhere;white-space:normal}.wiki-sidebar-v2 .project-toc a:focus-visible{text-decoration:underline}
+
+/* V108b: o menu Inicio torna redundante o icone do cabecalho. */
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar .brand {display:none!important;}

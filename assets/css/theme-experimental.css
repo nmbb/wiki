@@ -1,0 +1,324 @@
+html[data-theme="experimental"]{color-scheme:light;--bg:#a6b5c2;--ink:#28323b;--mut:#475866;--line:#b0bec9;--card:#ffffff;--soft:#eef3f6;--ac:#2c5278;--navy:#2c5278;--s-bg:#ffffff;--s-fg:#28323b;--s-dim:#475866;--s-line:#b0bec9;--s-ac:#2c5278;--s-hi:#eef3f6;--footer-center:#a6b5c2;--footer-text:#28323b;--footer-link:#2c5278;}
+html[data-theme="experimental"] body,
+html[data-theme="experimental"] #crt,
+html[data-theme="experimental"] .experience-home,
+html[data-theme="experimental"] .redesign-strip{background:#a6b5c2!important;color:#28323b!important;-webkit-text-fill-color:#28323b!important;border-color:#b0bec9!important;text-shadow:none!important;}
+html[data-theme="experimental"] header.bar,
+html[data-theme="experimental"] .site-header,
+html[data-theme="experimental"] .wiki-submenu,
+html[data-theme="experimental"] .theme-pop,
+html[data-theme="experimental"] .busca-box,
+html[data-theme="experimental"] .busca-box input,
+html[data-theme="experimental"] .busca-box li,
+html[data-theme="experimental"] .wiki-sheet,
+html[data-theme="experimental"] .wiki-sheet > .top,
+html[data-theme="experimental"] .wiki-sheet .content,
+html[data-theme="experimental"] .wiki-sheet .sidebar.wiki-sidebar-v2,
+html[data-theme="experimental"] .home-category,
+html[data-theme="experimental"] .home-timeline-callout,
+html[data-theme="experimental"] .home-stats,
+html[data-theme="experimental"] footer,
+html[data-theme="experimental"] .home-footer{background:#ffffff!important;color:#28323b!important;-webkit-text-fill-color:#28323b!important;border-color:#b0bec9!important;text-shadow:none!important;}
+html[data-theme="experimental"] .home-hero,
+html[data-theme="experimental"] .split-heading{background:#a6b5c2!important;color:#28323b!important;-webkit-text-fill-color:#28323b!important;border-color:#b0bec9!important;text-shadow:none!important;}
+html[data-theme="experimental"] .home-hero :is(h1,em,p,.kicker),
+html[data-theme="experimental"] .split-heading :is(h2,p,.section-kicker),
+html[data-theme="experimental"] .home-stats :is(strong,span),
+html[data-theme="experimental"] .home-category :is(h3,p,small,.big-icon,.arrow),
+html[data-theme="experimental"] .home-timeline-callout :is(h2,p,.section-kicker),
+html[data-theme="experimental"] .wiki-sheet .content :is(h2,h3,h4,p,li),
+html[data-theme="experimental"] .wiki-sheet .top :is(h1,p,.lead,.eyebrow,.article-period),
+html[data-theme="experimental"] .wiki-side-title,
+html[data-theme="experimental"] .theme-pop-title,
+html[data-theme="experimental"] .busca-box small,
+html[data-theme="experimental"] header.bar .brand{color:#28323b!important;-webkit-text-fill-color:#28323b!important;text-shadow:none!important;}
+html[data-theme="experimental"] .wiki-sheet .content :is(.panel,.note,.card,.callout,.figure,figure,.pfs-learning,.wan-hero,.wan-scenario,.pfs-network,.pfs-flow,.pfs-flow-step,.pfs-network-fw,.pfs-network-switch,.related-link-card,.glossary-grid>div,details,pre,.pfs-caveat,.wan-caveat,.wan-summary-pill,.pfs-flow-decisions>div),
+html[data-theme="experimental"] .wiki-sheet .content :is(th,td),
+html[data-theme="experimental"] .wiki-sheet .content figcaption,
+html[data-theme="experimental"] .wiki-sheet .content code:not(pre code),
+html[data-theme="experimental"] .article-topic-tag,
+html[data-theme="experimental"] .wiki-sheet .breadcrumb{background:#eef3f6!important;color:#28323b!important;-webkit-text-fill-color:#28323b!important;border-color:#b0bec9!important;text-shadow:none!important;}
+html[data-theme="experimental"] .wiki-sheet .content :is(.panel,.note,.card,.callout,.figure,.pfs-learning,.wan-hero,.wan-scenario,.pfs-network,.pfs-flow,.glossary-grid>div,details) :is(h2,h3,h4,p,li,small,strong,span,figcaption,summary),
+html[data-theme="experimental"] .wiki-sheet .content :is(th,td) :is(span,strong,small),
+html[data-theme="experimental"] .wiki-sheet .content :is(.muted,.small,.pfs-source,.explainer-label){color:#28323b!important;-webkit-text-fill-color:#28323b!important;text-shadow:none!important;}
+html[data-theme="experimental"] header.bar nav :is(a,summary),
+html[data-theme="experimental"] .wiki-sheet .sidebar.wiki-sidebar-v2 a,
+html[data-theme="experimental"] .wiki-sheet .content a,
+html[data-theme="experimental"] .wiki-sheet .breadcrumb a,
+html[data-theme="experimental"] footer a,
+html[data-theme="experimental"] .home-footer a,
+html[data-theme="experimental"] .redesign-strip a,
+html[data-theme="experimental"] .busca-box a{color:#2c5278!important;-webkit-text-fill-color:#2c5278!important;text-shadow:none!important;}
+html[data-theme="experimental"] .home-btn,
+html[data-theme="experimental"] .wiki-sheet .button,
+html[data-theme="experimental"] .tool-btn,
+html[data-theme="experimental"] .theme-pop button,
+html[data-theme="experimental"] .project-toolbar button{background:#eef3f6!important;color:#28323b!important;-webkit-text-fill-color:#28323b!important;border-color:#b0bec9!important;text-shadow:none!important;}
+html[data-theme="experimental"] header.bar nav :is(a,summary):is(:hover,:focus-visible,[aria-current]),
+html[data-theme="experimental"] header.bar nav .wiki-menu[open]>summary,
+html[data-theme="experimental"] header.bar nav .wiki-submenu a:is(:hover,:focus-visible,.cur,[aria-current]),
+html[data-theme="experimental"] .wiki-sheet .sidebar.wiki-sidebar-v2 a:is(:hover,:focus-visible,.cur,[aria-current]),
+html[data-theme="experimental"] .theme-pop button:is(:hover,:focus-visible,[aria-pressed="true"]),
+html[data-theme="experimental"] .home-btn:is(:hover,:focus-visible),
+html[data-theme="experimental"] .wiki-sheet .button:is(:hover,:focus-visible),
+html[data-theme="experimental"] .tool-btn:is(:hover,:focus-visible),
+html[data-theme="experimental"] .busca-box a:is(:hover,[aria-selected="true"]){background:#2c5278!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;border-color:#b0bec9!important;text-shadow:none!important;}
+html[data-theme="experimental"] .hero-terminal,
+html[data-theme="experimental"] .terminal-top,
+html[data-theme="experimental"] .terminal-content,
+html[data-theme="experimental"] .terminal-foot{background:#263a40!important;color:#e4e9d8!important;-webkit-text-fill-color:#e4e9d8!important;border-color:#b0bec9!important;text-shadow:none!important;}
+html[data-theme="experimental"] .hero-terminal :is(strong,span){color:#e4e9d8!important;-webkit-text-fill-color:#e4e9d8!important;text-shadow:none!important;}
+html[data-theme="experimental"] .hero-terminal .positive{color:#a9efbf!important;-webkit-text-fill-color:#a9efbf!important;text-shadow:none!important;}
+html[data-theme="experimental"] .hero-terminal .negative{color:#ffb1b1!important;-webkit-text-fill-color:#ffb1b1!important;text-shadow:none!important;}
+html[data-theme="experimental"] .home-category:hover{background:#eef3f6!important;border-color:#2c5278!important;}
+html[data-theme="experimental"] .crt-tint,
+html[data-theme="experimental"] .crt-lines{display:none!important;}
+html[data-theme="experimental"] :focus-visible{outline:2px solid #2c5278!important;outline-offset:3px;}
+html[data-theme="experimental"] .home-category,
+html[data-theme="experimental"] .home-btn,
+html[data-theme="experimental"] .wiki-sheet .button,
+html[data-theme="experimental"] .theme-pop button{box-shadow:inset 1px 1px 0 #ffffff,inset -1px -1px 0 #b0bec9!important;}
+
+/* Patch de demo: mais separação visual e melhor leitura */
+html[data-theme="experimental"] .split-heading{align-items:center!important;gap:34px!important}
+html[data-theme="experimental"] .split-heading>div{flex:1 1 0;max-width:58rem}
+html[data-theme="experimental"] .split-heading h2,
+html[data-theme="experimental"] .home-hero h1,
+html[data-theme="experimental"] .home-timeline-callout h2{line-height:1.08!important;letter-spacing:-.03em!important;text-wrap:balance}
+html[data-theme="experimental"] .split-heading p{max-width:28rem!important;line-height:1.65!important;color:#405466!important}
+html[data-theme="experimental"] .home-stats,
+html[data-theme="experimental"] .home-category,
+html[data-theme="experimental"] .home-timeline-callout,
+html[data-theme="experimental"] .wiki-sheet,
+html[data-theme="experimental"] .wiki-sheet .sidebar,
+html[data-theme="experimental"] .wiki-sheet .content :is(.panel,.note,.card,.figure,details,.article-item),
+html[data-theme="experimental"] .wiki-submenu{box-shadow:inset 1px 1px 0 #ffffff,inset -1px -1px 0 #b0bec9!important}
+html[data-theme="experimental"] .home-stats{background:#f5f8fa!important}
+html[data-theme="experimental"] .home-category{background:#ffffff!important}
+html[data-theme="experimental"] .home-timeline-callout{background:#f4f7fa!important}
+html[data-theme="experimental"] .home-category:hover{background:#e3edf5!important;border-color:#2c5278!important}
+html[data-theme="experimental"] .home-category p,
+html[data-theme="experimental"] .home-timeline-callout p,
+html[data-theme="experimental"] .home-stats span{color:#475866!important}
+
+
+/* Caixa para o primeiro bloco da home */
+html[data-theme="experimental"] .home-hero{
+  background:#f4f7fa!important;
+  border:1px solid #b0bec9!important;
+  border-radius:26px!important;
+  padding:48px 42px!important;
+  margin:34px 0 30px!important;
+  box-shadow:inset 1px 1px 0 #ffffff,inset -1px -1px 0 #b0bec9!important;
+}
+html[data-theme="experimental"] .home-hero>div:first-child{padding-right:10px}
+html[data-theme="experimental"] .home-hero .kicker{letter-spacing:.22em!important}
+html[data-theme="experimental"] .home-hero h1{margin-top:10px!important;margin-bottom:18px!important}
+html[data-theme="experimental"] .home-hero .intro{max-width:38rem!important;line-height:1.7!important}
+
+/* Submenus: fundo e texto definidos em conjunto */
+html[data-theme="experimental"] header.bar nav details.wiki-menu .wiki-submenu{background:#ffffff!important;border-color:#b0bec9!important;color:#28323b!important;-webkit-text-fill-color:#28323b!important;}
+html[data-theme="experimental"] header.bar nav details.wiki-menu .wiki-submenu a{background:transparent!important;color:#28323b!important;-webkit-text-fill-color:#28323b!important;text-shadow:none!important;opacity:1!important;}
+html[data-theme="experimental"] header.bar nav details.wiki-menu .wiki-submenu a:is(:hover,:focus-visible,:active,.cur,[aria-current="page"]){background:#2c5278!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;}
+html[data-theme="experimental"] header.bar nav details.wiki-menu .wiki-submenu a:focus-visible{outline:2px solid #b0bec9!important;outline-offset:-2px;}
+
+/* 2026-11-26 — contraste da cronologia, sem alterar layout. */
+html[data-theme="experimental"] body main.timeline-page :is(.timeline-detail,.hex-timeline .note){background:#1b2b33!important;color:#f2f5f5!important;-webkit-text-fill-color:#f2f5f5!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page :is(.timeline-detail,.hex-timeline .note) :is(h2,h3,h4,strong,b,em,span,p,small,li){color:#f2f5f5!important;-webkit-text-fill-color:#f2f5f5!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .timeline-detail p{color:#d6e1e1!important;-webkit-text-fill-color:#d6e1e1!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .timeline-detail .time-label{color:#e4e9d8!important;-webkit-text-fill-color:#e4e9d8!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page :is(.timeline-detail,.hex-timeline .note) a{color:#ffe799!important;-webkit-text-fill-color:#ffe799!important;opacity:1!important;text-shadow:none!important;text-decoration:underline!important;}
+html[data-theme="experimental"] body main.timeline-page :is(.timeline-detail,.hex-timeline .note) a:is(:hover,:focus-visible,:active,:visited){color:#ffe799!important;-webkit-text-fill-color:#ffe799!important;opacity:1!important;text-shadow:none!important;text-decoration:underline!important;}
+html[data-theme="experimental"] body main.timeline-page :is(.timeline-detail,.hex-timeline .note) a:focus-visible{outline:2px solid #ffe799!important;outline-offset:3px;}
+html[data-theme="experimental"] body main.timeline-page :is(.timeline-references,.timeline-references p,.timeline-references span,.timeline-intro p,.timeline-intro em){color:#28323b!important;-webkit-text-fill-color:#28323b!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .timeline-references a{color:#214552!important;-webkit-text-fill-color:#214552!important;opacity:1!important;text-shadow:none!important;text-decoration:underline;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline :is(.filters,.navigation) button{background:#f7fafb!important;color:#243c4a!important;-webkit-text-fill-color:#243c4a!important;opacity:1!important;text-shadow:none!important;border-color:#879ba7!important;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline :is(.filters,.navigation) button:is(:hover,:focus-visible,:active,[aria-pressed=true]){background:#234b65!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;opacity:1!important;text-shadow:none!important;border-color:#234b65!important;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment .markers .platform{background:#e5edf1!important;color:#243c4a!important;-webkit-text-fill-color:#243c4a!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment[data-state=ok] .markers .state{background:#206645!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment[data-state=test] .markers .state{background:#f0c36a!important;color:#382700!important;-webkit-text-fill-color:#382700!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment[data-state=fail] .markers .state{background:#a53a3a!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment .year span{color:#14232b!important;-webkit-text-fill-color:#14232b!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment-link :is(h3,p){color:#243c4a!important;-webkit-text-fill-color:#243c4a!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment-link:hover :is(h3,p),html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment-link:focus-visible :is(h3,p){color:#243c4a!important;-webkit-text-fill-color:#243c4a!important;opacity:1!important;text-shadow:none!important;}
+
+html[data-theme="experimental"] body main.timeline-page .hex-timeline .moment:nth-child(6n+4) .year span{color:#fff!important;-webkit-text-fill-color:#fff!important;}
+
+/* 2026-11-27 — superfícies, etiquetas e texto (auditoria de todas as páginas). */
+html[data-theme="experimental"] body .wiki-sheet .pn a small{color:#28323b!important;-webkit-text-fill-color:#28323b!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body .wiki-sheet .content :is(.status-legend>div,.incident-hero,.banana-conclusion,.banana-flow,.nt4-direct-link) :is(h2,h3,p,strong,span,small,b,a){color:#f4f8ff!important;-webkit-text-fill-color:#f4f8ff!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body .wiki-sheet .content .banana-flow :is(b,span){color:#f4f8ff!important;-webkit-text-fill-color:#f4f8ff!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.page:has(> .about-hero) .three .card :is(h3,p,.card-icon,a){color:#f4f8ff!important;-webkit-text-fill-color:#f4f8ff!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.page .cta a.pill{color:#f4f8ff!important;-webkit-text-fill-color:#f4f8ff!important;opacity:1!important;text-shadow:none!important;background:#28323b!important;}
+html[data-theme="experimental"] body .wiki-sheet .content code:not(pre code){color:#28323b!important;-webkit-text-fill-color:#28323b!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body .wiki-sheet .content :is(.banana-conclusion,.nt4-direct-link) a:is(:hover,:focus-visible){color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body .redesign-strip a{color:#244a70!important;-webkit-text-fill-color:#244a70!important;opacity:1!important;text-shadow:none!important;}
+
+/* 2026-11-27 — superfícies, etiquetas e texto (auditoria de todas as páginas). */
+html[data-theme="experimental"] body .skip-link{color:#28323b!important;-webkit-text-fill-color:#28323b!important;opacity:1!important;text-shadow:none!important;background:#ffffff!important;}
+html[data-theme="experimental"] body .skip-link:is(:focus,:focus-visible){color:#28323b!important;-webkit-text-fill-color:#28323b!important;opacity:1!important;text-shadow:none!important;background:#ffffff!important;}
+
+/* Revisão complementar — componentes partilhados e estados. */
+html[data-theme="experimental"] body .wiki-sheet .content .status-legend .project-status{color:#28323b!important;-webkit-text-fill-color:#28323b!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body .wiki-sheet .content figure figcaption code:not(pre code){color:#28323b!important;-webkit-text-fill-color:#28323b!important;opacity:1!important;text-shadow:none!important;}
+
+/* Revisão complementar — componentes partilhados e estados. */
+html[data-theme="experimental"] body header.bar nav>a:not([aria-current]):not(:hover):not(:focus-visible){color:#244a70!important;-webkit-text-fill-color:#244a70!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body main.page .breadcrumb a{color:#244a70!important;-webkit-text-fill-color:#244a70!important;opacity:1!important;text-shadow:none!important;}
+
+/* Legendas e componentes com regras locais de maior especificidade. */
+html[data-theme="experimental"] body .wiki-sheet .content :is(#retro,#linux-retro) .retro-uniform-shots figcaption code{color:#28323b!important;-webkit-text-fill-color:#28323b!important;opacity:1!important;text-shadow:none!important;background:#eef3f6!important;}
+
+/* Legendas e componentes com regras locais de maior especificidade. */
+html[data-theme="experimental"] body footer.footer a:not(:hover):not(:focus-visible){color:#244a70!important;-webkit-text-fill-color:#244a70!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body footer.footer a:is(:hover,:focus-visible){color:#173657!important;-webkit-text-fill-color:#173657!important;opacity:1!important;text-shadow:none!important;}
+
+/* Rodapé comum: mesma superfície de fundo do tema, sem faixa de outro tema. */
+html[data-theme="experimental"] body #crt :is(footer,.site-footer,.home-footer) {
+  background:var(--footer-center)!important; color:var(--footer-text)!important;
+  -webkit-text-fill-color:var(--footer-text)!important; border:0!important;
+  box-shadow:none!important; text-shadow:none!important; opacity:1!important;
+  box-sizing:border-box!important; width:min(1200px,calc(100% - 42px))!important;
+  max-width:100%!important; margin:clamp(12px,2vw,28px) auto 0!important;
+  padding:16px 0!important; min-height:0!important; height:auto!important;
+  font-size:12px!important; line-height:1.55!important;
+  display:flex!important; flex-wrap:wrap!important; justify-content:space-between!important; align-items:center!important; gap:8px 20px!important;
+}
+html[data-theme="experimental"] body #crt :is(footer,.site-footer,.home-footer) .wrap {
+  background:transparent!important; width:100%!important; max-width:none!important; padding:0!important; margin:0!important; display:flex!important; flex-wrap:wrap!important; justify-content:space-between!important; gap:8px 20px!important;
+}
+html[data-theme="experimental"] body #crt :is(footer,.site-footer,.home-footer) :is(span,small,p,div) {color:var(--footer-text)!important;-webkit-text-fill-color:var(--footer-text)!important;background:transparent!important;opacity:1!important;text-shadow:none!important;}
+html[data-theme="experimental"] body #crt :is(footer,.site-footer,.home-footer) a:any-link {color:var(--footer-link)!important;-webkit-text-fill-color:var(--footer-link)!important;background:transparent!important;opacity:1!important;text-shadow:none!important;text-decoration:underline!important;}
+html[data-theme="experimental"] body #crt :is(footer,.site-footer,.home-footer) a:is(:hover,:focus-visible) {color:var(--footer-text)!important;-webkit-text-fill-color:var(--footer-text)!important;background:transparent!important;text-decoration:underline!important;}
+html[data-theme="experimental"] body #crt :is(footer,.site-footer,.home-footer) a:focus-visible {outline:2px solid var(--footer-link)!important;outline-offset:3px;}
+html[data-theme="experimental"] body #crt .relay-article table :is(th,td) {padding:8px 12px!important;}
+html[data-theme="experimental"] body #crt .relay-article table:not(.relay-truth) {width:auto;max-width:100%;border-collapse:collapse;}
+@media(max-width:600px){html[data-theme="experimental"] body #crt :is(footer,.site-footer,.home-footer){width:calc(100% - 32px)!important;}}
+
+/* Experimental — blogue técnico, com identidade própria. */
+
+html[data-theme="experimental"]{--bg:#a6b5c2;--ink:#28323b;--mut:#475866;--line:#c2cdd5;--card:#fff;--soft:#eef3f6;--ac:#28547b;--footer-center:#e8eef3;--footer-text:#35485a;--footer-link:#21486c;background:#a6b5c2}
+html[data-theme="experimental"] body{font-family:Arial,Helvetica,sans-serif!important;letter-spacing:0;font-size:15px;line-height:1.65}
+html[data-theme="experimental"] body:before{display:none}
+html[data-theme="experimental"] body #crt{width:min(1180px,100%);margin:0 auto;background:#f3f5f7!important;min-height:100vh;box-shadow:0 0 16px #32475b45}
+html[data-theme="experimental"] body #crt header.bar{position:relative!important;top:auto!important;width:100%!important;background:#2c5278!important;border:0!important;backdrop-filter:none}
+html[data-theme="experimental"] body #crt header.bar .wrap{position:relative;display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:0!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+html[data-theme="experimental"] body #crt header.bar .brand{grid-column:1/-1;display:flex!important;align-items:center;width:100%!important;box-sizing:border-box;min-height:88px;padding:15px 20px!important;margin:0!important;background:#f5efd9!important;color:#26384a!important;text-decoration:none!important;border-top:7px solid #283746;letter-spacing:0!important}
+html[data-theme="experimental"] body #crt header.bar .brand::before{content:"◈"!important;background:#2c5278!important;color:white!important;border-radius:2px!important;width:38px!important;height:38px!important;margin-right:12px!important;font-size:23px!important}
+html[data-theme="experimental"] body #crt header.bar .brand::after{content:"Laboratório & Museu";font-size:clamp(23px,3vw,34px);font-weight:600;letter-spacing:-.03em;color:#283746}
+html[data-theme="experimental"] body #crt header.bar nav{grid-column:1;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0!important;padding:3px 8px!important;align-self:stretch}
+html[data-theme="experimental"] body #crt header.bar nav > a,
+html[data-theme="experimental"] body #crt header.bar nav > details > summary{color:#fff!important;-webkit-text-fill-color:#fff!important;background:transparent!important;border-radius:0!important;font-size:13px!important;font-weight:500!important;padding:9px 10px!important;line-height:1.4;border-right:1px solid #ffffff25;text-decoration:none!important}
+html[data-theme="experimental"] body #crt header.bar nav > a:is(:hover,:focus-visible,[aria-current]),html[data-theme="experimental"] body #crt header.bar nav > details > summary:is(:hover,:focus-visible),html[data-theme="experimental"] body #crt header.bar nav > details[open] > summary{background:#193b5b!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html[data-theme="experimental"] body #crt header.bar .wiki-submenu{border-radius:0!important;background:#fff!important;box-shadow:0 6px 12px #203c5540!important}
+html[data-theme="experimental"] body #crt header.bar .nav-tools{grid-column:2;align-self:center;margin:0 12px 0 0;gap:4px}
+html[data-theme="experimental"] body #crt header.bar .tool-btn{border:1px solid #d5e0e9!important;background:#f5f7f9!important;color:#26496a!important;-webkit-text-fill-color:#26496a!important;border-radius:3px!important;box-shadow:none!important}
+html[data-theme="experimental"] body #crt header.bar .tool-btn:is(:hover,:focus-visible){background:#dce7f1!important}
+html[data-theme="experimental"] body #crt .theme-pop{background:#fff!important;border-radius:3px!important;box-shadow:0 6px 12px #203c5540!important}
+html[data-theme="experimental"] body #crt .theme-pop button{border-radius:2px!important;box-shadow:none!important}
+html[data-theme="experimental"] body #crt :is(h1,h2,h3,h4,.serif){font-family:Arial,Helvetica,sans-serif!important;letter-spacing:-.02em!important}
+html[data-theme="experimental"] body #crt .wiki-sheet{background:#f3f5f7!important;color:#28323b!important;overflow:visible!important}
+html[data-theme="experimental"] body #crt .wiki-sheet > .top{background:#fff!important;border-bottom:1px solid #c2cdd5!important}
+html[data-theme="experimental"] body #crt .wiki-sheet > .top h1{color:#253d54!important;font-size:clamp(23px,3vw,34px)!important;font-weight:600!important;line-height:1.2!important}
+html[data-theme="experimental"] body #crt .wiki-sheet > .top .eyebrow{color:#2c5278!important;letter-spacing:.04em!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .wrap{width:calc(100% - 32px)!important;max-width:1120px!important}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .breadcrumb{background:transparent!important;border:0!important;padding:12px 0!important;margin:0!important;color:#41576a!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .layout{grid-template-columns:minmax(0,1fr) 250px!important;gap:14px!important;padding-bottom:18px!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .layout > main.content{width:100%!important;max-width:none!important;box-sizing:border-box;min-width:0;background:#fff!important;border:1px solid #c2cdd5!important;border-top:4px solid #2c5278!important;padding:23px 24px!important;border-radius:0!important;color:#28323b!important;font-family:Arial,Helvetica,sans-serif!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content :is(h2,h3,h4){color:#244a70!important;-webkit-text-fill-color:#244a70!important;font-weight:600!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content > section > h2{border-bottom:1px solid #d6e0e8;padding-bottom:8px;font-size:22px!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content :is(p,li){font-size:15px!important;line-height:1.7!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content :is(.card,.note,.panel,.figure,figure,details,.article-item){border-radius:2px!important;box-shadow:none!important;border-color:#ccd7df!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content table{margin-block:18px 26px!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content table th{background:#2c5278!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content table th *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content table td{background:#fff!important;color:#28323b!important;-webkit-text-fill-color:#28323b!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content table tr:nth-child(even) td{background:#eff4f8!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content table + :is(h2,h3,h4){margin-top:28px!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .sidebar.wiki-sidebar-v2{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;top:15px!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .sidebar .wiki-side-group{background:#fff!important;border:1px solid #b8c7d4!important;padding:0 0 7px!important;margin:0 0 13px!important;border-radius:0!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .sidebar .wiki-side-title{display:block;background:#2c5278!important;color:#fff!important;-webkit-text-fill-color:#fff!important;margin:0 0 6px!important;padding:9px 12px!important;font-size:13px!important;font-weight:600!important;letter-spacing:0!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .sidebar a{display:block;padding:7px 12px!important;font-size:13px!important;border-radius:0!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .sidebar a:is(:hover,:focus-visible,.cur,[aria-current]){background:#e3edf5!important;color:#193b5b!important;-webkit-text-fill-color:#193b5b!important}
+html[data-theme="experimental"] body #crt .museum-home{width:calc(100% - 32px)!important;max-width:1120px!important;background:#f3f5f7!important;padding:16px 0!important;color:#28323b!important}
+html[data-theme="experimental"] body #crt .museum-home :is(h1,h2,h3,p,.museum-label,.museum-link,small){color:#28323b!important;-webkit-text-fill-color:#28323b!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-hero{background:#fff!important;border:1px solid #aebdca!important;border-top:4px solid #2c5278!important;padding:20px!important;box-sizing:border-box}
+html[data-theme="experimental"] body #crt .museum-home .museum-hero h1{max-width:none!important;font-size:clamp(26px,3.8vw,40px)!important;font-weight:600!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-feature{background:#f5efd9!important;border:1px solid #d7ceae!important;border-radius:0!important;max-width:none!important}
+html[data-theme="experimental"] body #crt .museum-home .editorial-home-links{background:#fff!important;border:1px solid #b8c7d4!important;border-top:4px solid #2c5278!important;margin:14px 0!important;padding:14px 18px!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-card{background:#fff!important;border:1px solid #b8c7d4!important;border-top:3px solid #2c5278!important;border-radius:0!important;padding:12px!important;align-items:flex-start!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-card img{width:112px!important;height:90px!important;object-fit:contain!important;border-radius:0!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-card h3{color:#244a70!important;font-size:17px!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-card:hover{background:#eef4f9!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-card .museum-link{color:#244a70!important;-webkit-text-fill-color:#244a70!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-eras button{background:#fff!important;color:#244a70!important;-webkit-text-fill-color:#244a70!important;border-color:#b8c7d4!important;border-radius:2px!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-eras button[aria-pressed="true"],html[data-theme="experimental"] body #crt .museum-home .museum-eras button:hover{background:#2c5278!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-room{background:#fff!important;border:1px solid #b8c7d4!important;border-top:3px solid #2c5278!important;border-radius:0!important}
+html[data-theme="experimental"] body #crt .home-btn,html[data-theme="experimental"] body #crt .button{border-radius:2px!important;box-shadow:none!important;background:#e8eff5!important;color:#244a70!important;-webkit-text-fill-color:#244a70!important}
+html[data-theme="experimental"] body #crt .home-btn:hover,html[data-theme="experimental"] body #crt .button:hover{background:#2c5278!important;color:white!important;-webkit-text-fill-color:white!important}
+html[data-theme="experimental"] body #crt main.page{background:#fff!important;color:#28323b!important;padding:20px!important;box-sizing:border-box;border:1px solid #b8c7d4!important;margin-top:16px!important}
+html[data-theme="experimental"] body #crt main.page :is(h1,h2,h3,.lead){color:#244a70!important;-webkit-text-fill-color:#244a70!important}
+html[data-theme="experimental"] body #crt .timeline-page{background:#f3f5f7!important;color:#28323b!important;padding:18px!important;box-sizing:border-box}
+html[data-theme="experimental"] body #crt .timeline-page :is(.timeline-intro,.timeline-intro h1,.timeline-intro h2,.timeline-intro p){color:#244a70!important;-webkit-text-fill-color:#244a70!important}
+html[data-theme="experimental"] body #crt .wiki-global-footer{width:100%!important;box-sizing:border-box;padding:14px 20px!important;margin:0!important;background:#e8eef3!important;color:#35485a!important;border-top:1px solid #b8c7d4!important}
+@media(max-width:850px){html[data-theme="experimental"] body #crt .wiki-sheet .layout{grid-template-columns:minmax(0,1fr)!important}html[data-theme="experimental"] body #crt .wiki-sheet .sidebar.wiki-sidebar-v2{position:static!important;max-height:none!important;order:-1!important}html[data-theme="experimental"] body #crt .wiki-sheet .sidebar .wiki-side-group{margin-bottom:6px!important}html[data-theme="experimental"] body #crt .wiki-sheet .sidebar .project-toc a{display:inline-block!important}html[data-theme="experimental"] body #crt .wiki-sheet .layout > main.content{padding:15px!important}}
+@media(max-width:600px){html[data-theme="experimental"] body #crt header.bar .wrap{grid-template-columns:1fr!important}html[data-theme="experimental"] body #crt header.bar .nav-tools{grid-column:1;justify-self:end;margin:5px 12px!important}html[data-theme="experimental"] body #crt .museum-home .museum-grid{grid-template-columns:1fr!important}html[data-theme="experimental"] body #crt .museum-home .editorial-home-links{grid-template-columns:1fr!important}}
+
+/* Página pessoal, cronologia e componentes que não usam o invólucro wiki-sheet. */
+html[data-theme="experimental"] #percurso-electronica .personal-comparison{--pc-fg:#28323b;--pc-head:#d4e4f0;--pc-bg:#fff;--pc-alt:#eef3f6;--pc-line:#aabfce}
+html[data-theme="experimental"] body #crt main.page :is(.about-hero,.section,.cta){background:#fff!important;color:#28323b!important;border-color:#c2cdd5!important}
+html[data-theme="experimental"] body #crt main.page :is(p,li,.personal-date,.section-label,.eyebrow,.tagline,.personal-subtitle,.personal-chapter-label){color:#35485a!important;-webkit-text-fill-color:#35485a!important}
+html[data-theme="experimental"] body #crt main.page .three .card{background:#eef3f6!important;border-color:#b8c7d4!important;border-radius:2px!important}
+html[data-theme="experimental"] body #crt main.page .three .card :is(h3,p,.card-icon,a){color:#244a70!important;-webkit-text-fill-color:#244a70!important}
+html[data-theme="experimental"] body #crt main.page a:not(.pill){color:#244a70!important;-webkit-text-fill-color:#244a70!important}
+html[data-theme="experimental"] body #crt .timeline-page .timeline-intro :is(h1,em,.kicker,p){color:#244a70!important;-webkit-text-fill-color:#244a70!important}
+html[data-theme="experimental"] body #crt .timeline-page .hex-timeline .topline :is(h2,.legend,.legend span){color:#28323b!important;-webkit-text-fill-color:#28323b!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content :is(.status-legend>div,.glossary-grid>div){background:#eef3f6!important;border-color:#c2cdd5!important;color:#28323b!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content :is(.status-legend>div,.glossary-grid>div) :is(p,h3,strong,small,span,li){color:#28323b!important;-webkit-text-fill-color:#28323b!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content pre{background:#243746!important;color:#e3edf5!important;-webkit-text-fill-color:#e3edf5!important;border-radius:2px!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content pre code{background:transparent!important;color:inherit!important;-webkit-text-fill-color:inherit!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content :is(.panel,.note,.card,.article-item) a:not(.button){color:#244a70!important;-webkit-text-fill-color:#244a70!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content :is(.incident-hero,.banana-conclusion,.banana-flow,.nt4-direct-link) :is(h2,h3,p,strong,span,small,b,a){color:#eaf2fa!important;-webkit-text-fill-color:#eaf2fa!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content .incident-hero{background:#263a4d!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content .figure img,html[data-theme="experimental"] body #crt .wiki-sheet .content figure img{border-radius:1px!important}
+html[data-theme="experimental"] body #crt .wiki-sheet .content a:hover{text-decoration:underline}
+html[data-theme="experimental"] body #crt .wiki-sheet .top .lead{color:#405466!important;-webkit-text-fill-color:#405466!important}
+html[data-theme="experimental"] body #crt .museum-home .museum-section .museum-label{color:#2c5278!important;-webkit-text-fill-color:#2c5278!important}
+html[data-theme="experimental"] body #crt header.bar nav{min-width:0!important}
+html[data-theme="experimental"] body #crt header.bar .wrap > .brand{min-width:0!important;white-space:normal!important}
+html[data-theme="experimental"] body #crt header.bar .nav-tools .theme-pop{max-height:70vh;overflow-y:auto}
+html[data-theme="experimental"] body #crt header.bar nav{flex-wrap:wrap!important;width:auto!important;justify-content:flex-start!important}
+html[data-theme="experimental"] body #crt header.bar .nav-tools{justify-self:end}
+@media(min-width:851px){html[data-theme="experimental"] body #crt .wiki-sheet .layout > main.content{grid-column:1;grid-row:1;order:0!important}html[data-theme="experimental"] body #crt .wiki-sheet .layout > .sidebar.wiki-sidebar-v2{grid-column:2;grid-row:1;order:0!important;position:sticky!important;top:15px!important;max-height:calc(100vh - 30px)!important}}
+@media print{html[data-theme="experimental"] body #crt{width:100%;box-shadow:none}html[data-theme="experimental"] body #crt .wiki-sheet .layout{display:block!important}html[data-theme="experimental"] body #crt header.bar{display:none!important}}
+
+/* V108a — espaçamento editorial e cabeçalho sem o ícone de início. */
+html[data-theme="experimental"] body #crt {width:min(1160px,calc(100% - 48px));}
+html[data-theme="experimental"] body #crt header.bar .brand {min-height:74px;padding:14px 28px!important;}
+html[data-theme="experimental"] body #crt header.bar .brand::before {content:none!important;display:none!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .top {padding:24px 0 20px!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .top h1::after {background:#2c5278!important;width:48px!important;margin-top:12px!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet .wrap {width:calc(100% - 56px)!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .breadcrumb {padding:10px 0!important;margin:0 0 12px!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout {gap:18px!important;margin-top:0!important;padding-top:0!important;}
+/* A especificidade tem de superar as regras comuns do tema editorial. */
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main.content {padding:24px 26px 26px!important;margin:0!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main.content > section:first-child {margin-top:0!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main.content .home-timeline-callout {margin:0 0 26px!important;padding:24px!important;border-radius:3px!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main.content .home-timeline-callout h2 {font-size:clamp(1.55rem,3vw,2.25rem)!important;margin:8px 0 10px!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet .content > section > h2 {padding-bottom:10px!important;}
+html[data-theme="experimental"] body #crt .museum-home {width:calc(100% - 56px)!important;}
+@media(max-width:850px) {
+  html[data-theme="experimental"] body #crt {width:calc(100% - 24px);}
+  html[data-theme="experimental"] body #crt .wiki-sheet .wrap,html[data-theme="experimental"] body #crt .museum-home {width:calc(100% - 32px)!important;}
+  html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main.content {padding:18px!important;}
+  html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main.content .home-timeline-callout {padding:18px!important;}
+}
+@media(max-width:600px) {
+  html[data-theme="experimental"] body #crt {width:100%;}
+  html[data-theme="experimental"] body #crt header.bar .brand {min-height:60px;padding:10px 16px!important;}
+  html[data-theme="experimental"] body #crt .wiki-sheet .wrap,html[data-theme="experimental"] body #crt .museum-home {width:calc(100% - 24px)!important;}
+  html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main.content {padding:14px!important;}
+}
+@media print {html[data-theme="experimental"] body #crt {width:100%;}}

@@ -54,7 +54,7 @@ html[data-theme] body #crt .wiki-sheet > .top h1{margin:0 0 16px!important}
 html[data-theme] body #crt .wiki-sheet > .top .lead{margin:0!important;padding:0!important}
 html[data-theme] body #crt .wiki-sheet > .wrap > .breadcrumb{box-sizing:border-box!important;margin:0 0 20px!important;padding:12px 16px!important;min-height:0!important;line-height:1.5!important;border-radius:6px!important}
 html[data-theme] body #crt .wiki-sheet > .wrap > .layout{margin-top:0!important;padding-top:0!important}
-html[data-theme] body #crt .wiki-sheet > .wrap > .layout > main.content{padding:0 0 12px!important;margin:0!important}
+html[data-theme]:not([data-theme="experimental"]) body #crt .wiki-sheet > .wrap > .layout > main.content{padding:0 0 12px!important;margin:0!important}
 html[data-theme] body #crt .wiki-sheet .content > section{padding:0!important;margin:0 0 32px!important}
 html[data-theme] body #crt .wiki-sheet .content > section > h2{margin:0 0 12px!important}
 html[data-theme] body #crt .wiki-sheet .content > section > h3{margin:24px 0 10px!important}
@@ -105,4 +105,31 @@ html[data-theme] body #crt .wiki-sheet main.content table + :is(p,ul,ol) {
 }
 html[data-theme] body #crt .wiki-sheet main.content table + :is(h2,h3,h4) {
   margin-top: 1.8rem !important;
+}
+
+/* V108c - resguardo interior efectivo, depois das regras editoriais comuns. */
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content {
+  box-sizing:border-box!important;
+  padding:26px 28px 28px!important;
+  margin:0!important;
+}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content > section:first-child {
+  margin-top:0!important;
+}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .breadcrumb {
+  margin:0 0 10px!important;
+  padding:12px 0!important;
+}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > .sidebar.wiki-sidebar-v2 .wiki-side-group a {
+  padding:7px 12px!important;
+}
+@media(max-width:850px) {
+  html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content {
+    padding:20px!important;
+  }
+}
+@media(max-width:600px) {
+  html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content {
+    padding:15px!important;
+  }
 }
