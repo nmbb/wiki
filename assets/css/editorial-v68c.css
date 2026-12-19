@@ -235,3 +235,89 @@ html[data-theme="experimental"] body #crt header.bar > .wrap > .brand {
     margin:4px 0!important;
   }
 }
+
+/* V108f — ritmo vertical compacto, comum a todos os temas.
+   Não altera cores, largura dos artigos, tipografia ou componentes interactivos. */
+html[data-theme] body #crt main#conteudo {
+  --wiki-section-space:24px;
+  --wiki-panel-space:26px;
+}
+/* Artigos, categorias e biblioteca. */
+html[data-theme] body #crt .wiki-sheet main#conteudo.content > section {
+  margin-block:0 var(--wiki-section-space)!important;
+}
+html[data-theme] body #crt .wiki-sheet main#conteudo.content > section:last-child {
+  margin-bottom:0!important;
+}
+html[data-theme] body #crt .wiki-sheet > .wrap > .breadcrumb {
+  margin-bottom:12px!important;
+}
+html[data-theme] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content .home-timeline-callout {
+  margin-block:0 var(--wiki-section-space)!important;
+  padding:clamp(18px,2.4vw,28px)!important;
+}
+/* Páginas de apresentação: não somar as margens genéricas às margens
+   interiores dos blocos. O texto mantém o seu resguardo lateral. */
+html[data-theme] body #crt main#conteudo.page > .breadcrumb {
+  padding-block:14px 0!important;
+  margin-block:0!important;
+}
+html[data-theme] body #crt main#conteudo.page > :is(.about-hero,.hero,.section,.browse,.editorial,.history-section) {
+  padding-block:var(--wiki-panel-space)!important;
+  margin-block:0!important;
+  min-height:0!important;
+}
+html[data-theme] body #crt main#conteudo.page > .cta {
+  margin-block:var(--wiki-section-space)!important;
+  padding-block:var(--wiki-panel-space)!important;
+}
+html[data-theme] body #crt main#conteudo.page .three {
+  margin-top:18px!important;
+}
+html[data-theme] body #crt main#conteudo.page .tagline {
+  margin-top:16px!important;
+}
+html[data-theme] body #crt main#conteudo.page #percurso-electronica .personal-chapter {
+  margin-top:1.5rem!important;
+  padding-top:1rem!important;
+}
+/* Início: espaçamento entre áreas, sem alterar os cartões nem a grelha. */
+html[data-theme] body #crt main#conteudo.museum-home {
+  padding-block:24px!important;
+}
+html[data-theme] body #crt main#conteudo.museum-home > :is(.museum-hero,.museum-section,.museum-bastidores) {
+  margin-block:0!important;
+  padding-block:18px!important;
+}
+html[data-theme] body #crt main#conteudo.museum-home > .editorial-home-links {
+  margin-block:12px!important;
+  padding-block:14px!important;
+}
+/* Cronologia: apenas o espaço EXTERIOR dos blocos; a régua e os
+   hexágonos mantêm todas as suas dimensões originais. */
+html[data-theme] body #crt main#conteudo.timeline-page > .timeline-intro {
+  margin-block:0 12px!important;
+  padding-block:24px 12px!important;
+}
+html[data-theme] body #crt main#conteudo.timeline-page > :is(.hex-timeline,.timeline-detail-grid) {
+  margin-block:12px var(--wiki-section-space)!important;
+}
+html[data-theme] body #crt main#conteudo.timeline-page > .split-heading {
+  margin-block:0 14px!important;
+}
+html[data-theme] body #crt main#conteudo.timeline-page > section.bench-notebook#planeamento {
+  margin-block:var(--wiki-section-space)!important;
+}
+html[data-theme] body #crt main#conteudo.timeline-page > .timeline-references {
+  margin-block:14px 0!important;
+}
+@media(max-width:700px) {
+  html[data-theme] body #crt main#conteudo {
+    --wiki-section-space:20px;
+    --wiki-panel-space:20px;
+  }
+  html[data-theme] body #crt main#conteudo.museum-home {padding-block:14px!important}
+  html[data-theme] body #crt main#conteudo.museum-home > :is(.museum-hero,.museum-section,.museum-bastidores) {
+    padding-block:13px!important;
+  }
+}
