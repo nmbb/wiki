@@ -321,3 +321,296 @@ html[data-theme] body #crt main#conteudo.timeline-page > .timeline-references {
     padding-block:13px!important;
   }
 }
+
+/* V108g — compactação da estrutura global em todos os temas.
+   Conserva a largura do texto, o resguardo lateral, o menu e as imagens. */
+html[data-theme] body #crt[id] > header.bar > .wrap {
+  min-height:0!important;
+  padding-block:0!important;
+  row-gap:0!important;
+}
+html[data-theme] body #crt[id] > header.bar > .wrap > .brand {
+  min-height:0!important;
+  margin-block:0!important;
+  padding-block:8px!important;
+  font-size:clamp(22px,2.7vw,30px)!important;
+  line-height:1.2!important;
+}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav {
+  padding-block:2px!important;
+}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav > a,
+html[data-theme] body #crt[id] > header.bar > .wrap > nav > details > summary {
+  padding-block:6px!important;
+}
+html[data-theme] body #crt[id] > header.bar > .wrap > .nav-tools {
+  margin-block:0!important;
+}
+
+/* Cabeçalho do artigo e separações entre caixas, não o interior do texto. */
+html[data-theme] body #crt[id] > .wiki-sheet {
+  padding-bottom:8px!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .top {
+  padding-block:17px 13px!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .top .eyebrow {
+  margin-block:0 6px!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .top h1 {
+  margin-block:0 9px!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .top h1::after {
+  margin-block:8px 0!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .top .quick {
+  margin-top:8px!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout {
+  padding-block:0!important;
+  margin-block:0!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content {
+  padding-bottom:10px!important;
+}
+html[data-theme="experimental"] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content {
+  padding-top:18px!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content > .pn {
+  margin-block:14px 0!important;
+  gap:10px!important;
+}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content > .pn > a {
+  padding-block:8px!important;
+}
+html[data-theme] body #crt[id] main#conteudo {
+  --wiki-section-space:20px;
+  --wiki-panel-space:20px;
+}
+html[data-theme] body #crt[id] > main#conteudo.page {
+  margin-block:0!important;
+  padding-bottom:8px!important;
+}
+html[data-theme="experimental"] body #crt[id] > main#conteudo.page {
+  margin-top:8px!important;
+  padding-top:12px!important;
+}
+html[data-theme] body #crt[id] > main#conteudo.page > .cta {
+  margin-bottom:12px!important;
+}
+html[data-theme] body #crt[id] > main#conteudo.museum-home {
+  padding-block:14px 8px!important;
+}
+html[data-theme] body #crt[id] > main#conteudo.timeline-page > .timeline-intro {
+  padding-block:15px 8px!important;
+}
+html[data-theme] body #crt[id] > main#conteudo.timeline-page > .timeline-references {
+  margin-bottom:0!important;
+  padding-bottom:8px!important;
+}
+
+/* Rodapé global: sem acrescentar espaço aos últimos blocos. */
+html[data-theme] body #crt[id] > footer.wiki-global-footer {
+  margin-block:0!important;
+  padding-block:9px!important;
+  min-height:0!important;
+}
+html[data-theme] body #crt[id] > footer.wiki-global-footer > .wrap {
+  margin-block:0!important;
+  padding-block:0!important;
+  row-gap:6px!important;
+}
+html[data-theme] body #crt[id] > footer.wiki-global-footer .wiki-visit-counter output {
+  padding-block:2px!important;
+}
+
+/* Breadcrumbs — par fundo/texto explícito, para evitar cores herdadas
+   (incluindo -webkit-text-fill-color em Safari e nos temas CRT). */
+html[data-theme="arquivo"] {--crumb-bg:#f3f7f4;--crumb-fg:#29443a;--crumb-link:#215744;}
+html[data-theme="verde"] {--crumb-bg:#101c13;--crumb-fg:#caf3d2;--crumb-link:#a7ffbc;}
+html[data-theme="mf3270"] {--crumb-bg:#101b12;--crumb-fg:#c4e6cc;--crumb-link:#d4ffd9;}
+html[data-theme="mf3279"] {--crumb-bg:#10283a;--crumb-fg:#dce8f3;--crumb-link:#ffe189;}
+html[data-theme="hercules"] {--crumb-bg:#181106;--crumb-fg:#ffde9e;--crumb-link:#ffc15a;}
+html[data-theme="solaris"] {--crumb-bg:#e8e3d4;--crumb-fg:#29373b;--crumb-link:#203d49;}
+html[data-theme="os2warp"] {--crumb-bg:#e7edf2;--crumb-fg:#152d43;--crumb-link:#174b83;}
+html[data-theme="nextstep"] {--crumb-bg:#e5e5e5;--crumb-fg:#242424;--crumb-link:#333333;}
+html[data-theme="experimental"] {--crumb-bg:#fff;--crumb-fg:#35485a;--crumb-link:#244a70;}
+
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb {
+  background:var(--crumb-bg,#f3f7f4)!important;
+  color:var(--crumb-fg,#29443a)!important;
+  -webkit-text-fill-color:var(--crumb-fg,#29443a)!important;
+  opacity:1!important;
+  text-shadow:none!important;
+  font-size:.84rem!important;
+  font-weight:500!important;
+  line-height:1.5!important;
+  min-height:0!important;
+  padding-block:6px!important;
+  margin-block:0 8px!important;
+}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb :is(span,strong) {
+  color:var(--crumb-fg,#29443a)!important;
+  -webkit-text-fill-color:var(--crumb-fg,#29443a)!important;
+  opacity:1!important;
+}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb a {
+  color:var(--crumb-link,#215744)!important;
+  -webkit-text-fill-color:var(--crumb-link,#215744)!important;
+  opacity:1!important;
+  font-weight:650!important;
+  text-shadow:none!important;
+}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb a:is(:hover,:focus-visible) {
+  text-decoration:underline!important;
+  text-underline-offset:.2em;
+}
+@media(max-width:700px) {
+  html[data-theme] body #crt[id] main#conteudo {
+    --wiki-section-space:18px;
+    --wiki-panel-space:16px;
+  }
+  html[data-theme] body #crt[id] > header.bar > .wrap > .brand {
+    padding-block:7px!important;
+  }
+  html[data-theme] body #crt[id] > header.bar > .wrap > nav > a,
+  html[data-theme] body #crt[id] > header.bar > .wrap > nav > details > summary {
+    padding-block:8px!important;
+  }
+  html[data-theme] body #crt[id] > .wiki-sheet > .top {
+    padding-block:14px 11px!important;
+  }
+  html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content {
+    padding-top:12px!important;
+  }
+}
+
+/* V109 — escala tipográfica editorial comum aos nove temas.
+   Conserva as famílias de letra, paletas, margens, diagramas, mostradores
+   e dimensões internas da cronologia em hexágonos. */
+html[data-theme] body #crt[id] {
+  --type-h1:30px;
+  --type-h2:24px;
+  --type-h3:20px;
+  --type-h4:17px;
+  --type-body:16px;
+  --type-card:15px;
+  --type-nav:clamp(12.5px,1.05vw,14px);
+  --type-side:14px;
+  --type-small:13px;
+}
+/* Nome do sítio e navegação. O tamanho ajusta-se à largura disponível. */
+html[data-theme] body #crt[id] > header.bar > .wrap > .brand {
+  font-size:clamp(22px,2.7vw,var(--type-h1))!important;
+  line-height:1.2!important;
+}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav :is(a,summary) {
+  font-size:var(--type-nav)!important;
+  line-height:1.4!important;
+}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav .wiki-submenu a {
+  font-size:var(--type-small)!important;
+  line-height:1.45!important;
+}
+/* Um H1 por página, com a mesma escala no Início, Sobre, Biblioteca,
+   Timeline e nas restantes páginas de documentação. */
+html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) h1 {
+  font-size:var(--type-h1)!important;
+  line-height:1.2!important;
+  overflow-wrap:anywhere;
+}
+html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) h1 em {
+  font-size:inherit!important;
+  line-height:inherit!important;
+}
+html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) :is(.lead,.museum-lead),
+html[data-theme] body #crt[id] main#conteudo.timeline-page > .timeline-intro p {
+  font-size:var(--type-body)!important;
+  line-height:1.6!important;
+}
+/* Hierarquia dos títulos editoriais, sem redimensionar os controles
+   ou os conteúdos desenhados no simulador e na régua cronológica. */
+html[data-theme] body #crt[id] main#conteudo.content h2,
+html[data-theme] body #crt[id] main#conteudo.page h2,
+html[data-theme] body #crt[id] main#conteudo.museum-home h2,
+html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.split-heading,.timeline-intro,.bench-notebook) h2 {
+  font-size:var(--type-h2)!important;
+  line-height:1.3!important;
+  overflow-wrap:anywhere;
+}
+html[data-theme] body #crt[id] main#conteudo.content h3,
+html[data-theme] body #crt[id] main#conteudo.page h3,
+html[data-theme] body #crt[id] main#conteudo.museum-home h3,
+html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.timeline-detail-grid,.bench-notebook) h3 {
+  font-size:var(--type-h3)!important;
+  line-height:1.35!important;
+  overflow-wrap:anywhere;
+}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) h4 {
+  font-size:var(--type-h4)!important;
+  line-height:1.4!important;
+}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(.card,.museum-card,.article-item,.topic-card) h3,
+html[data-theme] body #crt[id] main#conteudo.museum-home :is(.museum-room,.museum-feature) h2 {
+  font-size:18px!important;
+  line-height:1.35!important;
+}
+/* Prosa e listas: 16 px com entrelinha regular, independentemente do tema. */
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home),
+html[data-theme] body #crt[id] main#conteudo.timeline-page {
+  font-size:var(--type-body)!important;
+  line-height:1.65!important;
+}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(p,li),
+html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.timeline-detail-grid,.bench-notebook,.split-heading) :is(p,li) {
+  font-size:var(--type-body)!important;
+  line-height:1.65!important;
+}
+/* Cartões e resumos mais compactos; notas, estados e metadados não
+   devem competir visualmente com o texto dos artigos. */
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(.card,.museum-card,.article-item,.topic-card) p,
+html[data-theme] body #crt[id] main#conteudo.timeline-page .timeline-detail p {
+  font-size:var(--type-card)!important;
+  line-height:1.55!important;
+}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(p.small,p.muted,p.micro-meta,p.tiny-note),
+html[data-theme] body #crt[id] main#conteudo :is(figcaption,.personal-date,.personal-chapter-label,.museum-label,.section-label,.article-period,.bench-date,.bench-status),
+html[data-theme] body #crt[id] .wiki-sheet > .top .eyebrow {
+  font-size:var(--type-small)!important;
+  line-height:1.5!important;
+}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page) :is(section > table,.audio-table-wrap table,.pfs-table-wrap table,.dos-table-wrap table,.personal-comparison table) :is(td,th) {
+  font-size:14px!important;
+  line-height:1.5!important;
+}
+/* Índice local, breadcrumb e rodapé. */
+html[data-theme] body #crt[id] .wiki-sheet > .wrap > .layout > .sidebar.wiki-sidebar-v2 a {
+  font-size:var(--type-side)!important;
+  line-height:1.45!important;
+  overflow-wrap:anywhere;
+}
+html[data-theme] body #crt[id] .wiki-sheet .sidebar.wiki-sidebar-v2 :is(.wiki-side-title,.wiki-side-heading) {
+  font-size:var(--type-small)!important;
+  line-height:1.4!important;
+}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb {
+  font-size:var(--type-small)!important;
+  line-height:1.5!important;
+}
+html[data-theme] body #crt[id] > footer.wiki-global-footer {
+  font-size:var(--type-small)!important;
+  line-height:1.45!important;
+}
+html[data-theme] body #crt[id] > footer.wiki-global-footer .wiki-visit-counter {
+  font-size:var(--type-small)!important;
+  line-height:1.45!important;
+}
+@media(max-width:700px) {
+  html[data-theme] body #crt[id] {
+    --type-h1:26px;
+    --type-h2:22px;
+    --type-h3:19px;
+    --type-h4:17px;
+    --type-nav:13px;
+  }
+}
