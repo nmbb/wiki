@@ -49,8 +49,8 @@
     }
     buttons.forEach(function(btn){btn.addEventListener('click',function(){apply(btn.dataset.filter);});});
     var next=root.querySelector('#hex-next'),prev=root.querySelector('#hex-prev');
-    if(next)next.addEventListener('click',function(){scroller.scrollBy({left:690,behavior:'smooth'});});
-    if(prev)prev.addEventListener('click',function(){scroller.scrollBy({left:-690,behavior:'smooth'});});
+    if(next)next.addEventListener('click',function(){scroller.scrollBy({left:Math.round(scroller.clientWidth*0.8),behavior:'smooth'});});
+    if(prev)prev.addEventListener('click',function(){scroller.scrollBy({left:-Math.round(scroller.clientWidth*0.8),behavior:'smooth'});});
     var all=buttons.find(function(b){return b.dataset.filter==='all';});if(all)all.textContent='Todas ('+cards.length+')';
     apply('all');
   }

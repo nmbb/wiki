@@ -1,0 +1,7 @@
+exclude:
+  - build.py
+  - tools
+  - src
+  - docs
+  - README.md
+  - _config.yml

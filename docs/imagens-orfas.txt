@@ -1,0 +1,15 @@
+Imagens que nenhuma página, CSS ou JS referencia (nada foi apagado):
+
+   543 KB  assets/img/z80-componentes.webp
+   317 KB  assets/img/z80-pcb-recebida.webp
+   246 KB  assets/img/wiki/adau1701/placa-8933.webp
+   234 KB  assets/img/wiki/adau1701/placa-8931.webp
+   177 KB  assets/img/z80-jlcpcb-caixa.webp
+   142 KB  assets/img/wiki/somador-1bit-transistores/consumo.webp
+   137 KB  assets/img/wiki/home-assistant-banana-pi-stack-20261117.webp
+   124 KB  assets/img/wiki/retro-audio-scope/9920.webp
+   124 KB  assets/img/wiki/somadores-integrados/full-consumo.webp
+   121 KB  assets/img/wiki/somadores-integrados/full-repouso.webp
+    16 KB  assets/img/wiki/nt31-servico-dependencia-20261114.webp
+    15 KB  assets/img/wiki/nt31-config-pcnet-20261114.webp
+     0 KB  assets/img/wiki/laboratorio-geral-thumb.svg

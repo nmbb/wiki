@@ -1,18 +1,8 @@
-/* V68c: menu superior original; artigos e índice local da V64. */
 html body #crt header.bar{box-shadow:none!important;border-radius:0!important}
 html body #crt header.bar .wrap{max-width:1180px!important;min-height:54px!important;padding-block:6px!important;gap:12px!important}
 html body #crt header.bar nav{gap:2px!important}
 html body #crt header.bar nav :is(a,summary){font-size:13px!important}
-/* V64: estrutura de arquivo com navegação global e índice local independente. */
-html body #crt .archive-shell{display:grid;grid-template-columns:215px minmax(0,1fr);max-width:1500px;margin:0 auto;align-items:start;gap:0;min-height:85vh}
-html body #crt .archive-nav{position:sticky;top:65px;max-height:calc(100vh - 78px);overflow:auto;align-self:start;padding:22px 18px 30px;color:var(--ink,#dce7e7);border-right:1px solid var(--line,#738080);font-size:14px;box-sizing:border-box}
-html body #crt .archive-nav details{background:transparent!important;border:0!important;padding:0!important;margin:0!important;box-shadow:none!important;color:inherit!important}
-html body #crt .archive-nav summary{font-weight:700;cursor:pointer;margin-bottom:22px;color:inherit!important}
-html body #crt .archive-nav h2{font-size:11px!important;text-transform:uppercase;letter-spacing:.08em;margin:19px 0 7px!important;color:inherit!important;opacity:.85}
-html body #crt .archive-nav a{display:block;color:inherit!important;-webkit-text-fill-color:currentColor!important;padding:6px 8px;line-height:1.35;text-decoration:none!important;border-left:2px solid transparent;overflow-wrap:anywhere}
 html body #crt .archive-nav a:is(:hover,:focus-visible,[aria-current="page"]){border-left-color:currentColor;background:color-mix(in srgb,currentColor 10%,transparent)!important;text-decoration:underline!important}
-html body #crt .archive-nav a[aria-current="page"]{font-weight:bold}
-html body #crt .archive-body{min-width:0;width:100%}
 html body #crt .wiki-sheet{margin:0!important;border-radius:0!important;box-shadow:none!important;max-width:none!important;width:100%!important}
 html body #crt .wiki-sheet .wrap{width:calc(100% - 56px)!important;max-width:1250px!important;margin-inline:auto!important}
 html body #crt .wiki-sheet .top{padding:27px 0 12px!important;background-image:none!important;box-shadow:none!important}
@@ -22,7 +12,7 @@ html body #crt .wiki-sheet .layout{display:grid!important;grid-template-columns:
 html body #crt .wiki-sheet .content{min-width:0;max-width:none!important;line-height:1.65}
 html body #crt .wiki-sheet .content>section{padding:18px 0 0!important;margin:0 0 26px!important;scroll-margin-top:85px}
 html body #crt .wiki-sheet .content>section>h2{font-size:1.45rem!important;margin:0 0 12px!important;line-height:1.3!important}
-html body #crt .wiki-sheet .content h2[id],html body #crt .wiki-sheet .content h3[id]{scroll-margin-top:85px}
+html body #crt .wiki-sheet .content h2[id], html body #crt .wiki-sheet .content h3[id]{scroll-margin-top:85px}
 html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2{position:sticky!important;top:75px!important;max-height:calc(100vh - 95px)!important;overflow:auto!important;box-shadow:none!important;border-radius:0!important;border-width:0 0 0 1px!important;padding:8px 0 8px 13px!important;min-width:0!important}
 html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2 a{padding:5px 6px!important;font-size:12px!important;line-height:1.45!important}
 html body #crt .wiki-sheet :is(.card,.article-item,.project-card,.figure,.panel,.note){box-shadow:none!important;border-radius:3px!important}
@@ -44,10 +34,15 @@ html body #crt .museum-home .museum-card h3{font-size:1rem!important}
 html body #crt .museum-home .museum-card p{font-size:.85rem!important}
 html body #crt .museum-home .museum-section{padding:18px 0!important}
 html body #crt .museum-home .museum-room{box-shadow:none!important;border-radius:3px!important}
-@media(max-width:1100px){html body #crt .archive-shell{grid-template-columns:180px minmax(0,1fr)}html body #crt .wiki-sheet .layout{grid-template-columns:minmax(0,1fr)!important;gap:15px!important}html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2{position:static!important;max-height:none!important;order:-1!important;border-width:0 0 1px!important;padding:8px!important}html body #crt .wiki-sheet .sidebar .wiki-side-group{display:block;width:auto!important}html body #crt .wiki-sheet .sidebar .project-toc a{display:inline-block!important}}
-@media(max-width:700px){html body #crt .archive-shell{display:block}html body #crt .archive-nav{position:static;max-height:none;padding:12px 20px;border-right:0;border-bottom:1px solid var(--line)}html body #crt .archive-nav details[open] nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}html body #crt .archive-nav summary{margin:0}html body #crt .wiki-sheet .wrap,html body #crt .museum-home{width:calc(100% - 32px)!important}html body #crt .museum-home .museum-grid,html body #crt .museum-home .editorial-home-links{grid-template-columns:1fr!important}html body #crt .museum-home .museum-feature img{width:100px!important}}
-@media print{html body #crt .archive-shell{display:block}html body #crt .archive-nav{display:none}html body #crt .wiki-sheet .layout{display:block!important}html body #crt .wiki-sheet .sidebar{display:none!important}}
-/* V71: ritmo vertical comum; mantém as cores e tipografia de cada tema. */
+@media(max-width:1100px){html body #crt .wiki-sheet .layout{grid-template-columns:minmax(0,1fr)!important;gap:15px!important}
+html body #crt .wiki-sheet .sidebar.wiki-sidebar-v2{position:static!important;max-height:none!important;order:-1!important;border-width:0 0 1px!important;padding:8px!important}
+html body #crt .wiki-sheet .sidebar .wiki-side-group{display:block;width:auto!important}
+html body #crt .wiki-sheet .sidebar .project-toc a{display:inline-block!important}}
+@media(max-width:700px){html body #crt .wiki-sheet .wrap, html body #crt .museum-home{width:calc(100% - 32px)!important}
+html body #crt .museum-home .museum-grid, html body #crt .museum-home .editorial-home-links{grid-template-columns:1fr!important}
+html body #crt .museum-home .museum-feature img{width:100px!important}}
+@media print{html body #crt .wiki-sheet .layout{display:block!important}
+html body #crt .wiki-sheet .sidebar{display:none!important}}
 html[data-theme] body #crt .wiki-sheet > .top{padding:clamp(20px,3vw,32px) 0 20px!important}
 html[data-theme] body #crt .wiki-sheet > .top .eyebrow{margin:0 0 10px!important}
 html[data-theme] body #crt .wiki-sheet > .top h1{margin:0 0 16px!important}
@@ -67,119 +62,65 @@ html[data-theme] body #crt .wiki-sheet .content > section:last-child{margin-bott
 html[data-theme] body #crt .wiki-visit-counter{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.75rem;color:inherit!important}
 html[data-theme] body #crt .wiki-visit-counter output{display:inline-block;border:1px solid currentColor;border-radius:4px;padding:4px 8px;font:600 1rem/1.3 monospace;letter-spacing:.15em;font-variant-numeric:tabular-nums;color:inherit!important;background:transparent}
 html[data-theme] body #crt .wiki-visit-counter[hidden]{display:none!important}
-@media(max-width:700px){html[data-theme] body #crt .wiki-sheet .content > section{margin-bottom:26px!important}html[data-theme] body #crt .wiki-sheet > .wrap > .breadcrumb{padding:10px 12px!important;margin-bottom:16px!important}}
+@media(max-width:700px){html[data-theme] body #crt .wiki-sheet .content > section{margin-bottom:26px!important}
+html[data-theme] body #crt .wiki-sheet > .wrap > .breadcrumb{padding:10px 12px!important;margin-bottom:16px!important}}
+html[data-theme] body #crt > footer.wiki-global-footer > .wrap{display:grid!important; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;
+ align-items:center!important; gap:8px 20px!important; width:100%!important;}
+html[data-theme] body #crt .wiki-global-footer .wiki-footer-credit{grid-column:1;grid-row:1;justify-self:start;text-align:left;overflow-wrap:anywhere;}
+html[data-theme] body #crt .wiki-global-footer .wiki-visit-counter{grid-column:2;grid-row:1;justify-self:center;justify-content:center;text-align:center;flex-wrap:nowrap;}
+html[data-theme] body #crt .wiki-global-footer .wiki-footer-link{grid-column:3;grid-row:1;justify-self:end;text-align:right;}
+html[data-theme] body #crt .wiki-global-footer .wiki-visit-counter output{color:inherit!important;-webkit-text-fill-color:currentColor!important;min-width:7ch;text-align:center;}
+@media(max-width:720px){html[data-theme] body #crt > footer.wiki-global-footer > .wrap{grid-template-columns:minmax(0,1fr)!important;gap:10px!important;}
+html[data-theme] body #crt .wiki-global-footer .wiki-footer-credit{grid-column:1;grid-row:1;justify-self:center;text-align:center;}
+html[data-theme] body #crt .wiki-global-footer .wiki-visit-counter{grid-column:1;grid-row:2;justify-self:center;text-align:center;}
+html[data-theme] body #crt .wiki-global-footer .wiki-footer-link{grid-column:1;grid-row:3;justify-self:center;text-align:center;}
 
-/* v75: rodapé comum, com centro independente das colunas laterais. */
-html[data-theme] body #crt > footer.wiki-global-footer > .wrap {
- display:grid!important; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;
- align-items:center!important; gap:8px 20px!important; width:100%!important;
 }
-html[data-theme] body #crt .wiki-global-footer .wiki-footer-credit {grid-column:1;grid-row:1;justify-self:start;text-align:left;overflow-wrap:anywhere;}
-html[data-theme] body #crt .wiki-global-footer .wiki-visit-counter {grid-column:2;grid-row:1;justify-self:center;justify-content:center;text-align:center;flex-wrap:nowrap;}
-html[data-theme] body #crt .wiki-global-footer .wiki-footer-link {grid-column:3;grid-row:1;justify-self:end;text-align:right;}
-html[data-theme] body #crt .wiki-global-footer .wiki-visit-counter output {color:inherit!important;-webkit-text-fill-color:currentColor!important;min-width:7ch;text-align:center;}
-@media(max-width:720px){
- html[data-theme] body #crt > footer.wiki-global-footer > .wrap {grid-template-columns:minmax(0,1fr)!important;gap:10px!important;}
- html[data-theme] body #crt .wiki-global-footer .wiki-footer-credit {grid-column:1;grid-row:1;justify-self:center;text-align:center;}
- html[data-theme] body #crt .wiki-global-footer .wiki-visit-counter {grid-column:1;grid-row:2;justify-self:center;text-align:center;}
- html[data-theme] body #crt .wiki-global-footer .wiki-footer-link {grid-column:1;grid-row:3;justify-self:center;text-align:center;}
-}
-
-/* v82 — Ritmo vertical dos artigos, independente do tema.
-   Apenas blocos editoriais: não altera o interior dos cartões nem a home. */
-html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid) {
-  margin-block: 1.15rem 1.45rem !important;
-}
-html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid) + :is(p,ul,ol,div) {
-  margin-top: 1.15rem !important;
-}
-html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid) + :is(h2,h3,h4) {
-  margin-top: 1.8rem !important;
-}
-html[data-theme] body #crt .wiki-sheet main.content > section > :is(h2,h3,h4) + :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll) {
-  margin-top: 1rem !important;
-}
-/* Tabelas dentro de caixas: espaço em relação ao texto que se segue. */
-html[data-theme] body #crt .wiki-sheet main.content table + :is(p,ul,ol) {
-  margin-top: 1.15rem !important;
-}
-html[data-theme] body #crt .wiki-sheet main.content table + :is(h2,h3,h4) {
-  margin-top: 1.8rem !important;
-}
-
-/* V108c - resguardo interior efectivo, depois das regras editoriais comuns. */
-html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content {
-  box-sizing:border-box!important;
+html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid){margin-block: 1.15rem 1.45rem !important;}
+html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid) + :is(p,ul,ol,div){margin-top: 1.15rem !important;}
+html[data-theme] body #crt .wiki-sheet main.content > section > :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.shot-grid,.duo,.callout-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll,.demo-spec,.demo-files,.demo-gallery,.hosting-compare,.incident-grid) + :is(h2,h3,h4){margin-top: 1.8rem !important;}
+html[data-theme] body #crt .wiki-sheet main.content > section > :is(h2,h3,h4) + :is(table,.cards,.grid,.project-grid,.topic-grid,.cards-grid,.glossary-grid,.pfs-table-wrap,.audio-table-wrap,.dos-table-wrap,.relay-scroll){margin-top: 1rem !important;}
+html[data-theme] body #crt .wiki-sheet main.content table + :is(p,ul,ol){margin-top: 1.15rem !important;}
+html[data-theme] body #crt .wiki-sheet main.content table + :is(h2,h3,h4){margin-top: 1.8rem !important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content{box-sizing:border-box!important;
   padding:26px 28px 28px!important;
-  margin:0!important;
-}
-html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content > section:first-child {
-  margin-top:0!important;
-}
-html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .breadcrumb {
-  margin:0 0 10px!important;
-  padding:12px 0!important;
-}
-html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > .sidebar.wiki-sidebar-v2 .wiki-side-group a {
-  padding:7px 12px!important;
-}
-@media(max-width:850px) {
-  html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content {
-    padding:20px!important;
-  }
-}
-@media(max-width:600px) {
-  html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content {
-    padding:15px!important;
-  }
-}
+  margin:0!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content > section:first-child{margin-top:0!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .breadcrumb{margin:0 0 10px!important;
+  padding:12px 0!important;}
+html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > .sidebar.wiki-sidebar-v2 .wiki-side-group a{padding:7px 12px!important;}
+@media(max-width:850px){html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content{padding:20px!important;}
 
-/* V108d - navegacao alinhada a esquerda, em todos os temas. */
-html[data-theme] body #crt header.bar > .wrap > nav {
-  justify-content:flex-start!important;
 }
-html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > nav {
-  min-width:0!important;
+@media(max-width:600px){html[data-theme="experimental"] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content{padding:15px!important;}
+
 }
-@media(min-width:850px) {
-  html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap {
-    flex-direction:row!important;
+html[data-theme] body #crt header.bar > .wrap > nav{justify-content:flex-start!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > nav{min-width:0!important;}
+@media(min-width:850px){html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap{flex-direction:row!important;
     flex-wrap:nowrap!important;
-    align-items:center!important;
-  }
-  html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > nav {
-    order:0!important;
+    align-items:center!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > nav{order:0!important;
     flex:1 1 0!important;
     width:auto!important;
     flex-wrap:wrap!important;
-    padding:0!important;
-  }
-  html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .nav-tools {
-    order:1!important;
+    padding:0!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .nav-tools{order:1!important;
     flex:0 0 auto!important;
-    margin-left:auto!important;
-  }
-}
-@media(max-width:849px) {
-  html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > nav {
-    order:0!important;
-  }
-  html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .nav-tools {
-    order:1!important;
-    margin-left:auto!important;
-  }
-}
+    margin-left:auto!important;}
 
-/* V108e - o nome do site passa a ser comum a todos os temas. */
-html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap {
-  display:grid!important;
+}
+@media(max-width:849px){html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > nav{order:0!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .nav-tools{order:1!important;
+    margin-left:auto!important;}
+
+}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap{display:grid!important;
   grid-template-columns:minmax(0,1fr) auto!important;
   column-gap:12px!important;
   row-gap:0!important;
-  align-items:center!important;
-}
-html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .brand {
-  display:block!important;
+  align-items:center!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .brand{display:block!important;
   grid-column:1/-1;
   grid-row:1;
   box-sizing:border-box!important;
@@ -192,252 +133,120 @@ html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap >
   white-space:normal!important;
   text-decoration:none!important;
   letter-spacing:0!important;
-  border-bottom:1px solid var(--line)!important;
-}
-html[data-theme] body #crt header.bar > .wrap > .brand::before,
-html[data-theme] body #crt header.bar > .wrap > .brand::after {
-  content:none!important;
-  display:none!important;
-}
-html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > nav {
-  grid-column:1;
+  border-bottom:1px solid var(--line)!important;}
+html[data-theme] body #crt header.bar > .wrap > .brand::before, html[data-theme] body #crt header.bar > .wrap > .brand::after{content:none!important;
+  display:none!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > nav{grid-column:1;
   grid-row:2;
   flex-wrap:wrap!important;
   width:auto!important;
   min-width:0!important;
   justify-content:flex-start!important;
-  padding:5px 0!important;
-}
-html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .nav-tools {
-  grid-column:2;
+  padding:5px 0!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .nav-tools{grid-column:2;
   grid-row:2;
   justify-self:end;
-  margin:0!important;
-}
-html[data-theme="experimental"] body #crt header.bar > .wrap > .brand {
-  font-size:clamp(23px,3vw,34px)!important;
+  margin:0!important;}
+html[data-theme="experimental"] body #crt header.bar > .wrap > .brand{font-size:clamp(23px,3vw,34px)!important;
   font-weight:600!important;
   line-height:1.2!important;
   letter-spacing:-.03em!important;
   color:#283746!important;
-  -webkit-text-fill-color:#283746!important;
-}
-@media(max-width:600px) {
-  html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap {
-    grid-template-columns:1fr!important;
-  }
-  html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .brand {
-    padding:10px 5px!important;
-  }
-  html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .nav-tools {
-    grid-column:1;
+  -webkit-text-fill-color:#283746!important;}
+@media(max-width:600px){html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap{grid-template-columns:1fr!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .brand{padding:10px 5px!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt header.bar > .wrap > .nav-tools{grid-column:1;
     grid-row:3;
-    margin:4px 0!important;
-  }
-}
+    margin:4px 0!important;}
 
-/* V108f — ritmo vertical compacto, comum a todos os temas.
-   Não altera cores, largura dos artigos, tipografia ou componentes interactivos. */
-html[data-theme] body #crt main#conteudo {
-  --wiki-section-space:24px;
-  --wiki-panel-space:26px;
 }
-/* Artigos, categorias e biblioteca. */
-html[data-theme] body #crt .wiki-sheet main#conteudo.content > section {
-  margin-block:0 var(--wiki-section-space)!important;
-}
-html[data-theme] body #crt .wiki-sheet main#conteudo.content > section:last-child {
-  margin-bottom:0!important;
-}
-html[data-theme] body #crt .wiki-sheet > .wrap > .breadcrumb {
-  margin-bottom:12px!important;
-}
-html[data-theme] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content .home-timeline-callout {
-  margin-block:0 var(--wiki-section-space)!important;
-  padding:clamp(18px,2.4vw,28px)!important;
-}
-/* Páginas de apresentação: não somar as margens genéricas às margens
-   interiores dos blocos. O texto mantém o seu resguardo lateral. */
-html[data-theme] body #crt main#conteudo.page > .breadcrumb {
-  padding-block:14px 0!important;
+html[data-theme] body #crt main#conteudo{--wiki-section-space:24px;
+  --wiki-panel-space:26px;}
+html[data-theme] body #crt .wiki-sheet main#conteudo.content > section{margin-block:0 var(--wiki-section-space)!important;}
+html[data-theme] body #crt .wiki-sheet main#conteudo.content > section:last-child{margin-bottom:0!important;}
+html[data-theme] body #crt .wiki-sheet > .wrap > .breadcrumb{margin-bottom:12px!important;}
+html[data-theme] body #crt .wiki-sheet > .wrap > .layout > main#conteudo.content .home-timeline-callout{margin-block:0 var(--wiki-section-space)!important;
+  padding:clamp(18px,2.4vw,28px)!important;}
+html[data-theme] body #crt main#conteudo.page > .breadcrumb{padding-block:14px 0!important;
+  margin-block:0!important;}
+html[data-theme] body #crt main#conteudo.page > :is(.about-hero,.hero,.section,.browse,.editorial,.history-section){padding-block:var(--wiki-panel-space)!important;
   margin-block:0!important;
-}
-html[data-theme] body #crt main#conteudo.page > :is(.about-hero,.hero,.section,.browse,.editorial,.history-section) {
-  padding-block:var(--wiki-panel-space)!important;
-  margin-block:0!important;
-  min-height:0!important;
-}
-html[data-theme] body #crt main#conteudo.page > .cta {
-  margin-block:var(--wiki-section-space)!important;
-  padding-block:var(--wiki-panel-space)!important;
-}
-html[data-theme] body #crt main#conteudo.page .three {
-  margin-top:18px!important;
-}
-html[data-theme] body #crt main#conteudo.page .tagline {
-  margin-top:16px!important;
-}
-html[data-theme] body #crt main#conteudo.page #percurso-electronica .personal-chapter {
-  margin-top:1.5rem!important;
-  padding-top:1rem!important;
-}
-/* Início: espaçamento entre áreas, sem alterar os cartões nem a grelha. */
-html[data-theme] body #crt main#conteudo.museum-home {
-  padding-block:24px!important;
-}
-html[data-theme] body #crt main#conteudo.museum-home > :is(.museum-hero,.museum-section,.museum-bastidores) {
-  margin-block:0!important;
-  padding-block:18px!important;
-}
-html[data-theme] body #crt main#conteudo.museum-home > .editorial-home-links {
-  margin-block:12px!important;
-  padding-block:14px!important;
-}
-/* Cronologia: apenas o espaço EXTERIOR dos blocos; a régua e os
-   hexágonos mantêm todas as suas dimensões originais. */
-html[data-theme] body #crt main#conteudo.timeline-page > .timeline-intro {
-  margin-block:0 12px!important;
-  padding-block:24px 12px!important;
-}
-html[data-theme] body #crt main#conteudo.timeline-page > :is(.hex-timeline,.timeline-detail-grid) {
-  margin-block:12px var(--wiki-section-space)!important;
-}
-html[data-theme] body #crt main#conteudo.timeline-page > .split-heading {
-  margin-block:0 14px!important;
-}
-html[data-theme] body #crt main#conteudo.timeline-page > section.bench-notebook#planeamento {
-  margin-block:var(--wiki-section-space)!important;
-}
-html[data-theme] body #crt main#conteudo.timeline-page > .timeline-references {
-  margin-block:14px 0!important;
-}
-@media(max-width:700px) {
-  html[data-theme] body #crt main#conteudo {
-    --wiki-section-space:20px;
-    --wiki-panel-space:20px;
-  }
-  html[data-theme] body #crt main#conteudo.museum-home {padding-block:14px!important}
-  html[data-theme] body #crt main#conteudo.museum-home > :is(.museum-hero,.museum-section,.museum-bastidores) {
-    padding-block:13px!important;
-  }
-}
+  min-height:0!important;}
+html[data-theme] body #crt main#conteudo.page > .cta{margin-block:var(--wiki-section-space)!important;
+  padding-block:var(--wiki-panel-space)!important;}
+html[data-theme] body #crt main#conteudo.page .three{margin-top:18px!important;}
+html[data-theme] body #crt main#conteudo.page .tagline{margin-top:16px!important;}
+html[data-theme] body #crt main#conteudo.page #percurso-electronica .personal-chapter{margin-top:1.5rem!important;
+  padding-top:1rem!important;}
+html[data-theme] body #crt main#conteudo.museum-home{padding-block:24px!important;}
+html[data-theme] body #crt main#conteudo.museum-home > :is(.museum-hero,.museum-section,.museum-bastidores){margin-block:0!important;
+  padding-block:18px!important;}
+html[data-theme] body #crt main#conteudo.museum-home > .editorial-home-links{margin-block:12px!important;
+  padding-block:14px!important;}
+html[data-theme] body #crt main#conteudo.timeline-page > .timeline-intro{margin-block:0 12px!important;
+  padding-block:24px 12px!important;}
+html[data-theme] body #crt main#conteudo.timeline-page > :is(.hex-timeline,.timeline-detail-grid){margin-block:12px var(--wiki-section-space)!important;}
+html[data-theme] body #crt main#conteudo.timeline-page > .split-heading{margin-block:0 14px!important;}
+html[data-theme] body #crt main#conteudo.timeline-page > section.bench-notebook#planeamento{margin-block:var(--wiki-section-space)!important;}
+html[data-theme] body #crt main#conteudo.timeline-page > .timeline-references{margin-block:14px 0!important;}
+@media(max-width:700px){html[data-theme] body #crt main#conteudo{--wiki-section-space:20px;
+    --wiki-panel-space:20px;}
+html[data-theme] body #crt main#conteudo.museum-home{padding-block:14px!important}
+html[data-theme] body #crt main#conteudo.museum-home > :is(.museum-hero,.museum-section,.museum-bastidores){padding-block:13px!important;}
 
-/* V108g — compactação da estrutura global em todos os temas.
-   Conserva a largura do texto, o resguardo lateral, o menu e as imagens. */
-html[data-theme] body #crt[id] > header.bar > .wrap {
-  min-height:0!important;
+}
+html[data-theme] body #crt[id] > header.bar > .wrap{min-height:0!important;
   padding-block:0!important;
-  row-gap:0!important;
-}
-html[data-theme] body #crt[id] > header.bar > .wrap > .brand {
-  min-height:0!important;
+  row-gap:0!important;}
+html[data-theme] body #crt[id] > header.bar > .wrap > .brand{min-height:0!important;
   margin-block:0!important;
   padding-block:8px!important;
   font-size:clamp(22px,2.7vw,30px)!important;
-  line-height:1.2!important;
-}
-html[data-theme] body #crt[id] > header.bar > .wrap > nav {
-  padding-block:2px!important;
-}
-html[data-theme] body #crt[id] > header.bar > .wrap > nav > a,
-html[data-theme] body #crt[id] > header.bar > .wrap > nav > details > summary {
-  padding-block:6px!important;
-}
-html[data-theme] body #crt[id] > header.bar > .wrap > .nav-tools {
-  margin-block:0!important;
-}
-
-/* Cabeçalho do artigo e separações entre caixas, não o interior do texto. */
-html[data-theme] body #crt[id] > .wiki-sheet {
-  padding-bottom:8px!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .top {
-  padding-block:17px 13px!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .top .eyebrow {
-  margin-block:0 6px!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .top h1 {
-  margin-block:0 9px!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .top h1::after {
-  margin-block:8px 0!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .top .quick {
-  margin-top:8px!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout {
-  padding-block:0!important;
-  margin-block:0!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content {
-  padding-bottom:10px!important;
-}
-html[data-theme="experimental"] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content {
-  padding-top:18px!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content > .pn {
-  margin-block:14px 0!important;
-  gap:10px!important;
-}
-html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content > .pn > a {
-  padding-block:8px!important;
-}
-html[data-theme] body #crt[id] main#conteudo {
-  --wiki-section-space:20px;
-  --wiki-panel-space:20px;
-}
-html[data-theme] body #crt[id] > main#conteudo.page {
-  margin-block:0!important;
-  padding-bottom:8px!important;
-}
-html[data-theme="experimental"] body #crt[id] > main#conteudo.page {
-  margin-top:8px!important;
-  padding-top:12px!important;
-}
-html[data-theme] body #crt[id] > main#conteudo.page > .cta {
-  margin-bottom:12px!important;
-}
-html[data-theme] body #crt[id] > main#conteudo.museum-home {
-  padding-block:14px 8px!important;
-}
-html[data-theme] body #crt[id] > main#conteudo.timeline-page > .timeline-intro {
-  padding-block:15px 8px!important;
-}
-html[data-theme] body #crt[id] > main#conteudo.timeline-page > .timeline-references {
-  margin-bottom:0!important;
-  padding-bottom:8px!important;
-}
-
-/* Rodapé global: sem acrescentar espaço aos últimos blocos. */
-html[data-theme] body #crt[id] > footer.wiki-global-footer {
-  margin-block:0!important;
+  line-height:1.2!important;}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav{padding-block:2px!important;}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav > a, html[data-theme] body #crt[id] > header.bar > .wrap > nav > details > summary{padding-block:6px!important;}
+html[data-theme] body #crt[id] > header.bar > .wrap > .nav-tools{margin-block:0!important;}
+html[data-theme] body #crt[id] > .wiki-sheet{padding-bottom:8px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .top{padding-block:17px 13px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .top .eyebrow{margin-block:0 6px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .top h1{margin-block:0 9px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .top h1::after{margin-block:8px 0!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .top .quick{margin-top:8px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout{padding-block:0!important;
+  margin-block:0!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content{padding-bottom:10px!important;}
+html[data-theme="experimental"] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content{padding-top:18px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content > .pn{margin-block:14px 0!important;
+  gap:10px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content > .pn > a{padding-block:8px!important;}
+html[data-theme] body #crt[id] main#conteudo{--wiki-section-space:20px;
+  --wiki-panel-space:20px;}
+html[data-theme] body #crt[id] > main#conteudo.page{margin-block:0!important;
+  padding-bottom:8px!important;}
+html[data-theme="experimental"] body #crt[id] > main#conteudo.page{margin-top:8px!important;
+  padding-top:12px!important;}
+html[data-theme] body #crt[id] > main#conteudo.page > .cta{margin-bottom:12px!important;}
+html[data-theme] body #crt[id] > main#conteudo.museum-home{padding-block:14px 8px!important;}
+html[data-theme] body #crt[id] > main#conteudo.timeline-page > .timeline-intro{padding-block:15px 8px!important;}
+html[data-theme] body #crt[id] > main#conteudo.timeline-page > .timeline-references{margin-bottom:0!important;
+  padding-bottom:8px!important;}
+html[data-theme] body #crt[id] > footer.wiki-global-footer{margin-block:0!important;
   padding-block:9px!important;
-  min-height:0!important;
-}
-html[data-theme] body #crt[id] > footer.wiki-global-footer > .wrap {
-  margin-block:0!important;
+  min-height:0!important;}
+html[data-theme] body #crt[id] > footer.wiki-global-footer > .wrap{margin-block:0!important;
   padding-block:0!important;
-  row-gap:6px!important;
-}
-html[data-theme] body #crt[id] > footer.wiki-global-footer .wiki-visit-counter output {
-  padding-block:2px!important;
-}
-
-/* Breadcrumbs — par fundo/texto explícito, para evitar cores herdadas
-   (incluindo -webkit-text-fill-color em Safari e nos temas CRT). */
-html[data-theme="arquivo"] {--crumb-bg:#f3f7f4;--crumb-fg:#29443a;--crumb-link:#215744;}
-html[data-theme="verde"] {--crumb-bg:#101c13;--crumb-fg:#caf3d2;--crumb-link:#a7ffbc;}
-html[data-theme="mf3270"] {--crumb-bg:#101b12;--crumb-fg:#c4e6cc;--crumb-link:#d4ffd9;}
-html[data-theme="mf3279"] {--crumb-bg:#10283a;--crumb-fg:#dce8f3;--crumb-link:#ffe189;}
-html[data-theme="hercules"] {--crumb-bg:#181106;--crumb-fg:#ffde9e;--crumb-link:#ffc15a;}
-html[data-theme="solaris"] {--crumb-bg:#e8e3d4;--crumb-fg:#29373b;--crumb-link:#203d49;}
-html[data-theme="os2warp"] {--crumb-bg:#e7edf2;--crumb-fg:#152d43;--crumb-link:#174b83;}
-html[data-theme="nextstep"] {--crumb-bg:#e5e5e5;--crumb-fg:#242424;--crumb-link:#333333;}
-html[data-theme="experimental"] {--crumb-bg:#fff;--crumb-fg:#35485a;--crumb-link:#244a70;}
-
-html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb {
-  background:var(--crumb-bg,#f3f7f4)!important;
+  row-gap:6px!important;}
+html[data-theme] body #crt[id] > footer.wiki-global-footer .wiki-visit-counter output{padding-block:2px!important;}
+html[data-theme="arquivo"]{--crumb-bg:#f3f7f4;--crumb-fg:#29443a;--crumb-link:#215744;}
+html[data-theme="verde"]{--crumb-bg:#101c13;--crumb-fg:#caf3d2;--crumb-link:#a7ffbc;}
+html[data-theme="mf3270"]{--crumb-bg:#101b12;--crumb-fg:#c4e6cc;--crumb-link:#d4ffd9;}
+html[data-theme="mf3279"]{--crumb-bg:#10283a;--crumb-fg:#dce8f3;--crumb-link:#ffe189;}
+html[data-theme="hercules"]{--crumb-bg:#181106;--crumb-fg:#ffde9e;--crumb-link:#ffc15a;}
+html[data-theme="solaris"]{--crumb-bg:#e8e3d4;--crumb-fg:#29373b;--crumb-link:#203d49;}
+html[data-theme="os2warp"]{--crumb-bg:#e7edf2;--crumb-fg:#152d43;--crumb-link:#174b83;}
+html[data-theme="nextstep"]{--crumb-bg:#e5e5e5;--crumb-fg:#242424;--crumb-link:#333333;}
+html[data-theme="experimental"]{--crumb-bg:#fff;--crumb-fg:#35485a;--crumb-link:#244a70;}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb{background:var(--crumb-bg,#f3f7f4)!important;
   color:var(--crumb-fg,#29443a)!important;
   -webkit-text-fill-color:var(--crumb-fg,#29443a)!important;
   opacity:1!important;
@@ -447,49 +256,26 @@ html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .br
   line-height:1.5!important;
   min-height:0!important;
   padding-block:6px!important;
-  margin-block:0 8px!important;
-}
-html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb :is(span,strong) {
-  color:var(--crumb-fg,#29443a)!important;
+  margin-block:0 8px!important;}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb :is(span,strong){color:var(--crumb-fg,#29443a)!important;
   -webkit-text-fill-color:var(--crumb-fg,#29443a)!important;
-  opacity:1!important;
-}
-html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb a {
-  color:var(--crumb-link,#215744)!important;
+  opacity:1!important;}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb a{color:var(--crumb-link,#215744)!important;
   -webkit-text-fill-color:var(--crumb-link,#215744)!important;
   opacity:1!important;
   font-weight:650!important;
-  text-shadow:none!important;
-}
-html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb a:is(:hover,:focus-visible) {
-  text-decoration:underline!important;
-  text-underline-offset:.2em;
-}
-@media(max-width:700px) {
-  html[data-theme] body #crt[id] main#conteudo {
-    --wiki-section-space:18px;
-    --wiki-panel-space:16px;
-  }
-  html[data-theme] body #crt[id] > header.bar > .wrap > .brand {
-    padding-block:7px!important;
-  }
-  html[data-theme] body #crt[id] > header.bar > .wrap > nav > a,
-  html[data-theme] body #crt[id] > header.bar > .wrap > nav > details > summary {
-    padding-block:8px!important;
-  }
-  html[data-theme] body #crt[id] > .wiki-sheet > .top {
-    padding-block:14px 11px!important;
-  }
-  html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content {
-    padding-top:12px!important;
-  }
-}
+  text-shadow:none!important;}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb a:is(:hover,:focus-visible){text-decoration:underline!important;
+  text-underline-offset:.2em;}
+@media(max-width:700px){html[data-theme] body #crt[id] main#conteudo{--wiki-section-space:18px;
+    --wiki-panel-space:16px;}
+html[data-theme] body #crt[id] > header.bar > .wrap > .brand{padding-block:7px!important;}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav > a, html[data-theme] body #crt[id] > header.bar > .wrap > nav > details > summary{padding-block:8px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .top{padding-block:14px 11px!important;}
+html[data-theme] body #crt[id] > .wiki-sheet > .wrap > .layout > main#conteudo.content{padding-top:12px!important;}
 
-/* V109 — escala tipográfica editorial comum aos nove temas.
-   Conserva as famílias de letra, paletas, margens, diagramas, mostradores
-   e dimensões internas da cronologia em hexágonos. */
-html[data-theme] body #crt[id] {
-  --type-h1:30px;
+}
+html[data-theme] body #crt[id]{--type-h1:30px;
   --type-h2:24px;
   --type-h3:20px;
   --type-h4:17px;
@@ -497,146 +283,68 @@ html[data-theme] body #crt[id] {
   --type-card:15px;
   --type-nav:clamp(12.5px,1.05vw,14px);
   --type-side:14px;
-  --type-small:13px;
-}
-/* Nome do sítio e navegação. O tamanho ajusta-se à largura disponível. */
-html[data-theme] body #crt[id] > header.bar > .wrap > .brand {
-  font-size:clamp(22px,2.7vw,var(--type-h1))!important;
+  --type-small:13px;}
+html[data-theme] body #crt[id] > header.bar > .wrap > .brand{font-size:clamp(22px,2.7vw,var(--type-h1))!important;
+  line-height:1.2!important;}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav :is(a,summary){font-size:var(--type-nav)!important;
+  line-height:1.4!important;}
+html[data-theme] body #crt[id] > header.bar > .wrap > nav .wiki-submenu a{font-size:var(--type-small)!important;
+  line-height:1.45!important;}
+html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) h1{font-size:var(--type-h1)!important;
   line-height:1.2!important;
-}
-html[data-theme] body #crt[id] > header.bar > .wrap > nav :is(a,summary) {
-  font-size:var(--type-nav)!important;
-  line-height:1.4!important;
-}
-html[data-theme] body #crt[id] > header.bar > .wrap > nav .wiki-submenu a {
-  font-size:var(--type-small)!important;
-  line-height:1.45!important;
-}
-/* Um H1 por página, com a mesma escala no Início, Sobre, Biblioteca,
-   Timeline e nas restantes páginas de documentação. */
-html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) h1 {
-  font-size:var(--type-h1)!important;
-  line-height:1.2!important;
-  overflow-wrap:anywhere;
-}
-html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) h1 em {
-  font-size:inherit!important;
-  line-height:inherit!important;
-}
-html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) :is(.lead,.museum-lead),
-html[data-theme] body #crt[id] main#conteudo.timeline-page > .timeline-intro p {
-  font-size:var(--type-body)!important;
-  line-height:1.6!important;
-}
-/* Hierarquia dos títulos editoriais, sem redimensionar os controles
-   ou os conteúdos desenhados no simulador e na régua cronológica. */
-html[data-theme] body #crt[id] main#conteudo.content h2,
-html[data-theme] body #crt[id] main#conteudo.page h2,
-html[data-theme] body #crt[id] main#conteudo.museum-home h2,
-html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.split-heading,.timeline-intro,.bench-notebook) h2 {
-  font-size:var(--type-h2)!important;
+  overflow-wrap:anywhere;}
+html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) h1 em{font-size:inherit!important;
+  line-height:inherit!important;}
+html[data-theme] body #crt[id] :is(.wiki-sheet > .top,main#conteudo) :is(.lead,.museum-lead), html[data-theme] body #crt[id] main#conteudo.timeline-page > .timeline-intro p{font-size:var(--type-body)!important;
+  line-height:1.6!important;}
+html[data-theme] body #crt[id] main#conteudo.content h2, html[data-theme] body #crt[id] main#conteudo.page h2, html[data-theme] body #crt[id] main#conteudo.museum-home h2, html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.split-heading,.timeline-intro,.bench-notebook) h2{font-size:var(--type-h2)!important;
   line-height:1.3!important;
-  overflow-wrap:anywhere;
-}
-html[data-theme] body #crt[id] main#conteudo.content h3,
-html[data-theme] body #crt[id] main#conteudo.page h3,
-html[data-theme] body #crt[id] main#conteudo.museum-home h3,
-html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.timeline-detail-grid,.bench-notebook) h3 {
-  font-size:var(--type-h3)!important;
+  overflow-wrap:anywhere;}
+html[data-theme] body #crt[id] main#conteudo.content h3, html[data-theme] body #crt[id] main#conteudo.page h3, html[data-theme] body #crt[id] main#conteudo.museum-home h3, html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.timeline-detail-grid,.bench-notebook) h3{font-size:var(--type-h3)!important;
   line-height:1.35!important;
-  overflow-wrap:anywhere;
-}
-html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) h4 {
-  font-size:var(--type-h4)!important;
-  line-height:1.4!important;
-}
-html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(.card,.museum-card,.article-item,.topic-card) h3,
-html[data-theme] body #crt[id] main#conteudo.museum-home :is(.museum-room,.museum-feature) h2 {
-  font-size:18px!important;
-  line-height:1.35!important;
-}
-/* Prosa e listas: 16 px com entrelinha regular, independentemente do tema. */
-html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home),
-html[data-theme] body #crt[id] main#conteudo.timeline-page {
-  font-size:var(--type-body)!important;
-  line-height:1.65!important;
-}
-html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(p,li),
-html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.timeline-detail-grid,.bench-notebook,.split-heading) :is(p,li) {
-  font-size:var(--type-body)!important;
-  line-height:1.65!important;
-}
-/* Cartões e resumos mais compactos; notas, estados e metadados não
-   devem competir visualmente com o texto dos artigos. */
-html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(.card,.museum-card,.article-item,.topic-card) p,
-html[data-theme] body #crt[id] main#conteudo.timeline-page .timeline-detail p {
-  font-size:var(--type-card)!important;
-  line-height:1.55!important;
-}
-html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(p.small,p.muted,p.micro-meta,p.tiny-note),
-html[data-theme] body #crt[id] main#conteudo :is(figcaption,.personal-date,.personal-chapter-label,.museum-label,.section-label,.article-period,.bench-date,.bench-status),
-html[data-theme] body #crt[id] .wiki-sheet > .top .eyebrow {
-  font-size:var(--type-small)!important;
-  line-height:1.5!important;
-}
-html[data-theme] body #crt[id] main#conteudo:is(.content,.page) :is(section > table,.audio-table-wrap table,.pfs-table-wrap table,.dos-table-wrap table,.personal-comparison table) :is(td,th) {
-  font-size:14px!important;
-  line-height:1.5!important;
-}
-/* Índice local, breadcrumb e rodapé. */
-html[data-theme] body #crt[id] .wiki-sheet > .wrap > .layout > .sidebar.wiki-sidebar-v2 a {
-  font-size:var(--type-side)!important;
+  overflow-wrap:anywhere;}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) h4{font-size:var(--type-h4)!important;
+  line-height:1.4!important;}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(.card,.museum-card,.article-item,.topic-card) h3, html[data-theme] body #crt[id] main#conteudo.museum-home :is(.museum-room,.museum-feature) h2{font-size:18px!important;
+  line-height:1.35!important;}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home), html[data-theme] body #crt[id] main#conteudo.timeline-page{font-size:var(--type-body)!important;
+  line-height:1.65!important;}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(p,li), html[data-theme] body #crt[id] main#conteudo.timeline-page > :is(.timeline-detail-grid,.bench-notebook,.split-heading) :is(p,li){font-size:var(--type-body)!important;
+  line-height:1.65!important;}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(.card,.museum-card,.article-item,.topic-card) p, html[data-theme] body #crt[id] main#conteudo.timeline-page .timeline-detail p{font-size:var(--type-card)!important;
+  line-height:1.55!important;}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page,.museum-home) :is(p.small,p.muted,p.micro-meta,p.tiny-note), html[data-theme] body #crt[id] main#conteudo :is(figcaption,.personal-date,.personal-chapter-label,.museum-label,.section-label,.article-period,.bench-date,.bench-status), html[data-theme] body #crt[id] .wiki-sheet > .top .eyebrow{font-size:var(--type-small)!important;
+  line-height:1.5!important;}
+html[data-theme] body #crt[id] main#conteudo:is(.content,.page) :is(section > table,.audio-table-wrap table,.pfs-table-wrap table,.dos-table-wrap table,.personal-comparison table) :is(td,th){font-size:14px!important;
+  line-height:1.5!important;}
+html[data-theme] body #crt[id] .wiki-sheet > .wrap > .layout > .sidebar.wiki-sidebar-v2 a{font-size:var(--type-side)!important;
   line-height:1.45!important;
-  overflow-wrap:anywhere;
-}
-html[data-theme] body #crt[id] .wiki-sheet .sidebar.wiki-sidebar-v2 :is(.wiki-side-title,.wiki-side-heading) {
-  font-size:var(--type-small)!important;
-  line-height:1.4!important;
-}
-html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb {
-  font-size:var(--type-small)!important;
-  line-height:1.5!important;
-}
-html[data-theme] body #crt[id] > footer.wiki-global-footer {
-  font-size:var(--type-small)!important;
-  line-height:1.45!important;
-}
-html[data-theme] body #crt[id] > footer.wiki-global-footer .wiki-visit-counter {
-  font-size:var(--type-small)!important;
-  line-height:1.45!important;
-}
-@media(max-width:700px) {
-  html[data-theme] body #crt[id] {
-    --type-h1:26px;
+  overflow-wrap:anywhere;}
+html[data-theme] body #crt[id] .wiki-sheet .sidebar.wiki-sidebar-v2 :is(.wiki-side-title,.wiki-side-heading){font-size:var(--type-small)!important;
+  line-height:1.4!important;}
+html[data-theme] body #crt[id] :is(main#conteudo.page,.wiki-sheet > .wrap) > .breadcrumb{font-size:var(--type-small)!important;
+  line-height:1.5!important;}
+html[data-theme] body #crt[id] > footer.wiki-global-footer{font-size:var(--type-small)!important;
+  line-height:1.45!important;}
+html[data-theme] body #crt[id] > footer.wiki-global-footer .wiki-visit-counter{font-size:var(--type-small)!important;
+  line-height:1.45!important;}
+@media(max-width:700px){html[data-theme] body #crt[id]{--type-h1:26px;
     --type-h2:22px;
     --type-h3:19px;
     --type-h4:17px;
-    --type-nav:13px;
-  }
-}
+    --type-nav:13px;}
 
-/* V110 — alinhar o menu global com a largura útil dos artigos.
-   O Experimental já tem uma moldura e alinhamento próprios.
-   Nos restantes temas, a mesma largura e os mesmos resguardos do
-   .wiki-sheet .wrap (1250px / 56px, 32px em ecrãs pequenos). */
-html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap {
-  box-sizing:border-box!important;
+}
+html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap{box-sizing:border-box!important;
   width:calc(100% - 56px)!important;
   max-width:1250px!important;
   margin-inline:auto!important;
-  padding-inline:0!important;
+  padding-inline:0!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > .brand{padding-inline:0!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > nav{padding-inline:0!important;}
+html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > nav > a:first-child{padding-inline-start:0!important;}
+@media(max-width:700px){html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap{width:calc(100% - 32px)!important;}
+
 }
-html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > .brand {
-  padding-inline:0!important;
-}
-html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > nav {
-  padding-inline:0!important;
-}
-html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap > nav > a:first-child {
-  padding-inline-start:0!important;
-}
-@media(max-width:700px) {
-  html[data-theme]:not([data-theme="experimental"]) body #crt[id] > header.bar > .wrap {
-    width:calc(100% - 32px)!important;
-  }
-}
+
+

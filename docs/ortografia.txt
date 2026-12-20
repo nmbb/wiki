@@ -1,0 +1,10 @@
+Contagens de grafias nas páginas (pré-AO90 vs AO90). Escolher uma norma e aplicar; o build.py não altera texto.
+
+projecto        67    projeto         36
+Electrónica     28    Eletrónica      45
+electrónica     34    eletrónica       6
+colecção         3    coleção          9
+actual           7    atual           25
+actualizad       2    atualizad        5
+selecç           1    seleç            4
+facto            4    fato             0

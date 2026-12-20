@@ -22,8 +22,7 @@ const init=()=>{
   photos.forEach(img=>{
     const a=img.closest('a');
     if(a && !isImageUrl(a.getAttribute('href')))return;
-    img.title='Clique para ampliar';
-    if(a){
+        if(a){
       // O clique na imagem abre-a; o texto do cartão continua a navegar para o artigo.
       img.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();open(img)});
       if(isImageUrl(a.getAttribute('href'))){
