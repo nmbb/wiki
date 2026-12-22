@@ -1,3 +1,7 @@
+V115a (22-12-2026) — Sobre: clarificada a ligação à Internet partilhada pelos computadores da escola.
+
+V115 (22-12-2026) — Base v114. Página Sobre: recordações das primeiras pesquisas na Internet, esquemas de pedais de guitarra, mIRC e disquetes (c. 1995–96).
+
 V111 (20-12-2026) — base v110. Sem alterações de conteúdo nem de aspeto (comparado pixel a pixel com a v110 em todas as páginas no tema Default e em 8 temas nas páginas principais).
 - Pesquisa: o índice (agora com o texto completo de cada artigo) só é descarregado quando se abre a pesquisa; antes eram 246 KB em todas as páginas. Foco volta ao sítio de onde se abriu; escrita com pequeno atraso.
 - CSS: removidas regras de classes que nenhuma página usa (tools/purge_css.py) e ficheiros órfãos (editorial-v61/v64, os-timeline-flow, timeline-demo e os respetivos JS). Removida a pasta src/css/legacy e src/css/theme.css, que o build não usava.
