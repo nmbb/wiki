@@ -1,3 +1,7 @@
+V115c (22-12-2026) — Sobre: experiências com DAC de áudio controlados por Arduino e correcção da referência para QUAD 405.
+
+V115b (22-12-2026) — Sobre: amplificadores a válvulas e experiências Arduino de 2018 a 2020; placas e kits de amplificadores a partir de 2021.
+
 V115a (22-12-2026) — Sobre: clarificada a ligação à Internet partilhada pelos computadores da escola.
 
 V115 (22-12-2026) — Base v114. Página Sobre: recordações das primeiras pesquisas na Internet, esquemas de pedais de guitarra, mIRC e disquetes (c. 1995–96).
