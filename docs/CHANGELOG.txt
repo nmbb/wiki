@@ -1,3 +1,5 @@
+V116 (23-12-2026) — Z80-MBC2: primeira montagem na PCB, resolução dos problemas de alimentação do módulo SD e do Z80, primeiro arranque e programa de teste em BASIC. Cinco imagens e estados na página inicial, Microcomputadores e cronologia actualizados.
+
 V115c (22-12-2026) — Sobre: experiências com DAC de áudio controlados por Arduino e correcção da referência para QUAD 405.
 
 V115b (22-12-2026) — Sobre: amplificadores a válvulas e experiências Arduino de 2018 a 2020; placas e kits de amplificadores a partir de 2021.
