@@ -1,3 +1,5 @@
+V117 (24-12-2026) — Artigo uTerm, fotografia da PCB recebida, características e próxima montagem. Ligações a partir do Z80-MBC2, Microcomputadores, Início e cronologia.
+
 V116a (23-12-2026) — Z80-MBC2: montagem experimental em breadboard resumida e uma fotografia transferida para o diário de bancada.
 
 V116 (23-12-2026) — Z80-MBC2: primeira montagem na PCB, resolução dos problemas de alimentação do módulo SD e do Z80, primeiro arranque e programa de teste em BASIC. Cinco imagens e estados na página inicial, Microcomputadores e cronologia actualizados.

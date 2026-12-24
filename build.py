@@ -76,9 +76,9 @@ def section_sidebar(body,slug):
     body=body[:m.start()]+new+body[m.end():]
     group=next((g for g in (INFRA,SERV,CASOS,LAB,ELET) if slug in dict(g)),[])
     back='eletronica' if group==ELET else 'projetos' if group==LAB else 'artigos'
-    if slug=='z80-mbc2': back='microcomputadores'
+    if slug in ('z80-mbc2','uterm'): back='microcomputadores'
     if slug in INDEX_PAGES: back='artigos'
-    title='NESTA PÁGINA' if slug in INDEX_PAGES else 'NESTE PROJECTO' if group==ELET or slug=='z80-mbc2' else 'NESTE ARTIGO'
+    title='NESTA PÁGINA' if slug in INDEX_PAGES else 'NESTE PROJECTO' if group==ELET or slug in ('z80-mbc2','uterm') else 'NESTE ARTIGO'
     local='<div class="wiki-side-group project-toc"><span class="wiki-side-title">'+title+'</span>'+''.join(entries)+'</div>'
     return re.sub(r'(<aside[^>]*wiki-sidebar-v2[^>]*>).*?(</aside>)',lambda a:a.group(1)+local+a.group(2),body,flags=re.S)
 def parse(p):
