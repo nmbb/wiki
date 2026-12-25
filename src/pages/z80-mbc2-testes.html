@@ -1,0 +1,106 @@
+---
+title: Testes do Z80-MBC2 | Laboratório & Museu
+description: Testes reais do Z80-MBC2: primeiros contratempos, comunicação série, BASIC 4.7b, fig-FORTH 1.3 e CP/M 2.2.
+css: project-article.css
+js: 
+strip: 1
+footer: 1
+---
+<div class="wiki-sheet"><div class="top"><div class="wrap"><p class="eyebrow">Laboratório · Microinformática · Dezembro de 2026</p><h1>Testes do Z80-MBC2</h1><p class="lead">Dos primeiros contratempos ao tão esperado A&gt; do CP/M.</p></div></div><div class="wrap"><div class="breadcrumb"><a href="index.html">Início</a><span>›</span><a href="microcomputadores.html">Microcomputadores</a><span>›</span><a href="z80-mbc2.html">Z80-MBC2</a><span>›</span>Testes</div><div class="layout"><main class="content" id="conteudo">
+          <section id="resumo">
+            <span class="demo-status">BASIC, FORTH E CP/M 2.2 · PRIMEIROS ENSAIOS CONFIRMADOS</span>
+            <h2>Resumo da bancada</h2>
+            <p>Depois de montar a placa, chegou a parte mais interessante: ver o que este pequeno Z80 consegue fazer. Reuni aqui os primeiros ensaios de 23 de Dezembro, em Windows, e os de 25 de Dezembro, já no Mac. A montagem e a programação do ATmega continuam na <a href="z80-mbc2.html">página do projecto</a>.</p>
+            <div class="demo-spec">
+              <div><small>LIGAÇÃO</small><strong>USB-Serial 115200</strong></div>
+              <div><small>BASIC</small><strong>Ver 4.7b</strong></div>
+              <div><small>FORTH</small><strong>fig-FORTH 1.3</strong></div>
+              <div><small>SISTEMA</small><strong>CP/M 2.2</strong></div>
+            </div>
+          </section>
+
+          <section id="primeiro-arranque"><h2>23 de Dezembro — Nem tudo funciona à primeira...</h2><p>Com a placa montada, liguei-a ao computador através de um adaptador USB–série e comecei os ensaios com o Tera Term. Nem tudo funcionou à primeira, como seria de esperar! O primeiro contratempo foi ao aceder ao cartão SD: o IOS devolvia repetidamente o erro <code>SD error 2 (NOT_READY on MOUNT operation)</code>.</p><p>Ora bem, este era um problema de Layer 8, ou seja, da camada que se encontra entre a cadeira e o teclado! :) Tinha o adaptador USB–série a alimentar a montagem a 3,3 V quando, naquela montagem, a alimentação devia ser de 5 V. O módulo microSD não estava a ser devidamente alimentado. Corrigida a alimentação, o cartão passou a ser reconhecido.</p><p>Resolvido o problema do cartão, apareceu outro: o IOS carregava o ficheiro <code>BASIC47.BIN</code>, informava que o Z80 estava a correr e depois… nada! Acabei por substituir o processador por outro Z80 e, desta vez, apareceu finalmente o BASIC. Tudo indicava que o primeiro Z80 estava avariado.</p><p>O menu do IOS permite seleccionar o BASIC, Forth, CP/M 2.2 (através do conjunto de discos seleccionado), iLoad e outros modos de arranque, além de alterar a frequência do Z80 entre 4 e 8 MHz e a velocidade da porta série.</p><figure class="figure"><a href="assets/img/z80-menu-ios.webp"><img src="assets/img/z80-menu-ios.webp" alt="Menu de arranque do IOS: Z80 a 4 MHz e porta série a 115200 baud." loading="lazy"/></a><figcaption>Menu de arranque do IOS: Z80 a 4 MHz e porta série a 115200 baud.</figcaption></figure><p>Depois de um arranque a frio, apareceu o Microsoft Z80 BASIC 4.7b, de 1978, com 56 958 bytes livres. Comecei por fazer umas contas e, para confirmar que não era apenas o interpretador a responder, escrevi um pequeno programa com um ciclo FOR…NEXT que contava de 1 a 10. E não é que funcionou?</p><figure class="figure"><a href="assets/img/z80-basic-teste.webp"><img src="assets/img/z80-basic-teste.webp" alt="BASIC 4.7b: uma conta simples, o programa de teste e a contagem de 1 a 10 concluída com sucesso." loading="lazy"/></a><figcaption>BASIC 4.7b: uma conta simples, o programa de teste e a contagem de 1 a 10 concluída com sucesso.</figcaption></figure><p>Não é propriamente uma montagem da NASA, mas depois de uns quantos fios, soldaduras e dois contratempos, ver aquele programa correr num Z80 verdadeiro tem outra piada!</p></section>
+<section id="serie">
+            <h2>25 de Dezembro — Comunicação série no macOS</h2>
+            <p>
+              Desta vez deixei o Tera Term de lado e utilizei directamente o Terminal do macOS com o utilitário
+              <code>screen</code>, numa janela de 80×24 caracteres e velocidade de <strong>115200 baud</strong>:
+            </p>
+            <pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>screen /dev/cu.usbserial-00000000 115200</code></pre>
+            <p>
+              Para encerrar correctamente a sessão e libertar a porta série no macOS, utiliza-se a sequência
+              <code>Control + A</code>, seguida de <code>K</code> e confirmação com <code>Y</code>.
+            </p>
+          </section>
+
+          <section id="basic">
+            <h2>BASIC 4.7b</h2>
+            <p>
+              A partir do menu do IOS foi seleccionada a opção <strong>1 (Basic)</strong>, que carregou
+              <code>BASIC47.BIN</code> através do <code>uBIOS - S210718</code> (adaptado do Z80 SBC de G. Searle).
+              Após arranque a frio (<code>C</code>) e confirmação de <code>Memory top?</code>, o sistema
+              reportou <strong>56958 Bytes free</strong>.
+            </p>
+            <pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>PRINT 6+7
+ 13
+Ok
+PRINT 3*6
+ 18
+Ok</code></pre>
+            <figure class="figure"><a href="assets/img/z80-mac-basic.webp"><img src="assets/img/z80-mac-basic.webp" alt="Consola macOS com Microsoft Z80 BASIC Ver 4.7b no Z80-MBC2" loading="lazy"/></a><figcaption>Arranque do BASIC 4.7b (<code>BASIC47.BIN</code>) e teste de operações aritméticas imediatas.</figcaption></figure>
+          </section>
+
+          <section id="forth">
+            <h2>8080 fig-FORTH 1.3</h2>
+            <p>
+              Seleccionando a opção <strong>2 (Forth)</strong> no menu do IOS (com o menu a indicar a possibilidade de mudar para 4 MHz e de activar o Autoexec), foi carregado <code>FORTH13.BIN</code>, iniciando o interpretador
+              <strong>8080 fig-FORTH 1.3</strong>.
+            </p>
+            <p>Comecei por experimentar uma soma na pilha. Depois tentei criar uma palavra chamada <code>SOMAR</code>. Ao fim de algumas tentativas, lá acertei na sintaxe: dois pontos para iniciar a definição, ponto para apresentar o resultado e ponto e vírgula para terminar. E funciona!</p>
+            <pre style="white-space:pre-wrap;overflow-wrap:anywhere"><code>5 3 + . 8 OK
+; somar + . ; ;? MSG # 20
+10 25 somar 10? MSG # 0
+; SOMAR + , ; ;? MSG # 0
+10 20 SOMAR SOMAR? MSG # 0
+: SOMAR + . ; OK
+10 20 SOMAR 30 OK</code></pre>
+            <figure class="figure"><a href="assets/img/z80-mac-forth.webp"><img src="assets/img/z80-mac-forth.webp" alt="Consola macOS com 8080 fig-FORTH 1.3 no Z80-MBC2" loading="lazy"/></a><figcaption>Menu do IOS, carregamento do <code>FORTH13.BIN</code> e criação bem-sucedida da palavra <code>SOMAR</code>.</figcaption></figure>
+          </section>
+
+          <section id="cpm">
+            <h2>CP/M 2.2</h2>
+            <p>
+              Finalmente apareceu o tão aguardado <code>A&gt;</code>! No arranque do <strong>Z80-MBC2 CP/M 2.2 BIOS - S030818-R120923</strong>, ainda tentei
+              os comandos <code>list</code> e <code>LS</code>, mas ambos devolveram erro
+              (<code>LIST?</code> e <code>LS?</code>), sendo <code>DIR</code> o comando correcto para listar
+              os ficheiros da unidade <code>A:</code>.
+            </p>
+            <table>
+              <thead>
+                <tr>
+                  <th>Categoria</th>
+                  <th>Ficheiros encontrados na unidade A:</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Interpretadores e edição</td>
+                  <td><code>MBASIC.COM</code>, <code>MBASIC85.COM</code>, <code>ASM.COM</code>, <code>MAC.COM</code>, <code>ED.COM</code>, <code>DDT.COM</code>, <code>ZDE16.COM</code>, <code>ZDENST16.COM</code></td>
+                </tr>
+                <tr>
+                  <td>Utilitários do sistema</td>
+                  <td><code>AUTOEXEC.SUB</code>, <code>AUTOEXEC.TXT</code>, <code>D.COM</code>, <code>DUMP.COM</code>, <code>GENHEX.COM</code>, <code>LOAD.COM</code>, <code>PIP.COM</code>, <code>STAT.COM</code>, <code>SUBMIT.COM</code>, <code>XMODEM.COM</code>, <code>XMODEM.CFG</code>, <code>XSUB.COM</code></td>
+                </tr>
+                <tr>
+                  <td>Exemplos BASIC e hardware</td>
+                  <td><code>ASCIART.BAS</code>, <code>GPELED.BAS</code>, <code>GPIO.BAS</code>, <code>RTC.BAS</code>, <code>SHOWWARM.BAS</code>, <code>SPP.BAS</code>, <code>STARTREK.BAS</code>, <code>TREKINST.BAS</code>, <code>USERLED.BAS</code>, <code>HELLO.ASM</code>, <code>HELLO.COM</code></td>
+                </tr>
+                <tr>
+                  <td>Jogos clássicos</td>
+                  <td><code>CATCHUM.COM</code>, <code>CATCHUM.DAT</code>, <code>CATCONF.COM</code>, <code>GORILLA.COM</code>, <code>LADCONF.COM</code>, <code>LADDER.COM</code>, <code>LADDER.DAT</code>, <code>PEG.COM</code></td>
+                </tr>
+              </tbody>
+            </table>
+            <figure class="figure"><a href="assets/img/z80-mac-cpm.webp"><img src="assets/img/z80-mac-cpm.webp" alt="Listagem DIR do CP/M 2.2 no Z80-MBC2" loading="lazy"/></a><figcaption>Arranque do CP/M 2.2 BIOS e listagem completa da unidade <code>A:</code> através do comando <code>DIR</code>.</figcaption></figure>
+          </section>
+        <section id="proximos"><h2>O que fica para a próxima</h2><p>O BASIC e o Forth responderam aos comandos e o CP/M 2.2 arrancou, permitindo listar os ficheiros da unidade A:. Ainda falta explorar os programas e utilitários do CP/M, testar outros sistemas e, quando montar o uTerm, experimentar tudo com monitor e teclado próprios.</p><p><a class="button" href="z80-mbc2.html">← Voltar ao projecto Z80-MBC2</a></p></section></main><aside class="sidebar wiki-sidebar-v2" aria-label="Navegação da Wiki"></aside></div></div></div>
