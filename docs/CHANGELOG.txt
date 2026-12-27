@@ -160,3 +160,5 @@ V85 — Ordem dos artigos de eletrónica segundo a sequência de registo na Wiki
 V118 — 25/12/2026: página de testes Z80-MBC2 independente, com registo de 23 e 25 Dez.; capturas BASIC, Forth e CP/M optimizadas; ligações e estados actualizados.
 
 V119 — 26/12/2026: diário do uTerm (PCB recebida a 23 Dez.; montagem e STM32 programado a 26 Dez.), fotografias de bancada e captura da leitura Flash; estados e ligações actualizados.
+
+V120 — 27/12/2026: Z80-MBC2 com LCD I²C e relógio em BASIC; nova entrada no diário com programação do IOS, referência ao projecto Z80 Revived e cinco imagens seleccionadas.

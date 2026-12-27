@@ -1,6 +1,6 @@
 ---
 title: Testes do Z80-MBC2 | Laboratório & Museu
-description: Testes reais do Z80-MBC2: primeiros contratempos, comunicação série, BASIC 4.7b, fig-FORTH 1.3 e CP/M 2.2.
+description: Testes reais do Z80-MBC2: primeiros contratempos, comunicação série, BASIC 4.7b, fig-FORTH 1.3 CP/M 2.2 e LCD I²C.
 css: project-article.css
 js: 
 strip: 1
@@ -10,7 +10,7 @@ footer: 1
           <section id="resumo">
             <span class="demo-status">BASIC, FORTH E CP/M 2.2 · PRIMEIROS ENSAIOS CONFIRMADOS</span>
             <h2>Resumo da bancada</h2>
-            <p>Depois de montar a placa, chegou a parte mais interessante: ver o que este pequeno Z80 consegue fazer. Reuni aqui os primeiros ensaios de 23 de Dezembro, em Windows, e os de 25 de Dezembro, já no Mac. A montagem e a programação do ATmega continuam na <a href="z80-mbc2.html">página do projecto</a>.</p>
+            <p>Depois de montar a placa, chegou a parte mais interessante: ver o que este pequeno Z80 consegue fazer. Reuni aqui os primeiros ensaios de 23 de Dezembro, em Windows, e os de 25 de Dezembro, já no Mac. A 27 de Dezembro experimentei também o LCD ligado ao barramento I²C. A montagem e a programação do ATmega continuam na <a href="z80-mbc2.html">página do projecto</a>.</p>
             <div class="demo-spec">
               <div><small>LIGAÇÃO</small><strong>USB-Serial 115200</strong></div>
               <div><small>BASIC</small><strong>Ver 4.7b</strong></div>
@@ -103,4 +103,4 @@ Ok</code></pre>
             </table>
             <figure class="figure"><a href="assets/img/z80-mac-cpm.webp"><img src="assets/img/z80-mac-cpm.webp" alt="Listagem DIR do CP/M 2.2 no Z80-MBC2" loading="lazy"/></a><figcaption>Arranque do CP/M 2.2 BIOS e listagem completa da unidade <code>A:</code> através do comando <code>DIR</code>.</figcaption></figure>
           </section>
-        <section id="proximos"><h2>O que fica para a próxima</h2><p>O BASIC e o Forth responderam aos comandos e o CP/M 2.2 arrancou, permitindo listar os ficheiros da unidade A:. Ainda falta explorar os programas e utilitários do CP/M, testar outros sistemas e, quando montar o uTerm, experimentar tudo com monitor e teclado próprios.</p><p><a class="button" href="z80-mbc2.html">← Voltar ao projecto Z80-MBC2</a></p></section></main><aside class="sidebar wiki-sidebar-v2" aria-label="Navegação da Wiki"></aside></div></div></div>
+        <section id="lcd"><h2>27 de Dezembro — Data e hora no LCD</h2><p>Com o IOS adaptado, o Z80 passou a poder enviar caracteres para um LCD I²C através do ATmega32. Um programa em BASIC 4.7b lê a data e a hora do RTC DS3231 e apresenta-as no LCD. Para já é apenas um relógio, mas fica aberta a possibilidade de mostrar outras informações.</p><p>O registo da gravação do novo firmware, o programa em BASIC e as fotografias da montagem estão no <a href="z80-mbc2.html#lcd-i2c">diário de bancada do Z80-MBC2</a>.</p></section><section id="proximos"><h2>O que fica para a próxima</h2><p>O BASIC e o Forth responderam aos comandos e o CP/M 2.2 arrancou, permitindo listar os ficheiros da unidade A:. Ainda falta explorar os programas e utilitários do CP/M, testar outros sistemas e, quando montar o uTerm, experimentar tudo com monitor e teclado próprios.</p><p><a class="button" href="z80-mbc2.html">← Voltar ao projecto Z80-MBC2</a></p></section></main><aside class="sidebar wiki-sidebar-v2" aria-label="Navegação da Wiki"></aside></div></div></div>
