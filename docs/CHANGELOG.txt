@@ -1,3 +1,5 @@
+V121a (28-12-2026) — Z80-MBC2: evolução dos ensaios de 27 de Dezembro, do relógio em BASIC ao painel automático do IOS no LCD 24 × 2. Duas fotografias, vídeo do YouTube e actualização das referências no diário, Início, Microcomputadores e timeline.
+
 V117 (24-12-2026) — Artigo uTerm, fotografia da PCB recebida, características e próxima montagem. Ligações a partir do Z80-MBC2, Microcomputadores, Início e cronologia.
 
 V116a (23-12-2026) — Z80-MBC2: montagem experimental em breadboard resumida e uma fotografia transferida para o diário de bancada.
