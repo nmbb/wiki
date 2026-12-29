@@ -1,3 +1,5 @@
+V122 (29-12-2026) — Part-DB: artigo ampliado com a segunda fase do inventário, a recontagem, a P15, etiquetas de 30 × 14 mm e QR Codes, seis novas imagens e consulta no telemóvel. Imagens do artigo limitadas a 760 px; galeria ampliada com máximo de 1024 px em toda a Wiki, sem aumentar imagens pequenas.
+
 V121a (28-12-2026) — Z80-MBC2: evolução dos ensaios de 27 de Dezembro, do relógio em BASIC ao painel automático do IOS no LCD 24 × 2. Duas fotografias, vídeo do YouTube e actualização das referências no diário, Início, Microcomputadores e timeline.
 
 V117 (24-12-2026) — Artigo uTerm, fotografia da PCB recebida, características e próxima montagem. Ligações a partir do Z80-MBC2, Microcomputadores, Início e cronologia.
