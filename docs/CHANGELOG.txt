@@ -1,3 +1,7 @@
+V122d (31-12-2026) — Part-DB: três exemplos de etiquetas de gaveta, cristal e resistência, uniformizados e com QR Codes de demonstração. Respeitadas as proporções físicas e o máximo de 1024 px.
+
+V122c (31-12-2026) — Part-DB: conclusão ampliada com a possibilidade de alojar em LXC no Proxmox, máquina virtual, PC antigo ou Raspberry Pi/Banana Pi, valorizando também o PartsBox para quem prefere não manter um servidor.
+
 V122b (31-12-2026) — Part-DB: adenda sobre o início do Módulo 2 (resistências CF) e a comparação entre as etiquetas antigas e novas. Duas fotografias optimizadas, com máximo de 1024 px.
 
 V122a (30-12-2026) — Part-DB: adenda ao artigo sobre etiquetas de gaveta de 40 × 12 mm com QR Code para consulta da localização; nova fotografia. Mantidos os limites de imagem existentes (760 px no artigo e 1024 px na ampliação).
