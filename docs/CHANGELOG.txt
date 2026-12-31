@@ -1,3 +1,5 @@
+V122b (31-12-2026) — Part-DB: adenda sobre o início do Módulo 2 (resistências CF) e a comparação entre as etiquetas antigas e novas. Duas fotografias optimizadas, com máximo de 1024 px.
+
 V122a (30-12-2026) — Part-DB: adenda ao artigo sobre etiquetas de gaveta de 40 × 12 mm com QR Code para consulta da localização; nova fotografia. Mantidos os limites de imagem existentes (760 px no artigo e 1024 px na ampliação).
 
 V122 (29-12-2026) — Part-DB: artigo ampliado com a segunda fase do inventário, a recontagem, a P15, etiquetas de 30 × 14 mm e QR Codes, seis novas imagens e consulta no telemóvel. Imagens do artigo limitadas a 760 px; galeria ampliada com máximo de 1024 px em toda a Wiki, sem aumentar imagens pequenas.
